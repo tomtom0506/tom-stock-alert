@@ -4039,5 +4039,8 @@
   "US_SNDK_bigmove_2026-12-03": true,
   "US_NBIS_bigmove_2026-12-03": true,
   "US_TENB_bigmove_2026-12-03": true,
-  "US_COIN_bigmove_2026-12-03": true
+  "US_COIN_bigmove_2026-12-03": true,
+  "US_MAAS_bigmove_2026-12-03": true,
+  "US_ENTG_bigmove_2026-12-03": true,
+  "US_BLSH_bigmove_2026-12-03": true
 }
