@@ -49,7 +49,7 @@ def _add(src, items):
 _book = _store.get("strategy_book") or {}
 for _k in ("A", "B"):
     _add(f"book {_k}", (_book.get(_k) or {}).get("holdings")); _add(f"book {_k} pending", (_book.get(_k) or {}).get("pending"))
-_add("top_picks", (_store.get("top_picks") or {}).get("tickers"))
+# v6.30.0: Top10 (top_picks) is no longer shown anywhere since 20.11.2026 - not a listed ticker
 _add("long_term", (_store.get("long_term_picks") or {}).get("picks"))
 _add("picks_long", (_store.get("picks_long") or {}).get("holdings"))
 _add("monthly", (_store.get("monthly_portfolio") or {}).get("holdings"))
@@ -103,7 +103,7 @@ with sync_playwright() as pw:
     full = pg.inner_text("#homePicksSection")
     full_buys = set(re.findall(r"\n([A-Z][A-Z.\-]{0,5}) ", full)) & set(re.findall(r"[A-Z][A-Z.\-]{0,5}", "".join(re.findall(r"לקנות[^\n]*\n(?:[^\n]*\n){0,40}", full))))
     check("לקנות עכשיו - טווח קצר" not in full, "full screen: no second, competing short-term buy list")
-    for tab, subs in (("home", ["action", "full"]), ("mine", [None]), ("results", [None]), ("lab", ["longterm", "leverage", "winners", "exit", "insider"])):
+    for tab, subs in (("home", ["action", "full"]), ("mine", [None]), ("results", [None]), ("lab", ["longterm", "peaks", "leverage", "winners", "exit", "insider"])):
         for sb in subs:
             pg.evaluate(f"() => {{ switchTab('{tab}'); {'switchSubtab(%r);' % sb if sb else ''} }}"); pg.wait_for_timeout(700)
             try: pg.wait_for_function("() => window.__predictionsLoaded === true", timeout=30000)
@@ -190,6 +190,17 @@ with sync_playwright() as pw:
     }""")
     check(_tok["none"] and "פג או בוטל" in _tok["bad"] and "יפוג ב-" in _tok["warn"] and _tok["cleared"], "token: banner on 401 and a week before expiry, none otherwise")
     check(_tok["p1"] is not None and _tok["p1"] == _tok["p2"], "token: expiry header parsed in both GitHub formats")
+    # v6.30.0: "distance from the high" is information - its research line is there, and no buy/sell words
+    pg.evaluate("() => { switchTab('lab'); switchSubtab('peaks'); }"); pg.wait_for_timeout(400)
+    _pk = pg.inner_text("#labPeaksSection")
+    check("מרחק מהשיא" in _pk and "לא רשימת קנייה" in _pk, "lab: distance-from-high screen shown as information")
+    if (_store.get("peaks_view") or {}).get("giants"):
+        check("147 מקרים" in _pk and "שיא אינו סיבה למכירה" in _pk, "lab: distance-from-high carries the research line and the 'a high is no reason to sell' line")
+    # Israeli (.TA) prices are in agorot and must show in ₪, never with "$"
+    _ta_dollar = pg.evaluate("() => [...document.querySelectorAll('#labPeaksSection .picks-row')].filter(r => /\\.TA\\b/.test(r.innerText) && r.innerText.includes('$')).map(r => r.innerText.split(' ')[0])")
+    check(not _ta_dollar, f"lab: .TA prices shown in ₪, not $ {_ta_dollar}")
+    _bad = [w for w in ("הזדמנות", "פוטנציאל", "קנה ", "מכור ") if w in _pk]
+    check(not _bad, f"lab: distance-from-high has no buy/sell wording {_bad}")
     # v6.26.0: Top10 was stopped 20.11.2026 - it must not come back on any screen
     pg.evaluate("() => switchTab('lab')"); pg.wait_for_timeout(300)
     check("top10" not in pg.evaluate("() => (SUBTABS.lab || []).map(s => s.id).join(',')"), "Top10: no lab sub-tab")
