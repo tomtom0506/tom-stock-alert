@@ -690,6 +690,7 @@
     </div>
   </div>
 
+  <div id="labPeaksSection" data-tab="lab" data-subtab="peaks"><div id="peaksBody"></div></div>
   <div id="labLeverageSection" data-tab="lab" data-subtab="leverage"><div id="leverageBody"></div></div>
   <div id="longTermSection" data-tab="lab" data-subtab="longterm">
     <div class="section-title">🏛 טווח ארוך - 10 מניות איכות</div>
@@ -1014,12 +1015,15 @@
 </div>
 
 <script>
-const APP_VERSION = "6.29.1"; // bump this every time index.html is updated, so we can tell what's actually deployed
+const APP_VERSION = "6.30.0"; // bump this every time index.html is updated, so we can tell what's actually deployed
 
 // Detailed per-version logging starts here (v4.0). Everything before that
 // is grouped into summary entries below - add one new entry to the TOP of
 // this array every time APP_VERSION changes.
 const CHANGELOG = [
+  { version: "6.30.0", date: "2026-12-04", items: [
+    "📋 מעבדה › מרחק מהשיא (מידע): בירוק - 5 ענקיות S&P 500 עם ציון איכות 60+ שהכי רחוקות מהשיא של 52 השבועות, עם תאריך השיא וסיבה רק כשיש לה מקור. בכתום - המניות שלך לפי המרחק מהשיא, עם שינוי מתחילת השנה, אחוז מהתיק וסימון למניה שמעל 20% מהתיק. מתחת לכל טבלה: מה המחקר מצא, ושזה לא קנה ולא מכור.",
+  ]},
   { version: "6.29.1", date: "2026-11-28", items: [
     "🔑 כשהטוקן של גיטהאב פג או בוטל, מופיע פס ברור בראש המסך עם קישור ליצירת טוקן חדש וההרשאות הנדרשות, במקום 'שגיאה (401)'. גיטהאב מדווח גם על תאריך התפוגה של הטוקן, ושבוע לפני מופיעה תזכורת.",
   ]},
@@ -3655,6 +3659,54 @@ function reliabilityCard(r) {
     </div>`;
 }
 
+// ---------- v6.30.0: 📋 distance from the 52-week high - information only (Tomer, 4.12.2026) ----------
+function renderPeaks(data) {
+  const el = document.getElementById("peaksBody");
+  if (!el) return;
+  const pv = data.peaks_view;
+  const head = `<div class="section-title">📋 מרחק מהשיא <span class="tag info">מידע</span></div>
+    <div class="muted-sm" style="line-height:1.6; margin:0 2px 10px;">איפה המחיר עומד מול השיא של 52 השבועות האחרונים. זו לא רשימת קנייה ולא רשימת מכירה.</div>`;
+  if (!pv || !((pv.giants || []).length || (pv.mine || []).length)) {
+    el.innerHTML = head + `<div class="act-row muted-sm">הרשימות נבנות בריצה המלאה הבאה ביום מסחר.</div>`;
+    return;
+  }
+  const col = v => v == null ? "var(--text-faint)" : (v >= 0 ? "var(--up)" : "var(--down)");
+  const live = r => {
+    const pn = priceNow(r.ticker, r.price, pv.session);
+    const fh = (pn.price && r.year_high) ? (pn.price / r.year_high - 1) * 100 : r.from_high_pct;
+    return { pn, fh };
+  };
+  const GREEN = "var(--up)", ORANGE = "#e0a92e";
+  // priceTag() is $-only; TASE prices are in agorot -> ₪ via fmtTickerPrice
+  const tag = (t, pn) => pn.price == null ? "" : pn.live
+    ? `עכשיו <b class="mono">${fmtTickerPrice(t, pn.price)}</b> · נכון ל-${hhmm(pn.at)}${pn.stale ? ' <span class="tag" style="border-color:#e08a2e; color:#e08a2e;">לא עדכני</span>' : ""}`
+    : `סגירה אחרונה <b class="mono">${fmtTickerPrice(t, pn.price)}</b>${pn.session ? ` (${fmtDateIL(pn.session)})` : ""}`;
+  const card = (accent, title, sub, body, foot) => `<div class="act-row" style="border-color:${accent}; border-inline-start:4px solid ${accent}; padding:10px 12px; margin-bottom:12px;">
+      <div style="font-size:15px; font-weight:800; color:${accent};">${title}</div>
+      <div class="muted-sm" style="line-height:1.5; margin:2px 0 6px;">${sub}</div>${body}
+      <div style="font-size:12.5px; line-height:1.6; margin-top:8px; color:var(--text-dim);">${foot}</div></div>`;
+  const giants = (pv.giants || []).map(g => { const l = live(g); return `<div class="picks-row" style="align-items:flex-start;">
+      <div><b>${g.ticker}</b> <span class="muted-sm">${g.name || ""}</span>
+        <div class="muted-sm">שיא: ${g.high_date ? fmtDateIL(g.high_date) : "—"} · ${tag(g.ticker, l.pn)}</div>
+        <div class="muted-sm">סיבה: ${g.reason ? `${g.reason.label} (${fmtDateIL(g.reason.date)}${g.reason.pct != null ? `, ${signedPct(g.reason.pct, 1)} באותו יום` : ""})` : "לא ידוע"}</div></div>
+      <div class="mono" style="font-weight:800; font-size:16px; color:var(--text); white-space:nowrap;">${signedPct(l.fh, 1)}<div class="muted-sm" style="font-weight:400;">מהשיא</div></div></div>`; }).join("");
+  const mine = (pv.mine || []).map(m => { const pn = priceNow(m.ticker, null, pv.session); return `<div class="picks-row" style="align-items:flex-start;">
+      <div><b>${m.ticker}</b> <span class="muted-sm">${m.source === "watchlist" ? "המניות שלי" : (m.weight_pct != null ? `${Number(m.weight_pct).toFixed(0)}% מהתיק` : "")}</span>
+        ${m.concentrated ? `<div style="font-size:12.5px; font-weight:700; color:${ORANGE};">⚠️ מעל 20% מהתיק</div>` : ""}
+        <div class="muted-sm">מתחילת השנה: <span class="mono" style="color:${col(m.ytd_pct)};">${m.ytd_pct == null ? "—" : signedPct(m.ytd_pct, 1)}</span>${pn.price != null ? ` · ${tag(m.ticker, pn)}` : ""}</div></div>
+      <div class="mono" style="font-weight:800; font-size:16px; color:var(--text); white-space:nowrap;">${signedPct(m.from_high_pct, 1)}<div class="muted-sm" style="font-weight:400;">מהשיא</div></div></div>`; }).join("");
+  el.innerHTML = head
+    + card(GREEN, "ענקיות S&amp;P 500 רחוקות מהשיא",
+        `5 מתוך 50 החברות הגדולות במדד, עם ציון איכות 60 ומעלה (רווחיות, צמיחה, מינוף, תזרים), שהכי רחוקות מהשיא של 52 השבועות.`,
+        giants || `<div class="muted-sm">אין כרגע.</div>`,
+        `במחקר על 2000–2026: מתוך 147 מקרים שבהם ענקית ירדה 20% מהשיא, ב-87 היא עלתה אחר כך 30% (בממוצע אחרי יותר משנה), וב-52 לא, תוך שנתיים. היו שהמשיכו לרדת 80%–95% (Cisco ו-Corning ב-2001). קנייה לפי רשימה כזו הניבה פחות מהמדד. זה מידע, לא המלצת קנייה.`)
+    + card(ORANGE, "המניות שלך: מרחק מהשיא",
+        `האחזקות שלך${(pv.mine || []).some(m => m.source === "watchlist") ? ` ו"המניות שלי"` : ""}, מהקרובה לשיא ועד הרחוקה.`,
+        mine || `<div class="muted-sm">אין כרגע.</div>`,
+        `שיא אינו סיבה למכירה. שקול רק אם המניה תופסת חלק גדול מדי בתיק.`)
+    + `<div class="muted-sm" style="line-height:1.6; margin:0 2px 10px;">נכון לסגירה של ${fmtDateIL(pv.session)}, עם מחיר חי כשיש. "סיבה" רק כשהאפליקציה מצאה תנועה חריגה עם כותרת. מידע בלבד, לא ייעוץ השקעות.</div>`;
+}
+
 // ---------- v6.28.0: 🧪 leveraged exposure - paper-only forward test (failed the research hold-out) ----------
 function renderLeverage(data) {
   const el = document.getElementById("leverageBody");
@@ -4270,6 +4322,7 @@ async function loadPredictions() {
     renderMyPortfolio(data.my_portfolio_snapshot, data.my_portfolio_sim);
     try { renderMyReview(data.my_portfolio_review); renderMyVsCoreChart(data); } catch (e) { console.error("my review render failed", e); }
     try { renderLeverage(data); } catch (e) { console.error("leverage render failed", e); }
+    try { renderPeaks(data); } catch (e) { console.error("peaks render failed", e); }
     window.__dashboardData.monthlyPortfolioSim = data.monthly_portfolio_sim || null;
     renderHomeDashboardTiles();
   } catch (e) {
@@ -5451,6 +5504,7 @@ const SUBTABS = {
   ],
   lab: [
     { id: "longterm", label: "טווח ארוך", icon: "🏛" },
+    { id: "peaks", label: "מרחק מהשיא", icon: "📋" },
     { id: "leverage", label: "חשיפה ממונפת", icon: "🧪" },
     { id: "winners", label: "מניות מנצחות", icon: "🏆" },
     { id: "exit", label: "מבחן יציאה", icon: "🎯" },

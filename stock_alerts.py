@@ -48,7 +48,7 @@ BASE_DIR = Path(__file__).parent
 # of having to infer it after the fact from which fields happen to be
 # present (see the v5.4.3-era "why is overall_score missing" investigation
 # this was added to prevent having to repeat).
-BACKEND_VERSION = "5.37.0"
+BACKEND_VERSION = "5.38.0"
 
 WATCHLIST_FILE = BASE_DIR / "watchlist.json"
 TA_TICKERS_FILE = BASE_DIR / "ta_tickers.json"
@@ -267,6 +267,7 @@ def collect_price_tickers(prediction_store=None):
         curated_tickers += [x["ticker"] for k in ("A", "B") for x in ((book.get(k) or {}).get("pending") or [])]
         curated_tickers += [h["ticker"] for h in ((prediction_store.get("picks_long") or {}).get("holdings") or [])]
         curated_tickers += [h.get("ticker") for h in (load_json(MY_PORTFOLIO_FILE, []) or []) if h.get("ticker")]
+        curated_tickers += [g["ticker"] for g in ((prediction_store.get("peaks_view") or {}).get("giants") or [])]
         for fname, keys in (("winners.json", ("positions", "pending")), ("insider.json", ("positions",))):
             side = load_json(BASE_DIR / fname, {}) or {}
             curated_tickers += [x["ticker"] for k in keys for x in (side.get(k) or []) if x.get("ticker")]
@@ -587,6 +588,97 @@ def build_my_portfolio_review(store, holdings):
         "mine_pct": sim.get("total_return_pct"), "spy_pct": spy_pct, "core_pct": core_pct,
         "holdings": rows,
     }
+
+
+# ---------- v5.38.0: "distance from the high" - information only (Tomer, 4.12.2026) ----------
+# Two lists, no advice: the S&P 500 giants farthest below their 52-week high, and your own
+# stocks by distance from theirs. Research (2026-11-27-megacap-dip.md): buying such a list
+# did NOT beat the index, so the screen says so and never says buy/sell.
+PEAKS_GIANTS_POOL = 50        # the largest S&P 500 companies by market cap
+PEAKS_MIN_QUALITY = 60.0      # quality score: profitability, growth, leverage, cash flow
+PEAKS_ROWS = 5
+
+
+def select_giants_far_from_high(fundamentals, today_entries, n=PEAKS_ROWS):
+    """Pure. fundamentals: {ticker: {market_cap, quality_score, name, sector}} (the S&P 500 set);
+    today_entries: today's history rows (price, year_high). The n largest-quality giants most below
+    their 52-week high."""
+    by_t = {e["ticker"]: e for e in today_entries if e.get("price") and e.get("year_high")}
+    pool = sorted((t for t, f in fundamentals.items() if f.get("market_cap") and t in by_t),
+                  key=lambda t: -fundamentals[t]["market_cap"])[:PEAKS_GIANTS_POOL]
+    rows = []
+    for t in pool:
+        f, e = fundamentals[t], by_t[t]
+        if (f.get("quality_score") or 0) < PEAKS_MIN_QUALITY:
+            continue
+        rows.append({"ticker": t, "name": f.get("name") or e.get("company_name"), "sector": f.get("sector"),
+                     "price": e["price"], "year_high": e["year_high"], "quality_score": f.get("quality_score"),
+                     "from_high_pct": round((e["price"] / e["year_high"] - 1) * 100, 2)})
+    return sorted(rows, key=lambda r: r["from_high_pct"])[:n]
+
+
+def peak_facts(closes, today=None):
+    """Pure: date of the 52-week closing high and the change since the last close of last year."""
+    c = closes.dropna()
+    if c.empty:
+        return {"high_date": None, "ytd_pct": None}
+    last_year = c.iloc[-252:]
+    high_date = last_year.idxmax().strftime("%Y-%m-%d")
+    year = (today or c.index[-1].date()).year
+    prev = c[c.index < pd.Timestamp(year=year, month=1, day=1)]
+    ytd = round((float(c.iloc[-1]) / float(prev.iloc[-1]) - 1) * 100, 2) if len(prev) else None
+    return {"high_date": high_date, "ytd_pct": ytd}
+
+
+def move_reason(events, ticker, since_iso):
+    """Pure: the latest categorized unusual move for this ticker since a date, if the app has one."""
+    hits = [e for e in events or [] if e.get("ticker") == ticker and (e.get("date") or "") >= since_iso
+            and e.get("category_label")]
+    if not hits:
+        return None
+    e = max(hits, key=lambda x: x["date"])
+    return {"date": e["date"], "label": e["category_label"], "pct": e.get("pct")}
+
+
+def build_peaks_view(store, today_entries):
+    today_str = date.today().isoformat()
+    old = store.get("peaks_view") or {}
+    if old.get("computed_on") == today_str:
+        return
+    fundamentals = store.get("fundamentals_cache") or {}
+    giants = select_giants_far_from_high(fundamentals, today_entries)
+    since = (date.today() - timedelta(days=120)).isoformat()
+    for g in giants:
+        g["reason"] = move_reason(store.get("move_events"), g["ticker"], since)
+
+    rv = store.get("my_portfolio_review") or {}
+    mine = [{"ticker": h["ticker"], "from_high_pct": h.get("from_high_pct"), "weight_pct": h.get("weight_pct"),
+             "concentrated": "concentrated" in (h.get("flags") or []), "source": "portfolio"}
+            for h in rv.get("holdings") or [] if h.get("from_high_pct") is not None]
+    if len(mine) < PEAKS_ROWS:
+        by_t = {e["ticker"]: e for e in today_entries if e.get("price") and e.get("year_high")}
+        have = {m["ticker"] for m in mine}
+        for w in load_json(WATCHLIST_FILE, []) or []:
+            t = w.get("ticker")
+            if t and t not in have and t in by_t:
+                e = by_t[t]
+                mine.append({"ticker": t, "from_high_pct": round((e["price"] / e["year_high"] - 1) * 100, 2),
+                             "weight_pct": None, "concentrated": False, "source": "watchlist"})
+                have.add(t)
+    # every real holding is shown (the >20% one must never be cut off); the watchlist only fills up to 5
+    mine = sorted(mine, key=lambda m: -m["from_high_pct"])
+
+    for row in giants + mine:
+        try:
+            hist = yf.Ticker(row["ticker"]).history(period="14mo", auto_adjust=True)["Close"]
+            hist.index = hist.index.tz_localize(None)
+            row.update(peak_facts(hist, date.today()))
+        except Exception as e:
+            print(f"peaks {row['ticker']} failed: {type(e).__name__}")
+            row.setdefault("high_date", None)
+            row.setdefault("ytd_pct", None)
+    session = max((e.get("date") for e in today_entries), default=None)
+    store["peaks_view"] = {"computed_on": today_str, "session": session, "giants": giants, "mine": mine}
 
 
 # ---------- v5.34.0: one Telegram summary a week (Sunday morning, Israel) ----------
@@ -7651,6 +7743,11 @@ def main():
         print(f"My-portfolio update failed, continuing without it: {type(e).__name__}: {e}")
 
     today_entries_for_mp = [e for e in prediction_store["history"] if e["date"] == today_str]
+
+    try:
+        build_peaks_view(prediction_store, today_entries_for_mp)   # v5.38.0
+    except Exception as e:
+        print(f"Peaks view failed: {type(e).__name__}: {e}")
 
     try:
         manage_long_term_picks(prediction_store, today_entries_for_mp)
