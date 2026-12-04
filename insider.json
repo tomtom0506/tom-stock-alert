@@ -4211,6 +4211,50 @@
    "ticker": "UVV",
    "filing_date": "2026-12-02",
    "accession": "0001193125-26-485222.txt"
+  },
+  {
+   "owner": "1208325",
+   "owners_all": "1208325",
+   "value": 162700.0,
+   "title": "",
+   "issuer_cik": "0001803696",
+   "symbol": "ADEA",
+   "ticker": "ADEA",
+   "filing_date": "2026-12-03",
+   "accession": "0001193125-26-486933.txt"
+  },
+  {
+   "owner": "1232246",
+   "owners_all": "1232246",
+   "value": 98271.0,
+   "title": "",
+   "issuer_cik": "0001803696",
+   "symbol": "ADEA",
+   "ticker": "ADEA",
+   "filing_date": "2026-12-03",
+   "accession": "0001193125-26-486939.txt"
+  },
+  {
+   "owner": "1504970",
+   "owners_all": "1504970",
+   "value": 288750.0,
+   "title": "",
+   "issuer_cik": "0001288847",
+   "symbol": "FIVN",
+   "ticker": "FIVN",
+   "filing_date": "2026-12-03",
+   "accession": "0001504970-26-000006.txt"
+  },
+  {
+   "owner": "1364501",
+   "owners_all": "1364501",
+   "value": 4079050.0,
+   "title": "",
+   "issuer_cik": "0001999001",
+   "symbol": "FUN",
+   "ticker": "FUN",
+   "filing_date": "2026-12-03",
+   "accession": "0001999001-26-000127.txt"
   }
  ],
  "processed": [
@@ -4268,7 +4312,8 @@
   "2026-11-27",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "positions": [
   {
@@ -4654,6 +4699,18 @@
    "tier": "small",
    "liquid": true,
    "dd_from_high_pct": -14.8
+  },
+  {
+   "ticker": "FIVN",
+   "filing_date": "2026-12-03",
+   "insiders": 2,
+   "ceo_cfo": true,
+   "value": 1783772,
+   "score": 4.63,
+   "strong": true,
+   "tier": "small",
+   "liquid": true,
+   "dd_from_high_pct": -33.9
   },
   {
    "ticker": "BXMT",
@@ -5088,6 +5145,18 @@
    "dd_from_high_pct": -49.4
   },
   {
+   "ticker": "ADEA",
+   "filing_date": "2026-12-03",
+   "insiders": 2,
+   "ceo_cfo": false,
+   "value": 260971,
+   "score": 2.54,
+   "strong": false,
+   "tier": "small",
+   "liquid": true,
+   "dd_from_high_pct": -52.1
+  },
+  {
    "ticker": "SANM",
    "filing_date": "2026-11-25",
    "insiders": 2,
@@ -5185,5 +5254,5 @@
   "expected_per_month": 9,
   "warning": false
  },
- "updated_at": "2026-12-03T21:45:28.017047+00:00"
+ "updated_at": "2026-12-04T11:18:30.333742+00:00"
 }
