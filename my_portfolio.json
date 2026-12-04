@@ -2,31 +2,147 @@
   {
     "ticker": "SPCX",
     "name": "SpaceX",
-    "quantity": 34
+    "quantity": 34,
+    "category": "מניה בודדת",
+    "equity_pct": 100
   },
   {
     "ticker": "GOOGL",
     "name": "Alphabet",
-    "quantity": 15
+    "quantity": 15,
+    "category": "מניה בודדת",
+    "equity_pct": 100
   },
   {
     "ticker": "ZVRA",
     "name": "Zevra Therapeutics",
-    "quantity": 675
+    "quantity": 675,
+    "category": "מניה בודדת",
+    "equity_pct": 100
   },
   {
     "ticker": "XLI",
     "name": "Industrial Select Sector SPDR",
-    "quantity": 30
+    "quantity": 30,
+    "category": "קרן סל ענפית",
+    "equity_pct": 100
   },
   {
     "ticker": "FTAL.TA",
     "name": "פתאל החזקות",
-    "quantity": 20
+    "quantity": 20,
+    "category": "מניה בודדת",
+    "equity_pct": 100
   },
   {
     "ticker": "AZRG.TA",
     "name": "עזריאלי קבוצה",
-    "quantity": 47
+    "quantity": 47,
+    "category": "מניה בודדת",
+    "equity_pct": 100
+  },
+  {
+    "name": "מגדל כספית דולרית",
+    "category": "קרן כספית",
+    "manual_value_ils": 100410.22,
+    "value_date": "2026-12-04",
+    "equity_pct": 0
+  },
+  {
+    "name": "הראל כספית מגמת ריבית",
+    "category": "קרן כספית",
+    "manual_value_ils": 88649.71,
+    "value_date": "2026-12-04",
+    "equity_pct": 0
+  },
+  {
+    "name": "מור תיק השקעות 50%",
+    "category": "קרן מעורבת",
+    "manual_value_ils": 77288.16,
+    "value_date": "2026-12-04",
+    "equity_pct": 50,
+    "note": "לפי השם"
+  },
+  {
+    "name": "אי.בי.אי. מחקה משולבת",
+    "category": "קרן מעורבת",
+    "manual_value_ils": 63593.05,
+    "value_date": "2026-12-04",
+    "equity_pct": null,
+    "note": "הרכב לא ידוע"
+  },
+  {
+    "name": "תכלית S&P 500",
+    "category": "מחקה מדד",
+    "manual_value_ils": 60911.32,
+    "value_date": "2026-12-04",
+    "equity_pct": 100
+  },
+  {
+    "name": "ילין לפידות י A ומעלה",
+    "category": "אג\"ח",
+    "manual_value_ils": 57197.66,
+    "value_date": "2026-12-04",
+    "equity_pct": null,
+    "note": "הרכב לא ידוע"
+  },
+  {
+    "name": "אי.בי.אי. מחקה ת\"א 125",
+    "category": "מחקה מדד",
+    "manual_value_ils": 44189.63,
+    "value_date": "2026-12-04",
+    "equity_pct": 100
+  },
+  {
+    "name": "דיאמונד אג\"ח ללא מניות",
+    "category": "אג\"ח",
+    "manual_value_ils": 40698.47,
+    "value_date": "2026-12-04",
+    "equity_pct": 0
+  },
+  {
+    "name": "מיטב י 20/80",
+    "category": "קרן מעורבת",
+    "manual_value_ils": 38249.8,
+    "value_date": "2026-12-04",
+    "equity_pct": 20,
+    "note": "לפי השם"
+  },
+  {
+    "name": "מיטב ת\"א 125 מומנטום",
+    "category": "מחקה מדד",
+    "manual_value_ils": 36193.0,
+    "value_date": "2026-12-04",
+    "equity_pct": 100
+  },
+  {
+    "name": "כלל ביטוח אג\"ח ג",
+    "category": "אג\"ח",
+    "manual_value_ils": 29882.91,
+    "value_date": "2026-12-04",
+    "equity_pct": 0
+  },
+  {
+    "name": "אי.בי.אי. סין",
+    "category": "מחקה מדד",
+    "manual_value_ils": 18641.3,
+    "value_date": "2026-12-04",
+    "equity_pct": 100
+  },
+  {
+    "name": "מיטב תיק השקעות עד 5…",
+    "category": "קרן מעורבת",
+    "manual_value_ils": 17032.88,
+    "value_date": "2026-12-04",
+    "equity_pct": null,
+    "note": "הרכב לא ידוע"
+  },
+  {
+    "name": "Sprott Rare Earth",
+    "category": "קרן סל ענפית",
+    "manual_value_ils": 11993.23,
+    "value_date": "2026-12-04",
+    "equity_pct": 100,
+    "note": "נקנתה לאחרונה; הסימול לא ידוע"
   }
 ]

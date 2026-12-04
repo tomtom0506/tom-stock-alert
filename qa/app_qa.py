@@ -147,7 +147,7 @@ with sync_playwright() as pw:
     if (_store.get("my_portfolio_review") or {}).get("mine_pct") is not None:
         pg.evaluate("() => switchTab('mine')"); pg.wait_for_timeout(400)
         _rv = pg.evaluate("() => { const e = document.getElementById('myReviewSection'); return e && e.offsetParent !== null ? e.innerText : ''; }")
-        check("התיק שלך מול הליבה" in _rv and "לא ייעוץ השקעות" in _rv, "mine: portfolio-vs-core card shown, with the disclaimer")
+        check("המניות שלך מול הליבה" in _rv and "לא ייעוץ השקעות" in _rv, "mine: portfolio-vs-core card shown, with the disclaimer")
     # v6.27.0: the charts draw (SVG present, real paths) wherever their data exists
     pg.evaluate("() => switchTab('results')"); pg.wait_for_timeout(400)
     _bars = pg.evaluate("() => document.querySelectorAll('#resultsGapBars [title]').length")
@@ -201,6 +201,13 @@ with sync_playwright() as pw:
     check(not _ta_dollar, f"lab: .TA prices shown in ₪, not $ {_ta_dollar}")
     _bad = [w for w in ("הזדמנות", "פוטנציאל", "קנה ", "מכור ") if w in _pk]
     check(not _bad, f"lab: distance-from-high has no buy/sell wording {_bad}")
+    # v6.31.0: the whole portfolio, with its pie and checks, whenever the engine built it
+    if (_store.get("my_allocation") or {}).get("total_ils"):
+        pg.evaluate("() => switchTab('mine')"); pg.wait_for_timeout(400)
+        _al = pg.evaluate("() => { const e = document.getElementById('myAllocationSection'); return e && e.offsetParent !== null ? e.innerText : ''; }")
+        _np = pg.evaluate("() => document.querySelectorAll('#myAllocationSection svg path').length")
+        check("כל התיק" in _al and "בדיקות והמלצות" in _al and _np == len(_store["my_allocation"]["by_category"]), f"mine: whole-portfolio card with pie ({_np} slices) and checks")
+        check("undefined" not in _al, "mine: whole-portfolio card has no undefined (funds have no ticker)")
     # v6.26.0: Top10 was stopped 20.11.2026 - it must not come back on any screen
     pg.evaluate("() => switchTab('lab')"); pg.wait_for_timeout(300)
     check("top10" not in pg.evaluate("() => (SUBTABS.lab || []).map(s => s.id).join(',')"), "Top10: no lab sub-tab")
