@@ -646,5 +646,17 @@
     "hold_queue_count": 47,
     "verdict_buy_count": 11,
     "verdict_avoid_count": 0
+  },
+  {
+    "date": "2026-12-09",
+    "market_regime_bullish": true,
+    "sp500_pct_change": 0.37,
+    "ta125_pct_change": -0.78,
+    "strong_daily_accuracy": 90.0,
+    "data_suspect_count": 2,
+    "sell_queue_count": 33,
+    "hold_queue_count": 50,
+    "verdict_buy_count": 11,
+    "verdict_avoid_count": 0
   }
 ]
