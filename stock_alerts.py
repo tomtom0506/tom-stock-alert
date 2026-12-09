@@ -48,7 +48,7 @@ BASE_DIR = Path(__file__).parent
 # of having to infer it after the fact from which fields happen to be
 # present (see the v5.4.3-era "why is overall_score missing" investigation
 # this was added to prevent having to repeat).
-BACKEND_VERSION = "5.38.0"
+BACKEND_VERSION = "5.39.0"
 
 WATCHLIST_FILE = BASE_DIR / "watchlist.json"
 TA_TICKERS_FILE = BASE_DIR / "ta_tickers.json"
@@ -469,6 +469,11 @@ def update_my_portfolio(store):
         **snapshot,
         "updated_at": datetime.now(timezone.utc).isoformat(),
     }
+    try:
+        store["my_allocation"] = build_my_allocation(holdings, snapshot.get("rows") or [],
+                                                     (store.get("exposure") or {}).get("recommended_exposure_pct"))
+    except Exception as e:
+        print(f"My allocation failed: {type(e).__name__}: {e}")
 
     sim = store.setdefault("my_portfolio_sim", {
         "value": 100.0, "pending_date": None, "pending_return_pct": None, "daily_log": [],
@@ -507,6 +512,65 @@ def update_my_portfolio(store):
         build_my_portfolio_review(store, holdings)
     except Exception as e:
         print(f"My-portfolio review failed: {type(e).__name__}: {e}")
+
+
+# ---------- v5.39.0: the WHOLE portfolio (Tomer, 4.12.2026) - stocks live, funds by hand ----------
+# Israeli mutual funds have no Yahoo price (checked 4.12.2026: none of the 13 among ~2,000
+# fund symbols), so they carry the value from Tomer's bank screenshots (manual_value_ils +
+# value_date) until a TASE API source exists. Stocks keep their live price. Returns of the
+# stock slice (my_portfolio_sim) are unchanged; this is the allocation view.
+ALLOC_MAX_SINGLE_PCT = 10.0      # one single stock above this share of the WHOLE portfolio
+ALLOC_MAX_STOCKS_PCT = 20.0      # single stocks + sector ETFs above this share
+STOCKY_CATEGORIES = ("מניה בודדת", "קרן סל ענפית")
+
+
+def build_my_allocation(holdings, snapshot_rows, rule_pct):
+    """Pure. holdings: my_portfolio.json; snapshot_rows: live-priced stock rows (ticker, ok, value_ils)."""
+    live = {r["ticker"]: r for r in snapshot_rows if r.get("ok") and r.get("value_ils") is not None}
+    rows = []
+    for h in holdings:
+        t = (h.get("ticker") or "").strip()
+        if t:
+            if t not in live:
+                continue                                   # no price right now: never counted with a guess
+            v, is_live, when = live[t]["value_ils"], True, None
+        elif h.get("manual_value_ils") is not None:
+            v, is_live, when = float(h["manual_value_ils"]), False, h.get("value_date")
+        else:
+            continue
+        rows.append({"name": h.get("name") or t, "ticker": t or None, "category": h.get("category") or "אחר",
+                     "equity_pct": h.get("equity_pct"), "value_ils": round(v, 2), "live": is_live, "value_date": when,
+                     "note": h.get("note")})
+    total = sum(r["value_ils"] for r in rows)
+    if not total:
+        return None
+    for r in rows:
+        r["weight_pct"] = round(r["value_ils"] / total * 100, 2)
+    rows.sort(key=lambda r: -r["value_ils"])
+    cats = {}
+    for r in rows:
+        cats[r["category"]] = cats.get(r["category"], 0) + r["value_ils"]
+    by_cat = sorted(({"category": c, "value_ils": round(v, 2), "pct": round(v / total * 100, 2)} for c, v in cats.items()),
+                    key=lambda x: -x["value_ils"])
+    known = sum(r["value_ils"] * r["equity_pct"] / 100 for r in rows if r["equity_pct"] is not None)
+    unknown = sum(r["value_ils"] for r in rows if r["equity_pct"] is None)
+    singles = [r for r in rows if r["category"] == "מניה בודדת"]
+    top = max(singles, key=lambda r: r["value_ils"]) if singles else None
+    mm = cats.get("קרן כספית", 0)
+    stocks = sum(cats.get(c, 0) for c in STOCKY_CATEGORIES)
+    lo, hi = known / total * 100, (known + unknown) / total * 100
+    exposure_state = None if rule_pct is None else ("high" if rule_pct < lo else ("low" if rule_pct > hi else "in"))
+    manual_dates = sorted({r["value_date"] for r in rows if not r["live"] and r["value_date"]})
+    return {
+        "total_ils": round(total, 2), "rows": rows, "by_category": by_cat,
+        "equity_low_pct": round(lo, 1), "equity_high_pct": round(hi, 1), "rule_pct": rule_pct, "exposure_state": exposure_state,
+        "money_market_pct": round(mm / total * 100, 1), "money_market_ils": round(mm, 2),
+        "stocks_pct": round(stocks / total * 100, 1), "stocks_state": "high" if stocks / total * 100 > ALLOC_MAX_STOCKS_PCT else "ok",
+        "top_single": ({"name": top["ticker"] or top["name"], "pct": top["weight_pct"],
+                        "state": "high" if top["weight_pct"] > ALLOC_MAX_SINGLE_PCT else "ok"} if top else None),
+        "manual_value_date": manual_dates[-1] if manual_dates else None,
+        "live_share_pct": round(sum(r["value_ils"] for r in rows if r["live"]) / total * 100, 1),
+    }
 
 
 # ---------- v5.34.0: "my portfolio vs the core" (facts only, no advice) ----------
@@ -564,11 +628,16 @@ def build_my_portfolio_review(store, holdings):
     today_str = date.today().isoformat()
     tickers = sorted(h.get("ticker") for h in holdings if h.get("ticker"))
     old = store.get("my_portfolio_review") or {}
+    if (store.get("my_allocation") or {}).get("rows") and old.get("weights_basis") != "whole":
+        old = {}   # v5.39.0: recompute once with whole-portfolio weights
     if not start or (old.get("computed_on") == today_str and old.get("tickers") == tickers):
         return
     core_pct, spy_pct = core_return_since(store.get("spy_closes") or {},
                                           (store.get("exposure") or {}).get("series") or [], start)
     weights = {r["ticker"]: r.get("weight_pct") for r in (store.get("my_portfolio_snapshot") or {}).get("rows", []) if r.get("ok")}
+    alloc_rows = (store.get("my_allocation") or {}).get("rows") or []
+    if alloc_rows:   # v5.39.0: share of the WHOLE portfolio, not of the stocks alone (ZVRA: 2.8%, not 23%)
+        weights = {r["ticker"]: r["weight_pct"] for r in alloc_rows if r.get("ticker")}
     rows = []
     for t in tickers:
         try:
@@ -585,6 +654,7 @@ def build_my_portfolio_review(store, holdings):
         rows.append({"ticker": t, **r})
     store["my_portfolio_review"] = {
         "computed_on": today_str, "start_date": start, "tickers": tickers,
+        "weights_basis": "whole" if alloc_rows else "stocks",
         "mine_pct": sim.get("total_return_pct"), "spy_pct": spy_pct, "core_pct": core_pct,
         "holdings": rows,
     }
