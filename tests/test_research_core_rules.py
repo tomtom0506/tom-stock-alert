@@ -14,6 +14,8 @@ import leverage_exposure_research as L  # noqa: E402
 import leverage_1950_research as L50  # noqa: E402
 import january_losers_research as J  # noqa: E402
 import megacap_dip_research as M  # noqa: E402
+import tase_ipo_research as T  # noqa: E402
+import tase_data_probe as P  # noqa: E402
 
 
 def bdays(n, start="2020-01-01"):
@@ -438,6 +440,61 @@ class MegacapDip(unittest.TestCase):
         self.assertFalse(M.verdict({"cagr": 0.10, "max_dd": -0.55}, spy, 0.10))
         self.assertFalse(M.verdict({"cagr": 0.0999, "max_dd": -0.4}, spy, 0.05))
         self.assertFalse(M.verdict({"cagr": 0.12, "max_dd": -0.551}, spy, 0.05))
+
+
+class TaseIpos(unittest.TestCase):
+    def test_symbol(self):
+        self.assertEqual(T.yahoo_symbol(" nxsn "), "NXSN.TA")
+        self.assertEqual(T.yahoo_symbol("TEVA.TA"), "TEVA.TA")
+
+    def test_entry_on_second_day_and_excess(self):
+        d = bdays(10, "2020-03-02")
+        px = pd.Series([10, 15, 16, 17, 18, 19, 20, 21, 22, 24.0], index=d)   # listing-day pop skipped
+        idx = pd.Series(np.linspace(100, 109, 10), index=d)
+        r = T.ipo_returns(px, idx, "2020-03-02", 3)
+        self.assertEqual(r["entry"], "2020-03-03")
+        self.assertEqual(r["exit"], "2020-03-06")
+        self.assertAlmostEqual(r["ret"], 18 / 15 - 1)
+        self.assertAlmostEqual(r["excess"], 18 / 15 - 1 - T.round_trip_cost() - (idx.iloc[4] / idx.iloc[1] - 1))
+        self.assertTrue(r["complete"])
+
+    def test_delisted_uses_last_price(self):
+        d = bdays(6, "2020-03-02")
+        px = pd.Series([10, 10, 8, 5, np.nan, np.nan], index=d)
+        idx = pd.Series(100.0, index=d)
+        r = T.ipo_returns(px, idx, "2020-03-02", 252)
+        self.assertFalse(r["complete"])
+        self.assertAlmostEqual(r["ret"], -0.5)
+
+    def test_no_data(self):
+        d = bdays(3)
+        self.assertIsNone(T.ipo_returns(pd.Series([np.nan, np.nan, 5.0], index=d), pd.Series(1.0, index=d), d[0], 1))
+
+    def test_horizon_done(self):
+        self.assertTrue(T.horizon_done("2022-01-03", 756, pd.Timestamp("2026-12-01")))
+        self.assertFalse(T.horizon_done("2024-06-01", 756, pd.Timestamp("2026-12-01")))
+
+    def test_verdict_needs_more_than_55pct(self):
+        rows = [{"year": y, "excess": e} for y, e in [(2015, 0.1), (2016, -0.1), (2017, 0.2), (2018, -0.2),
+                                                       (2019, 0.1), (2020, -0.3), (2021, 0.05), (2022, -0.1),
+                                                       (2023, 0.1)]]
+        ok, share = T.verdict(T.cohort_table(rows))
+        self.assertAlmostEqual(share, 5 / 9)
+        self.assertTrue(ok)                                # 55.6% > 55%
+        rows[-1]["excess"] = -0.1
+        self.assertFalse(T.verdict(T.cohort_table(rows))[0])
+
+
+class TaseProbe(unittest.TestCase):
+    def test_matching_flows(self):
+        payload = {"data": {"dataflows": [
+            {"id": "NR", "name": "Non-resident investment in Israeli equities"},
+            {"id": "CPI", "name": "Consumer price index"},
+            {"id": "INST", "names": {"he": "החזקות גופים מוסדיים במניות"}}]}}
+        flows, total = P.matching_flows(payload)
+        self.assertEqual(total, 3)
+        self.assertEqual([f["id"] for f in flows], ["NR", "INST"])
+        self.assertEqual(P.matching_flows({})[1], 0)
 
 
 if __name__ == "__main__":
