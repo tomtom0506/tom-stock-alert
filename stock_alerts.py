@@ -48,7 +48,7 @@ BASE_DIR = Path(__file__).parent
 # of having to infer it after the fact from which fields happen to be
 # present (see the v5.4.3-era "why is overall_score missing" investigation
 # this was added to prevent having to repeat).
-BACKEND_VERSION = "5.39.0"
+BACKEND_VERSION = "5.40.0"
 
 WATCHLIST_FILE = BASE_DIR / "watchlist.json"
 TA_TICKERS_FILE = BASE_DIR / "ta_tickers.json"
@@ -470,8 +470,16 @@ def update_my_portfolio(store):
         "updated_at": datetime.now(timezone.utc).isoformat(),
     }
     try:
-        store["my_allocation"] = build_my_allocation(holdings, snapshot.get("rows") or [],
+        priced = holdings
+        try:
+            priced = update_tase_fund_prices(store, holdings)
+        except Exception as e:
+            print(f"TASE fund prices failed: {type(e).__name__}: {e}")
+        store["my_allocation"] = build_my_allocation(priced, snapshot.get("rows") or [],
                                                      (store.get("exposure") or {}).get("recommended_exposure_pct"))
+        if store["my_allocation"] is not None:
+            tf = store.get("tase_funds") or {}
+            store["my_allocation"]["fund_prices"] = {"status": tf.get("status"), "checked_at": tf.get("checked_at")}
     except Exception as e:
         print(f"My allocation failed: {type(e).__name__}: {e}")
 
@@ -540,7 +548,8 @@ def build_my_allocation(holdings, snapshot_rows, rule_pct):
             continue
         rows.append({"name": h.get("name") or t, "ticker": t or None, "category": h.get("category") or "אחר",
                      "equity_pct": h.get("equity_pct"), "value_ils": round(v, 2), "live": is_live, "value_date": when,
-                     "note": h.get("note")})
+                     "note": h.get("note"), "source": "live" if is_live else (h.get("price_source") or "manual"),
+                     "fee_pct": h.get("fee_pct"), "exposure_profile": h.get("exposure_profile")})
     total = sum(r["value_ils"] for r in rows)
     if not total:
         return None
@@ -560,7 +569,8 @@ def build_my_allocation(holdings, snapshot_rows, rule_pct):
     stocks = sum(cats.get(c, 0) for c in STOCKY_CATEGORIES)
     lo, hi = known / total * 100, (known + unknown) / total * 100
     exposure_state = None if rule_pct is None else ("high" if rule_pct < lo else ("low" if rule_pct > hi else "in"))
-    manual_dates = sorted({r["value_date"] for r in rows if not r["live"] and r["value_date"]})
+    manual_dates = sorted({r["value_date"] for r in rows if r["source"] == "manual" and r["value_date"]})
+    tase_rows = [r for r in rows if r["source"] == "tase"]
     return {
         "total_ils": round(total, 2), "rows": rows, "by_category": by_cat,
         "equity_low_pct": round(lo, 1), "equity_high_pct": round(hi, 1), "rule_pct": rule_pct, "exposure_state": exposure_state,
@@ -570,7 +580,127 @@ def build_my_allocation(holdings, snapshot_rows, rule_pct):
                         "state": "high" if top["weight_pct"] > ALLOC_MAX_SINGLE_PCT else "ok"} if top else None),
         "manual_value_date": manual_dates[-1] if manual_dates else None,
         "live_share_pct": round(sum(r["value_ils"] for r in rows if r["live"]) / total * 100, 1),
+        "tase_count": len(tase_rows),
+        "tase_price_date": min(r["value_date"] for r in tase_rows) if tase_rows else None,
+        "manual_count": sum(1 for r in rows if r["source"] == "manual"),
     }
+
+
+# ---------- v5.40.0: Israeli fund prices from the official TASE Data Hub API ----------
+# Product "Mutual Fund Prices" (Tomer's app, key in the TASE_API_KEY secret, sent in the
+# `apikey` header). A fund holding opts in with "tase_id" (the fund number). Its value is
+# the screenshot value scaled by the price change since then:
+#   value = manual_value_ils * price_now / anchor_price
+# anchor_price = the holding's own "anchor_price" (the price on value_date, if known),
+# else the first price fetched after value_date. A new screenshot (new value_date) re-anchors.
+# No key, no access, or any error -> the screenshot value stays, never a guess.
+TASE_API_BASE = "https://datawise.tase.co.il/v1"
+TASE_REFRESH_HOURS = 3
+
+
+def _tase_fund_record(r):
+    """Pure: one fund from the API -> the fields we use, or None without a usable price."""
+    try:
+        fid = int(r.get("mutualFundId"))
+    except (TypeError, ValueError):
+        return None
+    price = None
+    for k in ("purchasePrice", "redemptionPrice"):          # always the same rule, so ratios stay consistent
+        v = r.get(k)
+        if isinstance(v, (int, float)) and v > 0:
+            price = float(v)
+            break
+    if price is None:
+        return None
+    fee = sum(x for x in (r.get("managementFee"), r.get("trusteeFee")) if isinstance(x, (int, float)))
+    return {"id": fid, "name": r.get("fundLongName") or r.get("fundName"), "price": price,
+            "rates_as_of": str(r.get("ratesAsOf") or "")[:10] or None,
+            "ytd_pct": r.get("yearToDateReturn"), "fee_pct": round(fee, 3) if fee else None,
+            "exposure_profile": r.get("exposureProfile")}
+
+
+def parse_tase_funds(payload):
+    """Pure: an API response -> {fund id: record}."""
+    res = ((payload or {}).get("mutualFund") or {}).get("result") or []
+    out = {}
+    for r in res if isinstance(res, list) else []:
+        rec = _tase_fund_record(r) if isinstance(r, dict) else None
+        if rec:
+            out[rec["id"]] = rec
+    return out
+
+
+def fetch_tase_funds(api_key, fund_ids, timeout=25):
+    """Returns (status, {id: record}). status: ok / no_access / bad_key / error."""
+    hdr = {"apikey": api_key, "Accept": "application/json", "accept-language": "he-IL"}
+
+    def get(path):
+        r = requests.get(f"{TASE_API_BASE}{path}", headers=hdr, timeout=timeout)
+        if r.status_code == 401:
+            return "bad_key", None
+        if r.status_code == 403:
+            return ("no_access" if "cannot consume" in r.text.lower() else "error"), None
+        if r.status_code != 200:
+            return "error", None
+        return "ok", r.json()
+
+    status, payload = get("/mutual-fund/details")
+    if status != "ok":
+        return status, {}
+    found = {i: rec for i, rec in parse_tase_funds(payload).items() if i in fund_ids}
+    for fid in sorted(set(fund_ids) - set(found)):          # the list may lack prices: ask one by one
+        st, one = get(f"/mutual-fund/{fid}")
+        if st == "ok":
+            found.update(parse_tase_funds(one))
+    return "ok", found
+
+
+def apply_tase_prices(holdings, prices, anchors):
+    """Pure. Returns (holdings with fund values scaled by the TASE price, updated anchors)."""
+    anchors = dict(anchors or {})
+    out = []
+    for h in holdings:
+        tid, manual = h.get("tase_id"), h.get("manual_value_ils")
+        rec = prices.get(int(tid)) if tid not in (None, "") and str(tid).isdigit() else None
+        if rec is None or manual is None:
+            out.append(h)
+            continue
+        key, vd = str(int(tid)), h.get("value_date")
+        a = anchors.get(key)
+        if a is None or a.get("value_date") != vd:
+            own = h.get("anchor_price")
+            a = ({"price": float(own), "rates_as_of": vd, "value_date": vd} if own
+                 else {"price": rec["price"], "rates_as_of": rec["rates_as_of"], "value_date": vd})
+            anchors[key] = a
+        out.append({**h, "manual_value_ils": round(float(manual) * rec["price"] / a["price"], 2),
+                    "value_date": rec["rates_as_of"] or vd, "price_source": "tase",
+                    "fee_pct": rec["fee_pct"], "exposure_profile": rec["exposure_profile"]})
+    return out, anchors
+
+
+def update_tase_fund_prices(store, holdings, now=None):
+    """Refreshes at most every TASE_REFRESH_HOURS; always returns holdings to price the allocation with."""
+    ids = sorted({int(h["tase_id"]) for h in holdings if str(h.get("tase_id") or "").isdigit()})
+    tf = store.setdefault("tase_funds", {"status": None, "checked_at": None, "prices": {}, "anchors": {}})
+    key = os.environ.get("TASE_API_KEY", "").strip()
+    now = now or datetime.now(timezone.utc)
+    if not key:
+        tf["status"] = "no_key"
+    elif not ids:
+        tf["status"] = "no_ids"
+    else:
+        last = tf.get("checked_at")
+        due = not last or (now - datetime.fromisoformat(last)).total_seconds() > TASE_REFRESH_HOURS * 3600
+        if due:
+            status, found = fetch_tase_funds(key, ids)
+            tf["status"], tf["checked_at"] = status, now.isoformat()
+            if status == "ok" and found:
+                tf["prices"] = {str(i): r for i, r in found.items()}
+            print(f"TASE fund prices: {status}, {len(found)}/{len(ids)} funds")
+    # last good prices stay in use through a failed refresh (each shows its own price date)
+    prices = {int(i): r for i, r in (tf.get("prices") or {}).items()} if key else {}
+    priced, tf["anchors"] = apply_tase_prices(holdings, prices, tf.get("anchors"))
+    return priced
 
 
 # ---------- v5.34.0: "my portfolio vs the core" (facts only, no advice) ----------

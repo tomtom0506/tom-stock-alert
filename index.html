@@ -1018,12 +1018,15 @@
 </div>
 
 <script>
-const APP_VERSION = "6.31.0"; // bump this every time index.html is updated, so we can tell what's actually deployed
+const APP_VERSION = "6.32.0"; // bump this every time index.html is updated, so we can tell what's actually deployed
 
 // Detailed per-version logging starts here (v4.0). Everything before that
 // is grouped into summary entries below - add one new entry to the TOP of
 // this array every time APP_VERSION changes.
 const CHANGELOG = [
+  { version: "6.32.0", date: "2026-12-10", items: [
+    "💼 'כל התיק': הכנה למחירי קרנות אוטומטיים מה-API הרשמי של הבורסה (TASE Data Hub). קרן שמחוברת מתעדכנת לבד לפי שינוי המחיר מאז צילום המסך, ומסומנת 'בורסה' עם תאריך המחיר ודמי הניהול. עד שהבורסה תאשר את הגישה, הקרנות נשארות לפי צילומי המסך, ומופיעה הודעה שממתינים לאישור.",
+  ]},
   { version: "6.31.0", date: "2026-12-04", items: [
     "💼 'כל התיק' (לשונית התיק שלי): כל 20 האחזקות, כולל הקרנות, עם פאי לפי סוג אחזקה וטווח החשיפה למניות במרכזו, ובדיקות והמלצות: חשיפה מול כלל החשיפה, ריכוזיות, קרנות כספיות ומניות בודדות. המניות במחיר חי, הקרנות לפי צילומי המסך (לקרנות נאמנות ישראליות אין מחיר ב-Yahoo).",
     "🐞 ZVRA סומנה 'מעל 20% מהתיק' כי נספרו רק המניות. עכשיו הריכוזיות נמדדת מול התיק כולו (2.8%). הכרטיס שמשווה את המניות לליבה נקרא עכשיו 'המניות שלך מול הליבה'.",
@@ -3787,7 +3790,14 @@ function renderMyAllocation(a) {
   const bars = (a.rows || []).map(r => `<div style="display:grid; grid-template-columns:minmax(0,10em) minmax(0,1fr) auto; gap:8px; align-items:center; min-height:26px;">
       <div style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:13px;">${r.ticker || r.name}</div>
       <div style="height:10px; background:var(--viz-grid); border-radius:4px;"><div style="height:10px; width:${r.weight_pct / maxW * 100}%; border-radius:4px; background:${catColor(r.category)};"></div></div>
-      <div class="mono" style="font-size:12.5px; white-space:nowrap;">${pct1(r.weight_pct)} · ${ils(r.value_ils)}${r.live ? "" : ' <span class="muted-sm">ידני</span>'}</div></div>`).join("");
+      <div class="mono" style="font-size:12.5px; white-space:nowrap;">${pct1(r.weight_pct)} · ${ils(r.value_ils)}${r.live ? "" : r.source === "tase" ? ` <span class="muted-sm" title="מחיר הבורסה מ-${fmtDateIL(r.value_date)}${r.fee_pct != null ? ", דמי ניהול " + r.fee_pct + "% בשנה" : ""}">בורסה${r.fee_pct != null ? " · " + r.fee_pct + "%" : ""}</span>` : ' <span class="muted-sm">ידני</span>'}</div></div>`).join("");
+  const srcParts = [`מניות במחיר חי (${Math.round(a.live_share_pct)}% מהתיק)`];
+  if (a.tase_count) srcParts.push(`${a.tase_count === 1 ? "קרן אחת" : a.tase_count + " קרנות"} במחיר הבורסה מ-${fmtDateIL(a.tase_price_date)}`);
+  if (a.manual_count) srcParts.push(`${a.tase_count ? a.manual_count + " " : ""}קרנות לפי צילומי המסך מ-${a.manual_value_date ? fmtDateIL(a.manual_value_date) : "—"}`);
+  const FP_NOTE = { no_access: "מחירי קרנות אוטומטיים: ממתינים לאישור הבורסה לגישה. עד אז, לפי צילומי המסך.",
+    bad_key: "מחירי קרנות אוטומטיים: הבורסה לא מזהה את המפתח. צריך לבדוק את הסוד TASE_API_KEY בגיטהאב.",
+    error: "מחירי קרנות: הבורסה לא ענתה בבדיקה האחרונה. מוצג המחיר האחרון שהתקבל, עם התאריך שלו." };
+  const fpNote = FP_NOTE[(a.fund_prices || {}).status];
   const st = (ok) => `<span class="chip ${ok ? "ok" : "warn"}" style="display:inline-block; font-size:12px; padding:1px 8px; border-radius:999px; border:1px solid currentColor; color:${ok ? "var(--up)" : "#e0a92e"};">${ok ? "תקין" : "לבדיקה"}</span>`;
   const exp = a.exposure_state, top = a.top_single;
   const check = (title, ok, body, action) => `<div class="act-row" style="margin:0;">${st(ok)}<div style="font-weight:700; margin-top:4px;">${title}</div>
@@ -3798,7 +3808,8 @@ function renderMyAllocation(a) {
   el.innerHTML = `<div class="section-title">💼 כל התיק <span class="tag mine">שלך</span></div>
     <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px; margin:0 2px 6px;">
       <div class="mono" style="font-size:26px; font-weight:800;">${ils(a.total_ils)}</div>
-      <div class="muted-sm">מניות במחיר חי (${Math.round(a.live_share_pct)}% מהתיק) · קרנות לפי צילומי המסך מ-${a.manual_value_date ? fmtDateIL(a.manual_value_date) : "—"}</div></div>
+      <div class="muted-sm">${srcParts.join(" · ")}</div></div>
+    ${fpNote ? `<div class="muted-sm" style="margin:0 2px 8px; color:#e0a92e;">${fpNote}</div>` : ""}
     <div class="act-row" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:14px; align-items:center;">
       <svg viewBox="0 0 180 180" role="img" aria-label="חלוקת התיק לפי סוג אחזקה" style="width:100%; max-width:190px; justify-self:center; direction:ltr;">${donutSvg(cats.map(c => ({ value: c.value_ils, color: catColor(c.category) })), 180)}
         <text x="90" y="86" text-anchor="middle" font-size="12" fill="var(--text-faint)">מניות</text>
@@ -3812,7 +3823,7 @@ function renderMyAllocation(a) {
       ${check("מניות וקרנות ענפיות בודדות", a.stocks_state === "ok", `<b class="mono">${pct1(a.stocks_pct)}</b> מהתיק. המחקר לא מצא שיטה לבחירת מניות שמנצחת את המדד.`, a.stocks_state === "ok" ? "אין. החלק הזה קטן, וטוב שיישאר כך." : "החלק הזה מעל 20%. כדאי לשקול להעביר חלק לקרן מדד.")}
     </div>
     <details class="held-list"><summary><span>כל ${(a.rows || []).length} האחזקות</span></summary><div class="act-row" style="display:grid; gap:4px;">${bars}</div></details>
-    <div class="muted-sm" style="line-height:1.6; margin:4px 2px 14px;">"מניות" בפאי: כמה מהתיק מושקע במניות, כולל החלק המנייתי שבתוך הקרנות (הערכה לפי שם הקרן). שווי הקרנות מתעדכן כשאתה שולח צילומי מסך: לקרנות נאמנות ישראליות אין מחיר ב-Yahoo. בדיקות לפי כללים, לא ייעוץ השקעות אישי.</div>`;
+    <div class="muted-sm" style="line-height:1.6; margin:4px 2px 14px;">"מניות" בפאי: כמה מהתיק מושקע במניות, כולל החלק המנייתי שבתוך הקרנות (הערכה לפי שם הקרן). קרן שמסומנת "בורסה" מתעדכנת לבד לפי מחיר הבורסה (והמספר לידה הוא דמי הניהול השנתיים). קרן שמסומנת "ידני" מתעדכנת כשאתה שולח צילומי מסך. בדיקות לפי כללים, לא ייעוץ השקעות אישי.</div>`;
   el.classList.remove("hidden");
 }
 
