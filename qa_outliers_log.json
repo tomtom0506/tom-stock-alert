@@ -594,5 +594,19 @@
     "kind": "big_move",
     "pct": -58.3,
     "reason": null
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "AGXI",
+    "kind": "big_move",
+    "pct": -56.67,
+    "reason": null
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "MBX",
+    "kind": "big_move",
+    "pct": 63.3,
+    "reason": null
   }
 ]
