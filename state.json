@@ -4035,7 +4035,7 @@
   "US_HRL_bigmove_2026-12-03": true,
   "US_MSTR_bigmove_2026-12-03": true,
   "US_CRM_bigmove_2026-12-03": true,
-  "ANT_above_120": false,
+  "ANT_above_120": true,
   "US_SNDK_bigmove_2026-12-03": true,
   "US_NBIS_bigmove_2026-12-03": true,
   "US_TENB_bigmove_2026-12-03": true,
