@@ -16,6 +16,7 @@ import january_losers_research as J  # noqa: E402
 import megacap_dip_research as M  # noqa: E402
 import tase_ipo_research as T  # noqa: E402
 import tase_data_probe as P  # noqa: E402
+import megacap_cheap_pe_research as C  # noqa: E402
 
 
 def bdays(n, start="2020-01-01"):
@@ -495,6 +496,47 @@ class TaseProbe(unittest.TestCase):
         self.assertEqual(total, 3)
         self.assertEqual([f["id"] for f in flows], ["NR", "INST"])
         self.assertEqual(P.matching_flows({})[1], 0)
+
+
+class MegacapCheapPE(unittest.TestCase):
+    def test_is_cheap(self):
+        hist = [20.0] * 36
+        self.assertTrue(C.is_cheap(16.0, hist))                 # exactly 20% below the median
+        self.assertFalse(C.is_cheap(16.1, hist))
+        self.assertFalse(C.is_cheap(10.0, hist[:35]))           # not enough history
+        self.assertFalse(C.is_cheap(-5.0, hist))                # losses never count as cheap
+        self.assertTrue(C.is_cheap(15.0, hist + [np.nan, -3.0]))  # bad values ignored
+
+    def test_cheap_by_month_uses_only_past(self):
+        me = pd.date_range("2015-01-31", periods=40, freq="ME")
+        pe = pd.DataFrame({"A": [20.0] * 39 + [15.0], "B": [20.0] * 40}, index=me)
+        sets = {d: ["A", "B"] for d in me}
+        picks = C.cheap_by_month(pe, sets)
+        self.assertEqual(picks[me[-1]], ["A"])
+        self.assertEqual(picks[me[30]], [])                     # < 36 months of history yet
+        sets[me[-1]] = ["B"]                                    # A no longer a megacap
+        self.assertEqual(C.cheap_by_month(pe, sets)[me[-1]], [])
+
+    def test_monthly_targets(self):
+        d = pd.bdate_range("2020-01-29", "2020-02-05")
+        picks = {pd.Timestamp("2020-01-31"): ["A", "B"], pd.Timestamp("2020-02-03"): []}
+        tg = C.monthly_targets(d, picks)
+        self.assertNotIn(d[0], tg)                              # nothing before the first month end
+        self.assertEqual(tg[pd.Timestamp("2020-01-31")]["A"], 0.5)
+        self.assertEqual(tg[pd.Timestamp("2020-02-03")][B.ETF], 1.0)
+
+    def test_placebo_same_count(self):
+        me = pd.Timestamp("2020-01-31")
+        p = C.placebo_picks({me: ["A", "B"]}, {me: list("ABCDEFG")}, seed=1)
+        self.assertEqual(len(p[me]), 2)
+        self.assertTrue(set(p[me]) <= set("ABCDEFG"))
+        self.assertEqual(C.placebo_picks({me: []}, {me: ["A"]}, 1)[me], [])
+
+    def test_verdict(self):
+        spy = {"cagr": 0.12, "max_dd": -0.34}
+        self.assertTrue(C.verdict({"cagr": 0.14, "max_dd": -0.39}, spy, 0.13))
+        self.assertFalse(C.verdict({"cagr": 0.14, "max_dd": -0.39}, spy, 0.14))
+        self.assertFalse(C.verdict({"cagr": 0.1399, "max_dd": -0.30}, spy, 0.10))
 
 
 if __name__ == "__main__":

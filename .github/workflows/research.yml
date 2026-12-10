@@ -32,8 +32,9 @@ on:
           - megacap_dip_research
           - tase_data_probe
           - tase_ipo_research
+          - megacap_cheap_pe_research
       holdout:
-        description: "תקופת בקרה (5 שנים אחרונות) - פעם אחת בלבד, בסוף. רק ל-breadth_lowvol / strong_stocks / leverage_exposure / january_losers / megacap_dip"
+        description: "תקופת בקרה (5 שנים אחרונות) - פעם אחת בלבד, בסוף. רק ל-breadth_lowvol / strong_stocks / leverage_exposure / january_losers / megacap_dip / megacap_cheap_pe"
         type: boolean
         default: false
 
