@@ -1072,7 +1072,7 @@
   "PLTR_above_186": true,
   "US_PBLS_bigmove_2026-09-23": true,
   "US_RLAY_bigmove_2026-09-23": true,
-  "PLTR_above_185.5": true,
+  "PLTR_above_185.5": false,
   "US_FSLY_bigmove_2026-09-23": true,
   "US_ERAS_bigmove_2026-09-23": true,
   "US_FSLY_bigmove_2026-09-24": true,
@@ -4035,7 +4035,7 @@
   "US_HRL_bigmove_2026-12-03": true,
   "US_MSTR_bigmove_2026-12-03": true,
   "US_CRM_bigmove_2026-12-03": true,
-  "ANT_above_120": true,
+  "ANT_above_120": false,
   "US_SNDK_bigmove_2026-12-03": true,
   "US_NBIS_bigmove_2026-12-03": true,
   "US_TENB_bigmove_2026-12-03": true,
@@ -4198,5 +4198,13 @@
   "US_VAC_bigmove_2026-12-10": true,
   "US_CBRS_bigmove_2026-12-10": true,
   "US_RIOT_bigmove_2026-12-10": true,
-  "US_CNR_bigmove_2026-12-10": true
+  "US_CNR_bigmove_2026-12-10": true,
+  "US_BIRK_bigmove_2026-12-10": true,
+  "US_UEC_bigmove_2026-12-10": true,
+  "US_CIEN_bigmove_2026-12-10": true,
+  "US_INIO_bigmove_2026-12-10": true,
+  "US_POWL_bigmove_2026-12-10": true,
+  "US_TEM_bigmove_2026-12-10": true,
+  "US_GRAL_bigmove_2026-12-10": true,
+  "US_SBSW_bigmove_2026-12-10": true
 }
