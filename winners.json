@@ -66,11 +66,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 184.03,
-   "last_price": 146.32,
-   "ret_pct": -20.65,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 140.74,
+   "ret_pct": -23.68,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -137,11 +137,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 119.5,
-   "last_price": 142.39,
-   "ret_pct": 18.92,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 143.3,
+   "ret_pct": 19.68,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -208,11 +208,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 301.6,
-   "last_price": 284.44,
-   "ret_pct": -5.88,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 279.31,
+   "ret_pct": -7.58,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -279,11 +279,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 36.85,
-   "last_price": 37.09,
-   "ret_pct": 0.45,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 36.91,
+   "ret_pct": -0.03,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -350,11 +350,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 139.72,
-   "last_price": 137.24,
-   "ret_pct": -1.97,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 133.89,
+   "ret_pct": -4.36,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -421,11 +421,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 258.78,
-   "last_price": 307.98,
-   "ret_pct": 18.78,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 309.38,
+   "ret_pct": 19.32,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -492,11 +492,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 148.43,
-   "last_price": 180.27,
-   "ret_pct": 21.21,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 174.22,
+   "ret_pct": 17.14,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -563,11 +563,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 35.01,
-   "last_price": 24.7,
-   "ret_pct": -29.59,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 23.32,
+   "ret_pct": -33.52,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -634,11 +634,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 44.8,
-   "last_price": 48.17,
-   "ret_pct": 7.31,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 48.12,
+   "ret_pct": 7.2,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -705,11 +705,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 483.46,
-   "last_price": 572.13,
-   "ret_pct": 18.1,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 573.97,
+   "ret_pct": 18.48,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -776,11 +776,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 140.0,
-   "last_price": 99.35,
-   "ret_pct": -29.18,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 96.76,
+   "ret_pct": -31.02,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -847,11 +847,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 43.71,
-   "last_price": 36.8,
-   "ret_pct": -15.98,
-   "spy_pct": -6.85,
-   "ew_pct": 2.73,
-   "sessions_left": 212,
+   "last_price": 35.87,
+   "ret_pct": -18.1,
+   "spy_pct": -9.58,
+   "ew_pct": -0.2,
+   "sessions_left": 211,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -918,11 +918,11 @@
    "entry_date": "2026-10-30",
    "exit_planned_after_sessions": 252,
    "entry_price": 348.0,
-   "last_price": 369.34,
-   "ret_pct": 5.92,
-   "spy_pct": -5.8,
-   "ew_pct": -0.47,
-   "sessions_left": 224,
+   "last_price": 354.55,
+   "ret_pct": 1.68,
+   "spy_pct": -8.56,
+   "ew_pct": -3.31,
+   "sessions_left": 223,
    "exit_estimate": "2027-10-19"
   },
   {
@@ -989,11 +989,11 @@
    "entry_date": "2026-10-30",
    "exit_planned_after_sessions": 252,
    "entry_price": 91.7,
-   "last_price": 99.17,
-   "ret_pct": 7.93,
-   "spy_pct": -5.8,
-   "ew_pct": -0.47,
-   "sessions_left": 224,
+   "last_price": 96.09,
+   "ret_pct": 4.58,
+   "spy_pct": -8.56,
+   "ew_pct": -3.31,
+   "sessions_left": 223,
    "exit_estimate": "2027-10-19"
   },
   {
@@ -1060,11 +1060,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 99.0,
-   "last_price": 81.84,
-   "ret_pct": -17.5,
-   "spy_pct": -1.13,
-   "ew_pct": 1.26,
-   "sessions_left": 229,
+   "last_price": 78.16,
+   "ret_pct": -21.21,
+   "spy_pct": -4.02,
+   "ew_pct": -1.63,
+   "sessions_left": 228,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1131,11 +1131,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 179.3,
-   "last_price": 221.83,
-   "ret_pct": 23.47,
-   "spy_pct": -1.13,
-   "ew_pct": 1.26,
-   "sessions_left": 229,
+   "last_price": 203.26,
+   "ret_pct": 13.14,
+   "spy_pct": -4.02,
+   "ew_pct": -1.63,
+   "sessions_left": 228,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1202,11 +1202,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 231.58,
-   "last_price": 228.66,
-   "ret_pct": -1.46,
-   "spy_pct": -1.13,
-   "ew_pct": 1.26,
-   "sessions_left": 229,
+   "last_price": 211.44,
+   "ret_pct": -8.88,
+   "spy_pct": -4.02,
+   "ew_pct": -1.63,
+   "sessions_left": 228,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1273,11 +1273,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 119.57,
-   "last_price": 137.04,
-   "ret_pct": 14.38,
-   "spy_pct": -1.13,
-   "ew_pct": 1.26,
-   "sessions_left": 229,
+   "last_price": 131.62,
+   "ret_pct": 9.86,
+   "spy_pct": -4.02,
+   "ew_pct": -1.63,
+   "sessions_left": 228,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1344,11 +1344,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 271.87,
-   "last_price": 274.65,
-   "ret_pct": 0.82,
-   "spy_pct": -1.13,
-   "ew_pct": 1.26,
-   "sessions_left": 229,
+   "last_price": 267.78,
+   "ret_pct": -1.7,
+   "spy_pct": -4.02,
+   "ew_pct": -1.63,
+   "sessions_left": 228,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1415,11 +1415,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 286.85,
-   "last_price": 315.12,
-   "ret_pct": 9.64,
-   "spy_pct": -1.13,
-   "ew_pct": 1.26,
-   "sessions_left": 229,
+   "last_price": 296.74,
+   "ret_pct": 3.24,
+   "spy_pct": -4.02,
+   "ew_pct": -1.63,
+   "sessions_left": 228,
    "exit_estimate": "2027-10-26"
   }
  ],
@@ -1511,26 +1511,94 @@
    "added": [],
    "free_slots": 0,
    "with_fundamentals": 503
+  },
+  {
+   "date": "2026-12-10",
+   "qualified": 13,
+   "added": [],
+   "free_slots": 0,
+   "with_fundamentals": 503
   }
  ],
  "candidates": [
   {
-   "ticker": "ADBE",
-   "name": "Adobe Inc.",
+   "ticker": "NVDA",
+   "name": "Nvidia",
    "sector": "Information Technology",
-   "drawdown_pct": -39.1,
-   "ev_ebit": 9.3,
+   "drawdown_pct": -47.5,
+   "ev_ebit": 12.6,
    "vs_industry": 0.43,
-   "vs_itself": 0.32,
-   "cheap_score": 0.139,
+   "vs_itself": 0.26,
+   "cheap_score": 0.113,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -39.1,
-    "peak_date": "2025-12-22",
-    "spy_pct": 8.8,
+    "drop_pct": -47.4,
+    "peak_date": "2026-10-06",
+    "spy_pct": -9.7,
     "sector_etf": "XLK",
-    "sector_pct": 15.5,
+    "sector_pct": -23.7,
+    "worst_days": [
+     {
+      "date": "2026-11-20",
+      "pct": -14.0,
+      "earnings": false
+     },
+     {
+      "date": "2026-11-05",
+      "pct": -9.3,
+      "earnings": false
+     },
+     {
+      "date": "2026-12-04",
+      "pct": -7.8,
+      "earnings": false
+     }
+    ],
+    "headlines": [
+     {
+      "title": "Stocks Often Prosper After an Abrupt C.E.O. Exit. Is Nvidia Different?",
+      "publisher": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUZlU0tOLVI2d1NzZWVxWk0zOEVLZ0JmZy1HXzh5cTlZemVlWFZiQ3pyRGdEOERwaTY0WHM3WXRRSHN5WjF5UHo3WVZQVVk4WHd1eVFsc09qUjYwSWpJbGlTX2lZaVRIMkdlTnU5MlR6MVM0VW4zNnJFck0wbnFjaVYxbHhhSjdNbGxRckZ2YjlNcTQ?oc=5",
+      "tag": null,
+      "date": "2026-11-20"
+     },
+     {
+      "title": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXJZbEJSVExtUGxySHJ5eFBaLTRFV0dTRWFjY244NWdhVTZ5cENMNXBqcVhBS08xLS1oSG5jbVJTME9QdWZKcXlzOXpTN3ZmMFZrREtNVzhHUVFMZXBmTndDUklLWFFrOGlpNTc5Y3dQR25mMjhXdGlSbl9SNVBfbFVOVXhCZTg3a3gtVUwyN1FWOVZ6NWIwRXUxZTdReG56V1MxeGdIONIBrAFBVV95cUxNN3pqQmZoNHdVc1M2SHpMWERNaDNHOUVyRGNDM3dlVzdGR19IaVdyRG5mQ0p6SzBZYlpWemdoZDN1M3NzZVpVVWpNVkFGa2ZpT3g0YVR1aFBLb0RoWm5mM0EwMkRkdmEtNndicG9iTHNLTGU4VUg4XzdPNWpDd0tYMWItNFM1NDNuMTN5OHEwbWFBNUloZEh6ekdsYW5WY2FXSHZjcmgxS3M5Tmx0?oc=5",
+      "tag": null,
+      "date": "2026-11-20"
+     },
+     {
+      "title": "Nvidia Stock Plunge Wipes Out Nearly $500 Billion in One Day as SEC Reportedly Probes Its Accounting",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWFQUldJZnVhd3djV1YwODFlN1FHamxJNVZENFJfRUZ1X29GRUdFTnZNRkVRTFF4T0R5azFKVVpBSEloRko5clVoeEQtSlBiTkt1OHJOVEJNWjZJZXozR1d1UGg1MUFNeHMtU21kSWZxYzdEdm80VEhfaVEwMjdXMFY1Mk85d0xUNUFfZ1dRWTY5aG5Zb3NjaUlVaXZsQQ?oc=5",
+      "tag": "⚖️ חקירה / משפט",
+      "date": "2026-11-20"
+     }
+    ],
+    "summary": "NVDA ירדה 47% מהשיא (06.10.26). באותה תקופה ה-S&P ירד 10% והענף (XLK) ירד 24% - בעיה של החברה. הירידה החדה ביותר: -14% ב-20.11.26. בכותרות: ⚖️ חקירה / משפט."
+   },
+   "status": "waiting"
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Information Technology",
+   "drawdown_pct": -42.9,
+   "ev_ebit": 8.7,
+   "vs_industry": 0.4,
+   "vs_itself": 0.3,
+   "cheap_score": 0.123,
+   "explanation": {
+    "kind": "company",
+    "kind_label": "🏢 בעיה של החברה",
+    "drop_pct": -42.9,
+    "peak_date": "2025-12-22",
+    "spy_pct": 3.5,
+    "sector_etf": "XLK",
+    "sector_pct": 6.6,
     "worst_days": [
      {
       "date": "2026-03-13",
@@ -1571,7 +1639,7 @@
       "date": "2026-03-13"
      }
     ],
-    "summary": "ADBE ירדה 39% מהשיא (22.12.25). באותה תקופה ה-S&P עלה 9% והענף (XLK) עלה 16% - בעיה של החברה. הירידה החדה ביותר: -8% ב-13.03.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+    "summary": "ADBE ירדה 43% מהשיא (22.12.25). באותה תקופה ה-S&P עלה 4% והענף (XLK) עלה 7% - בעיה של החברה. הירידה החדה ביותר: -8% ב-13.03.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
    },
    "status": "waiting"
   },
@@ -1579,19 +1647,19 @@
    "ticker": "INTU",
    "name": "Intuit",
    "sector": "Information Technology",
-   "drawdown_pct": -59.7,
-   "ev_ebit": 12.1,
-   "vs_industry": 0.56,
-   "vs_itself": 0.26,
-   "cheap_score": 0.146,
+   "drawdown_pct": -58.7,
+   "ev_ebit": 12.4,
+   "vs_industry": 0.58,
+   "vs_itself": 0.27,
+   "cheap_score": 0.153,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -59.2,
+    "drop_pct": -58.1,
     "peak_date": "2025-12-26",
-    "spy_pct": 7.9,
+    "spy_pct": 2.7,
     "sector_etf": "XLK",
-    "sector_pct": 14.4,
+    "sector_pct": 5.6,
     "worst_days": [
      {
       "date": "2026-05-21",
@@ -1611,28 +1679,28 @@
     ],
     "headlines": [
      {
-      "title": "Intuit stock falls on weaker outlook, Mailchimp sale to Bending Spoons",
+      "title": "Down 60%, Is Intuit Stock A Solid Buying Opportunity Or A Falling Knife?",
       "publisher": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWkxcHZSY210YklPRW9RX3MxX1VTcU45Sjk3UEJ1UmhQV0pwN3RjT1hkRjF1bWh4SGEtN2k2OXNHNXRCYURZQ09MMUxZREtZNzZNN2FJVTRHYzVRZjREWVVnZmRySEx6Ynl3aUUtSW5FRTZGR0ljMzFHZVVUSzFlMlRHLU9YVWZKeVFmWk5uQW42MXhjOGxMZ3lHaWthWUR0NWJ5aHVKcEsySFBQYlBIeXphUEh6QzlJZUtveGdLN2NOcUtuRHFfZjM5VU5vQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnp1UC1ldWJOY2d6Qi1NX1RfN04zYmJXX0tnWnFGM3NYWEYybThiVmtqemJYcGphUW5DaDN3RS1GamtWcVB2eU9NZnRsWGp4am5rVHI3Z1dRX3NMTW9jZklHWjV4cGJVb05sc0ZHaklZS3V5bVM0VFhfSEdnTTEwRi1BaW9vdTZuZnJMZ1pvYXZLUms?oc=5",
+      "tag": null,
+      "date": "2026-05-21"
+     },
+     {
+      "title": "Intuit Stock Tanks After Tax Software Sales Miss Views",
+      "publisher": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNVZURjFhRWtCUmd0RTZTbDROUTl5dVhMeER3T2xtUDhUX0RwVG5ST1FfSUhHMElIN0kwRkpfZXdlXzQ5OUV1eVBNSTFEX3VfTm9NQ2xMaVlCMDA5WXBFaFN4V0xWd1hTd3FKOEtMQ2EzTmZSaVh3UVdXeXFXWDNReTFRVnVfdw?oc=5",
       "tag": "📉 דוח / תחזית",
-      "date": "2026-11-20"
+      "date": "2026-05-21"
      },
      {
-      "title": "An internal memo says Mailchimp staff are 'unsettled' after Intuit announced a sale to Bending Spoons",
-      "publisher": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMTRfYWFpRjhqWG9NRmxfaVdBTDdpSWdSb080eUxtNi1kRzVCcExzcWF2Qm96YTZudldJVGI0WlpVNU9OUGlZYVVnNWxuSDRzRkhMdS13YVRrWFF5OVBGODM0VzV0UXk1V0tWQzRtaF9GVThvWjROUHpBUFE5bHgyRXBQYnhKNk1xMzFVR09QX0w?oc=5",
-      "tag": null,
-      "date": "2026-11-20"
-     },
-     {
-      "title": "Intuit vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
-      "publisher": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEoyZ281TS1MQW1RcHl0OFNJUl9RWUNRMmE0SlZQdVh0MVhBNU1LczhtcEdwNlA1SGZiN0U5bmwyaENtVzJieGtDYWE2V29rT1N2ZXRpQXI1ZmNxQkJ5ZDZENWFBdm1MMDV6QjRqQ2t4WHlHN1lSSVpsX3ZjSmFUTC1YYUtBckdQMkdmNWhfRmtvU2tTWnhXSFZPeWI2a0RXMHA5RldTeUJfckF0S21sNmFycG1SVjZz?oc=5",
-      "tag": null,
-      "date": "2026-11-20"
+      "title": "Why is Intuit stock crashing (also after its earnings last night)?",
+      "publisher": "investingLive",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVpIS2hiREVPNzlTSG4zYWVaRng0Wlljb3pNbXFETWRMT0dmazNfNkg2T255VlhwN3d6cG4yN1ZkV0VYVlU2R0RrOHU1YnhVa29ZdmRUdUJfUEswU09EWTgyVU1VOW0yLVNDVy1pa3hRODEtUHdNelY3VlI4Q1VVTGEzMjNYdUthYTN0RW0zWERaVUZ5UlNSWGMxSy00R0gwMjFuTWxLWGFmdw?oc=5",
+      "tag": "📉 דוח / תחזית",
+      "date": "2026-05-21"
      }
     ],
-    "summary": "INTU ירדה 59% מהשיא (26.12.25). באותה תקופה ה-S&P עלה 8% והענף (XLK) עלה 14% - בעיה של החברה. הירידה החדה ביותר: -20% ב-21.05.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+    "summary": "INTU ירדה 58% מהשיא (26.12.25). באותה תקופה ה-S&P עלה 3% והענף (XLK) עלה 6% - בעיה של החברה. הירידה החדה ביותר: -20% ב-21.05.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
    },
    "status": "held"
   },
@@ -1640,19 +1708,19 @@
    "ticker": "PODD",
    "name": "Insulet Corporation",
    "sector": "Health Care",
-   "drawdown_pct": -58.2,
-   "ev_ebit": 15.6,
-   "vs_industry": 0.64,
-   "vs_itself": 0.25,
-   "cheap_score": 0.162,
+   "drawdown_pct": -55.2,
+   "ev_ebit": 15.8,
+   "vs_industry": 0.67,
+   "vs_itself": 0.26,
+   "cheap_score": 0.172,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -58.2,
-    "peak_date": "2025-12-04",
-    "spy_pct": 9.2,
+    "drop_pct": -55.2,
+    "peak_date": "2026-01-07",
+    "spy_pct": 2.8,
     "sector_etf": "XLV",
-    "sector_pct": 20.6,
+    "sector_pct": 13.9,
     "worst_days": [
      {
       "date": "2026-08-05",
@@ -1672,7 +1740,7 @@
     ],
     "headlines": [
      {
-      "title": "These Two Medical Stocks Are Screaming Sell — Here's What Happened",
+      "title": "Why Investors Took A Hammer To These Two Medical Stocks",
       "publisher": "Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazRnRExseGJHanJZeEczUVJpZE00NUJSaUVrZHN2LXIzMkpfaW52U0ZZQ3ktZVFZZXBTMGVDQjB5NFFSeDROdTh5dkxxS05oNGJEUnczRDdtalFLUUdVTVJ1cFltV1R6TWo4NjNvdWwzM0xYMWktRFoxTXZ3dWxiOUhFMmhUVFhy?oc=5",
       "tag": null,
@@ -1693,68 +1761,7 @@
       "date": "2026-08-05"
      }
     ],
-    "summary": "PODD ירדה 58% מהשיא (04.12.25). באותה תקופה ה-S&P עלה 9% והענף (XLV) עלה 21% - בעיה של החברה. הירידה החדה ביותר: -20% ב-05.08.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
-   },
-   "status": "held"
-  },
-  {
-   "ticker": "LVS",
-   "name": "Las Vegas Sands",
-   "sector": "Consumer Discretionary",
-   "drawdown_pct": -47.1,
-   "ev_ebit": 6.8,
-   "vs_industry": 0.38,
-   "vs_itself": 0.52,
-   "cheap_score": 0.198,
-   "explanation": {
-    "kind": "company",
-    "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -45.8,
-    "peak_date": "2025-12-16",
-    "spy_pct": 10.1,
-    "sector_etf": "XLY",
-    "sector_pct": -0.1,
-    "worst_days": [
-     {
-      "date": "2026-01-29",
-      "pct": -14.0,
-      "earnings": true
-     },
-     {
-      "date": "2026-04-23",
-      "pct": -8.6,
-      "earnings": true
-     },
-     {
-      "date": "2026-11-30",
-      "pct": -5.8,
-      "earnings": false
-     }
-    ],
-    "headlines": [
-     {
-      "title": "Las Vegas Sands Stock Slumps After Macao Results Fall Short",
-      "publisher": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEN6SDFDUmlFMzZYZFo3MVM1ZFc3d1NRN1FmS3k0bHZYYUEydUpINjEyTzJYaFptd19ZUGhxUkxVNElMX3hkZTFMSUo3Sy1QYjFwb0RTNUZlM3VrY0FybE15SnhEODQyZ1o4Z0cyZWZpOWJaLWVHTDI4X2wtY0o3clk5aDZHclpUMVVPeXdPTFdLbzFEM0lXSlNFN0Y0NFFVSXMtVXo5MA?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-01-29"
-     },
-     {
-      "title": "Rob Goldstein given sendoff at final earnings call as Las Vegas Sands CEO, Chairman",
-      "publisher": "CDC Gaming",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQU1KemdJaDhvS05NX1BOWXVyUFp4eVRBYjZya1pZVXk4Z01RUHFQTno1RnBEeFA0b1FWQW5tWHAwaFYwaGhXNmYyajE2SUhZcHlNNjc3QUNtdTB4R3ROQU9wZWo5N3piMVdXWlhxZE1HMS1uT255TksxaWlrRDdMUm5Eb2lQMHA0aTN5bVp2YnAwV1hUbFNkdWtFbDdfNklvc3V2NUpab1c?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-01-29"
-     },
-     {
-      "title": "Las Vegas Sands' quarterly profit rises on strong Macau demand",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ09QZ2lOempocUhqNHVWc09aS3hMSU1HZFZFT3FzTXBzdHRZSllyc0ZoV3pvNFNic2RNUUIxMERLTkoxZ0pwR0NpRkk5dnplSGpQMlBXSlk4RWRUMWE2bWluNHlFbWJPSVdseWFOcjdCMzZMOV9tLXBwTW1yeU5ZcDUzNWpmZGxLY1hsVzdidXpENW1mS2FGSGtZRFdUcFQwUFpnQWRrRTN1THlsLWNzelhONA?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-01-29"
-     }
-    ],
-    "summary": "LVS ירדה 46% מהשיא (16.12.25). באותה תקופה ה-S&P עלה 10% והענף (XLY) ירד 0% - בעיה של החברה. הירידה החדה ביותר: -14% ב-29.01.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+    "summary": "PODD ירדה 55% מהשיא (07.01.26). באותה תקופה ה-S&P עלה 3% והענף (XLV) עלה 14% - בעיה של החברה. הירידה החדה ביותר: -20% ב-05.08.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
    },
    "status": "held"
   },
@@ -1762,19 +1769,19 @@
    "ticker": "APTV",
    "name": "Aptiv",
    "sector": "Consumer Discretionary",
-   "drawdown_pct": -57.1,
-   "ev_ebit": 8.0,
-   "vs_industry": 0.44,
-   "vs_itself": 0.45,
-   "cheap_score": 0.199,
+   "drawdown_pct": -59.5,
+   "ev_ebit": 7.7,
+   "vs_industry": 0.45,
+   "vs_itself": 0.44,
+   "cheap_score": 0.198,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -57.1,
+    "drop_pct": -59.5,
     "peak_date": "2026-01-09",
-    "spy_pct": 7.3,
+    "spy_pct": 2.2,
     "sector_etf": "XLY",
-    "sector_pct": -2.3,
+    "sector_pct": -7.5,
     "worst_days": [
      {
       "date": "2026-08-04",
@@ -1794,13 +1801,6 @@
     ],
     "headlines": [
      {
-      "title": "Is Wall Street Bullish or Bearish on Aptiv Stock?",
-      "publisher": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnE0NmZFTWZheDRfZkRSWnRpbjRQQjg4ZW56enhCd1h4ak9ZazB3RjlKT1JzVi00Mk4xbERMX1ZSa3l0OEFsU0dxLXFYempWRDM1ZjUzV09xdEZVUjVqNHpJYlRuZGV0WWRUaVQ2SFBZd1ZBUVYtUS1HU1FCTTNHLXlFWHh0VjVOTVRaVnhEV2NxNEFsUm1UcXcxZWZkWEU?oc=5",
-      "tag": null,
-      "date": "2026-08-04"
-     },
-     {
       "title": "Aptiv: Q2 Highlights My Forecasted Risks, Still A Buy",
       "publisher": "Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGtpbmZIUmJ6alBaM0tpVGNpT3Nmd2x1QXAzNUlZbFNmblVuLUR0UHRiMHFKd2lPRVEtYjJ2ZXE2b3JrVnpoeGJUZV9lYmxoTjVsVVBHQ2x2WmVleW9iUXZfcU56dHM5WDJCN3Y2RzhUUFMyYkJzUDJIaXBaX2x6T19fSldsR1dNMXl4UlNQdHlYVFd5MUYtdkNlRU4?oc=5",
@@ -1813,131 +1813,138 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85R3ZmWjQtZlBSTlpGQWdFNnNQN3JSX2NwMkdqaTl6RDhURjN4VWlFSWhTWE5vN2RzOVJwY3R0X0o3c20wcFNvaW40a2wycER1N1dkc0s0eWE1dmNubFpWSHZGLWxtaXcyMjlGSjVTY3hybmozb1Rv?oc=5",
       "tag": null,
       "date": "2026-08-04"
+     },
+     {
+      "title": "[Aptiv Q2 2026 Earnings Call] Aptiv Cuts Full-Year Outlook by $300M as China Slump and Luxury OEM Pullback Bite, Despite Q2 Revenue of $3.3B",
+      "publisher": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRnBwRXVYZ0JwdDZ2RkNhT0Y2TzloOUc1NWFiMVpjajdfV1RwdjBtRXNNOXpvcmNGTFlBQzBHWUpQaWtxSkd4WDlKNGhKOFJVcTUwVURmYXVkem94SHc?oc=5",
+      "tag": "📉 דוח / תחזית",
+      "date": "2026-08-04"
      }
     ],
-    "summary": "APTV ירדה 57% מהשיא (09.01.26). באותה תקופה ה-S&P עלה 7% והענף (XLY) ירד 2% - בעיה של החברה. הירידה החדה ביותר: -17% ב-04.08.26 (יום דוח רבעוני 📊)."
+    "summary": "APTV ירדה 60% מהשיא (09.01.26). באותה תקופה ה-S&P עלה 2% והענף (XLY) ירד 8% - בעיה של החברה. הירידה החדה ביותר: -17% ב-04.08.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
    },
    "status": "held"
   },
   {
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "sector": "Information Technology",
-   "drawdown_pct": -37.1,
-   "ev_ebit": 18.4,
-   "vs_industry": 0.61,
-   "vs_itself": 0.39,
-   "cheap_score": 0.235,
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "drawdown_pct": -45.2,
+   "ev_ebit": 7.1,
+   "vs_industry": 0.39,
+   "vs_itself": 0.54,
+   "cheap_score": 0.213,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -37.0,
-    "peak_date": "2026-10-06",
-    "spy_pct": -5.1,
-    "sector_etf": "XLK",
-    "sector_pct": -17.3,
+    "drop_pct": -43.8,
+    "peak_date": "2025-12-16",
+    "spy_pct": 4.7,
+    "sector_etf": "XLY",
+    "sector_pct": -5.4,
     "worst_days": [
      {
-      "date": "2026-11-20",
+      "date": "2026-01-29",
       "pct": -14.0,
-      "earnings": false
+      "earnings": true
      },
      {
-      "date": "2026-11-05",
-      "pct": -9.3,
-      "earnings": false
+      "date": "2026-04-23",
+      "pct": -8.6,
+      "earnings": true
      },
      {
-      "date": "2026-11-24",
-      "pct": -5.9,
+      "date": "2026-11-30",
+      "pct": -5.8,
       "earnings": false
      }
     ],
     "headlines": [
      {
-      "title": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXJZbEJSVExtUGxySHJ5eFBaLTRFV0dTRWFjY244NWdhVTZ5cENMNXBqcVhBS08xLS1oSG5jbVJTME9QdWZKcXlzOXpTN3ZmMFZrREtNVzhHUVFMZXBmTndDUklLWFFrOGlpNTc5Y3dQR25mMjhXdGlSbl9SNVBfbFVOVXhCZTg3a3gtVUwyN1FWOVZ6NWIwRXUxZTdReG56V1MxeGdIONIBrAFBVV95cUxNN3pqQmZoNHdVc1M2SHpMWERNaDNHOUVyRGNDM3dlVzdGR19IaVdyRG5mQ0p6SzBZYlpWemdoZDN1M3NzZVpVVWpNVkFGa2ZpT3g0YVR1aFBLb0RoWm5mM0EwMkRkdmEtNndicG9iTHNLTGU4VUg4XzdPNWpDd0tYMWItNFM1NDNuMTN5OHEwbWFBNUloZEh6ekdsYW5WY2FXSHZjcmgxS3M5Tmx0?oc=5",
+      "title": "Why Las Vegas Sands Stock Dived by Almost 14% Today",
+      "publisher": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObE0wLUdmLS1PRmRMREttZGV0Yk56RUxPSW43UEFvU001MGNEQkttNWpELWltUGxFc1A4T2ZWVWtTMXRrUS04bm9SZEI1eHNSdWFXNkYzdk5fQWdsMnN3TWdJZlRYdTVnaEtENEw4THN4cG9YdVhSTzh3TWI3c3NWam1LX1JfZnZUVnZ5REQzOUd5SExOS25XZA?oc=5",
       "tag": null,
-      "date": "2026-11-20"
+      "date": "2026-01-29"
      },
      {
-      "title": "Stocks Often Prosper After an Abrupt C.E.O. Exit. Is Nvidia Different?",
-      "publisher": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUZlU0tOLVI2d1NzZWVxWk0zOEVLZ0JmZy1HXzh5cTlZemVlWFZiQ3pyRGdEOERwaTY0WHM3WXRRSHN5WjF5UHo3WVZQVVk4WHd1eVFsc09qUjYwSWpJbGlTX2lZaVRIMkdlTnU5MlR6MVM0VW4zNnJFck0wbnFjaVYxbHhhSjdNbGxRckZ2YjlNcTQ?oc=5",
-      "tag": null,
-      "date": "2026-11-20"
-     },
-     {
-      "title": "Prediction: This Will Be Nvidia’s Stock Price in 2027 After Its Phenomenal Q3 Results",
-      "publisher": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjNERS1Vb09VQnBtSHVrNF8yamdKc1NGMW9wSVFMX1F0SVFBRGFCNnVEakZOcU42dU5UWkVYZUZaNGxlNEZtMS1DRFFRR1dSQ1pDNGY1MlBEejFlUnpCeWh6YWQxV2ZzY3E4UnF6a3pUQjBXN2VHc1Bfa19zVHlUVkt6ZGFmbUlFT0F3SXIzN1JGbVRDODcyM0lnSlNWYUFT?oc=5",
+      "title": "Las Vegas Sands Stock Slumps After Macao Results Fall Short",
+      "publisher": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEN6SDFDUmlFMzZYZFo3MVM1ZFc3d1NRN1FmS3k0bHZYYUEydUpINjEyTzJYaFptd19ZUGhxUkxVNElMX3hkZTFMSUo3Sy1QYjFwb0RTNUZlM3VrY0FybE15SnhEODQyZ1o4Z0cyZWZpOWJaLWVHTDI4X2wtY0o3clk5aDZHclpUMVVPeXdPTFdLbzFEM0lXSlNFN0Y0NFFVSXMtVXo5MA?oc=5",
       "tag": "📉 דוח / תחזית",
-      "date": "2026-11-20"
+      "date": "2026-01-29"
+     },
+     {
+      "title": "Rob Goldstein given sendoff at final earnings call as Las Vegas Sands CEO, Chairman",
+      "publisher": "CDC Gaming",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQU1KemdJaDhvS05NX1BOWXVyUFp4eVRBYjZya1pZVXk4Z01RUHFQTno1RnBEeFA0b1FWQW5tWHAwaFYwaGhXNmYyajE2SUhZcHlNNjc3QUNtdTB4R3ROQU9wZWo5N3piMVdXWlhxZE1HMS1uT255TksxaWlrRDdMUm5Eb2lQMHA0aTN5bVp2YnAwV1hUbFNkdWtFbDdfNklvc3V2NUpab1c?oc=5",
+      "tag": "📉 דוח / תחזית",
+      "date": "2026-01-29"
      }
     ],
-    "summary": "NVDA ירדה 37% מהשיא (06.10.26). באותה תקופה ה-S&P ירד 5% והענף (XLK) ירד 17% - בעיה של החברה. הירידה החדה ביותר: -14% ב-20.11.26. בכותרות: 📉 דוח / תחזית."
+    "summary": "LVS ירדה 44% מהשיא (16.12.25). באותה תקופה ה-S&P עלה 5% והענף (XLY) ירד 5% - בעיה של החברה. הירידה החדה ביותר: -14% ב-29.01.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
    },
-   "status": "waiting"
+   "status": "held"
   },
   {
-   "ticker": "LII",
-   "name": "Lennox International",
-   "sector": "Industrials",
-   "drawdown_pct": -36.6,
-   "ev_ebit": 12.1,
-   "vs_industry": 0.55,
-   "vs_itself": 0.66,
-   "cheap_score": 0.362,
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Information Technology",
+   "drawdown_pct": -61.0,
+   "ev_ebit": 11.4,
+   "vs_industry": 0.53,
+   "vs_itself": 0.56,
+   "cheap_score": 0.297,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -36.4,
-    "peak_date": "2026-06-30",
-    "spy_pct": -0.8,
-    "sector_etf": "XLI",
-    "sector_pct": -6.7,
+    "drop_pct": -60.7,
+    "peak_date": "2026-06-01",
+    "spy_pct": -6.8,
+    "sector_etf": "XLK",
+    "sector_pct": -21.0,
     "worst_days": [
      {
-      "date": "2026-07-29",
-      "pct": -21.0,
-      "earnings": true
+      "date": "2026-06-05",
+      "pct": -9.6,
+      "earnings": false
      },
      {
-      "date": "2026-10-28",
-      "pct": -10.6,
-      "earnings": true
+      "date": "2026-12-04",
+      "pct": -9.4,
+      "earnings": false
      },
      {
-      "date": "2026-11-16",
-      "pct": -4.7,
+      "date": "2026-10-14",
+      "pct": -8.8,
       "earnings": false
      }
     ],
     "headlines": [
      {
-      "title": "Lennox International (LII) Is Down 22.4% After Cutting 2026 EPS Guidance Amid Residential Weakness – Has The Bull Case Changed?",
+      "title": "Why Did Oracle Stock Drop Today?",
       "publisher": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUxtclVRNFJaTW5sNDdWMnVqRFlsamxXcVB3a1I2ajRaUmV2VnQ4dTZUTzdrZHFsdkNqNVNCRU03eXNldWJmQVZKempPdkU3dVhINjFna3N0cGtfWEFrN1o0MGNfaGh1bk5xV1Fhb0F3VFlodF9NcVJ6a2VrVm52NjQxVWFyRUs3SFpRRjIyMTU0VnA4QzZHTGNwMTR5QQ?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-07-29"
-     },
-     {
-      "title": "Lennox International (NYSE:LII) Falls After Q2 Revenue Miss, Earnings In Line",
-      "publisher": "ChartMill",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTXJ6ajlfRzdYWEZnWjNFLXF4Njg3R0xKT2Zud1IwZURWMVY0VXREdDhxQmJzb2FFZGQ5T3o5X3k5VWVRbmEyMWJlMTd5Vkg1VFdIcGlkVzJQc2lqN1Q0M3ZiZDNPYjA2RXVoTnNZTWtERG14a1pRckRYcFo3S24zNHlEQ3o4NUhZaklFR2hEV2VJYjRBS1lxY2RHOER4ZkR2SUxpMklLLUpWWjdBdFNhbWZIVEFMcFJ0c2p5TVd1RWdMUQ?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-07-29"
-     },
-     {
-      "title": "Why Lennox Stock Crashed Today",
-      "publisher": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52VHNWSlhvMFNyQlpvQnFVcEVGY0ZhTHdKc0NkRS1JbDBmS1J0dUxUUzVmNzRqMGNzUDJJdjFDS1RJVWQxYXF4S1BnRm82UWVHa1EwRUFRMmlJRjh0amI2MlpmNGhOTlZZUWhtSURpOHNIN05jQ3lmYjd6OGRPUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclAwS0ZONWVyZWlCcEZRVExKTWs5TXJPMjZyMnZtbm13bEswNWVLSDJDRTRuTW4wYWVjRU5iSEZwOEtZY1RaWVU4QmZxRXdtZ1pPTXEtbkRjVWlHUWF2Nm93NHdFel9jVDhab2JSQVhtUXlKbnlseVN1dHpsbEs3aVBIVnJRaG5NRGVXeTJkQ0FfSnZk?oc=5",
       "tag": null,
-      "date": "2026-07-29"
+      "date": "2026-06-05"
+     },
+     {
+      "title": "Options Bulls Target Oracle Stock Before Earnings",
+      "publisher": "Schaeffer's Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmkzdExkYU5iZktlaVBvZjlLY1dqVmR5MDUxTy0tZDJqOGpWMjExbjdLOUg2X214RjUyNGlWbk5RaWlDOHlzSUxzbGhPSTJTT3Y1TkNXYU01S1JxazUxSUs0WHlJOGc0bkhkQTd4QnBiaWludHVVbk5WZFRTb2ZlSy15TGM5NkdnUTV3R3Z6T05OSTI2WHk1c0VtNnlYU05IdDRHV1hIdFBrSEZmZ2lXSWt3?oc=5",
+      "tag": "📉 דוח / תחזית",
+      "date": "2026-06-05"
+     },
+     {
+      "title": "‘Priced for Trouble,’ Says Investor About Oracle Stock",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakN2WEdkMkRNS2JfOGNWUTVxYkNFSXJMR2JaUHRPN3NIdzhjbVBxRjN6U2tYcDgxT3NGOVpHR2Z2Q3RLWE1tYXdZZ0Q2OFBUaUQ1YVYxbnpNTmlLVHdnbjU2MTRGWFk5OU9wNFozejFwanhWaWlYOEdQVWZ6YmREejZCXzFLWnVBaUV5a1hpNzZReWMxQnhvWDVEZ0pfY3JIR2c?oc=5",
+      "tag": null,
+      "date": "2026-12-04"
      }
     ],
-    "summary": "LII ירדה 36% מהשיא (30.06.26). באותה תקופה ה-S&P ירד 1% והענף (XLI) ירד 7% - בעיה של החברה. הירידה החדה ביותר: -21% ב-29.07.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+    "summary": "ORCL ירדה 61% מהשיא (01.06.26). באותה תקופה ה-S&P ירד 7% והענף (XLK) ירד 21% - בעיה של החברה. הירידה החדה ביותר: -10% ב-05.06.26. בכותרות: 📉 דוח / תחזית."
    },
    "status": "held"
   },
@@ -1945,19 +1952,19 @@
    "ticker": "ALB",
    "name": "Albemarle Corporation",
    "sector": "Materials",
-   "drawdown_pct": -60.2,
-   "ev_ebit": 16.6,
-   "vs_industry": 0.61,
-   "vs_itself": 0.6,
-   "cheap_score": 0.364,
+   "drawdown_pct": -63.8,
+   "ev_ebit": 15.1,
+   "vs_industry": 0.56,
+   "vs_itself": 0.54,
+   "cheap_score": 0.304,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -60.0,
+    "drop_pct": -63.5,
     "peak_date": "2026-04-16",
-    "spy_pct": 5.9,
+    "spy_pct": 0.8,
     "sector_etf": "XLB",
-    "sector_pct": 1.7,
+    "sector_pct": -3.1,
     "worst_days": [
      {
       "date": "2026-04-17",
@@ -1977,13 +1984,6 @@
     ],
     "headlines": [
      {
-      "title": "Albemarle Stock Is Surging. Demand for EVs, Specialty Chemicals Fuels Lithium Gains.",
-      "publisher": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0WnRyRzNaVVNscEN6X2wwbGY4Xy1uLWgxaVZ1LUZOeEhvOGF3RVNpN0wyYThEWGJBcGhmNS1EVFMwMlhGOHJLY0xOcUotNnk0Vy1Ba0N2R185WG0yR2ZnWHBEdDdvVmtoWjBkMzk2V2xMcXppb041cUVsYU0?oc=5",
-      "tag": null,
-      "date": "2026-04-17"
-     },
-     {
       "title": "Albemarle Had Its Best Day Since 2023. The Lithium Stock Gets Downgraded Anyway.",
       "publisher": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ3ZKcWJHV3NEWlJLWGxCZmMtenJQY3dfODdoZTEtZllPcjkzOHRMSzJEZUowZUR3NFlpNHQ1WTVFRWNmZ3haRjdENXN6VEYwalV5YzliRmRDOEZPcUVDUnBHMDdyQWg2cWVpYkVIbzJtMEhNMHVoWXFXd3NLU0w1Yg?oc=5",
@@ -1991,75 +1991,21 @@
       "date": "2026-04-17"
      },
      {
-      "title": "Discover which S&P500 stocks are making waves on Thursday.",
-      "publisher": "ChartMill",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVFyb0FmakpLN3N4VjhzbloxU1ZOSE9EajVQeGJDbFNoLVZhS1RlV3BRUVBYc2dGMTZjT1pua2d0REU0VS1sSV8yZGxNU25aZmh3cGhid3VwVi1iaVo1VTNYaUxHa2h2Qk1weVVvVUNjaHhDSHRhTkVtNUw3enN2bkJjQ0syTHlEMXBDTXlXTnQ5U3MzSmRtTGx0c2NTMUl3Y04tZkpYMW8wMEU?oc=5",
+      "title": "These Stocks Are Today’s Movers: Royal Caribbean, Dow Inc., Netflix, Intel, Albemarle, Autoliv, Alcoa, and More",
+      "publisher": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96Y0dVaFllQzltdXV0ZGJiQ2dkSldwR1RLTC00aVVpdWZZNDJCbFpRTW5UcHQzVWNXOWxWQnR4elp6Y3JXTjVMOVI4RWpKNXJlcnI4REd3eFVhYUxmck5IR3RuNUU?oc=5",
+      "tag": null,
+      "date": "2026-04-17"
+     },
+     {
+      "title": "S&P 500 Movers | Winners: ALB, ON, DELL | Losers: SCHW, ABT, RCL",
+      "publisher": "Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ1dsdThWZFZSOFoyaHlFVEhKVUt4SVdrNHFsend5S2UtaUtUNlRDd1RrOU9ZUi13dVdQY0dvUFBGLWZXU2RDTlZ0QzFHTjB6OG5GVUlEaDZhRkd4UlVEWGVUWXFRd21tY2dTOVlRWWxDZ1dmODUyVW9YUnlhQ0hTejhVRzJtS25IZ3laZkdBNk91MVhETjRkOTRBWFltNDRWZTlqSWVXdE9oTXUzMUlLeVNyZw?oc=5",
       "tag": null,
       "date": "2026-04-17"
      }
     ],
-    "summary": "ALB ירדה 60% מהשיא (16.04.26). באותה תקופה ה-S&P עלה 6% והענף (XLB) עלה 2% - בעיה של החברה. הירידה החדה ביותר: -8% ב-17.04.26."
-   },
-   "status": "held"
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle Corporation",
-   "sector": "Information Technology",
-   "drawdown_pct": -56.6,
-   "ev_ebit": 12.9,
-   "vs_industry": 0.6,
-   "vs_itself": 0.63,
-   "cheap_score": 0.376,
-   "explanation": {
-    "kind": "company",
-    "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -56.3,
-    "peak_date": "2026-06-01",
-    "spy_pct": -2.1,
-    "sector_etf": "XLK",
-    "sector_pct": -14.4,
-    "worst_days": [
-     {
-      "date": "2026-06-05",
-      "pct": -9.6,
-      "earnings": false
-     },
-     {
-      "date": "2026-10-14",
-      "pct": -8.8,
-      "earnings": false
-     },
-     {
-      "date": "2026-11-02",
-      "pct": -8.8,
-      "earnings": false
-     }
-    ],
-    "headlines": [
-     {
-      "title": "Oracle Q4 Earnings Preview: Expect AI Demand to Push ORCL Stock Even Higher",
-      "publisher": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFZzd3dxcVF2OG94MlBrR2FJTDJPTDV4eEM2MkdMS3c3dWxObW0zTThCRVZDTUVSLU11c0VjZ1FoajlYaHIycDdTYzRBZXpISngwWGRXZDZPZV9tT2xBWG52enVteWdyMElrMnQ4WEtIcTJNYThFbDhrV2pzREFGWHhpREVFTjBMZ3pYTkYtY25tVXU1RlZnREo0ZG9iVXc?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-06-05"
-     },
-     {
-      "title": "ORCL Stock Tumbles 10% Today – This Analyst Expects Oracle To Increase Capex Spending Ahead Of Results",
-      "publisher": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFVsaUdUUXVDR0NxcnpLYzAtMEhZeXpRVXFMYldzVDByaGFELWxPVGZaaEVjYmZ6V3Nqb3ZIT0x5WU5UX0M1RlJfMzRGRE5pMmlEalBWeUprc3VVNWdVSDl5UmxOeHU1aENMRlJrRC1oTkJLYjJqYThOM2NrV1FlLVgzRzRzX1VTY1F6aUZLNWlUSzFRMko0?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-06-05"
-     },
-     {
-      "title": "Is Oracle Stock A Smart Buy At $230?",
-      "publisher": "Trefis",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEVFTnNVX0RIWlpsdHdjV2V2eFNxS2VLSC1IQkZydUh1S1o1UHoxTXotaldSeWJ3cDRDcE1qZy1yTDhZWDUyS3FmNU4tQkR3ck1CQnAxaHo4a1l2cFRhaUNPZS14aUJsR3lIQ1VYc1VGYmpVNXRoc3owTTl6d3VzcmtTVUNpSnBPUVhXZ3QyUXZBOTVSSDF0alg1bw?oc=5",
-      "tag": null,
-      "date": "2026-06-05"
-     }
-    ],
-    "summary": "ORCL ירדה 56% מהשיא (01.06.26). באותה תקופה ה-S&P ירד 2% והענף (XLK) ירד 14% - בעיה של החברה. הירידה החדה ביותר: -10% ב-05.06.26. בכותרות: 📉 דוח / תחזית."
+    "summary": "ALB ירדה 64% מהשיא (16.04.26). באותה תקופה ה-S&P עלה 1% והענף (XLB) ירד 3% - בעיה של החברה. הירידה החדה ביותר: -8% ב-17.04.26."
    },
    "status": "held"
   },
@@ -2067,19 +2013,19 @@
    "ticker": "FIS",
    "name": "Fidelity National Information Services",
    "sector": "Financials",
-   "drawdown_pct": -61.3,
-   "ev_ebit": 16.6,
-   "vs_industry": 0.77,
-   "vs_itself": 0.49,
-   "cheap_score": 0.377,
+   "drawdown_pct": -65.5,
+   "ev_ebit": 15.9,
+   "vs_industry": 0.74,
+   "vs_itself": 0.47,
+   "cheap_score": 0.347,
    "explanation": {
     "kind": "company",
     "kind_label": "🏢 בעיה של החברה",
-    "drop_pct": -60.1,
+    "drop_pct": -64.4,
     "peak_date": "2026-01-08",
-    "spy_pct": 8.0,
+    "spy_pct": 2.8,
     "sector_etf": "XLF",
-    "sector_pct": 2.5,
+    "sector_pct": -1.0,
     "worst_days": [
      {
       "date": "2026-11-04",
@@ -2106,21 +2052,265 @@
       "date": "2026-11-04"
      },
      {
+      "title": "Fidelity National Info Stock Suffers a Double Blow: A Revenue Warning and Sudden Finance Chief Exit",
+      "publisher": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3E3Y3p3QlNaNVZZOFJJcUx4RWFRVW0xVzZ3M1lIZnZNVDRwbmxGSXpacFg3TjFtVEdlTDZjTEdWS3prOGtycVNES3NqNE1qcUh5TFpLeGp6d0NKdjJKN2N1SWs0UkNRMXdRaXlkOThzdXFHb1UwaTctMFZvY2JpemJEbHp6SDdtczMzeVNtdmtBOXFDSmQtNGFxNzBxckp0b1pF?oc=5",
+      "tag": "📉 דוח / תחזית",
+      "date": "2026-11-04"
+     },
+     {
       "title": "Why is Fidelity National Information Services stock plunging today?",
       "publisher": "Investing.com",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdEx2RzVXdGlyZ0lzMmJJc1hlQUk3bjZyZThFTWdHSWNOOFVvQm5WM1FrcE5nLVg1R0JOT3pUbFdlcFUtT1NHX2ZWb2psRDZ4TF9VeFBWU1dKLVo1aUkyZTIwa0htX202VU5WRTJ4bEFYMi1JMGhzUU5MWmgzNXRNWlpRQ05RdlhEMjJTVjFCbElsMDE3V1RmUlhYSTZMWldOTWQ0OFNvVTQwb0kxTkF4M1ZqYkwzWElkSTluYWZyVTRvd2NkRXBF?oc=5",
       "tag": null,
       "date": "2026-11-04"
-     },
-     {
-      "title": "FIS downgraded at J. P. Morgan over financial guidance, CFO exit; stock sinks (FIS:NYSE)",
-      "publisher": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzlZSXNqMTNLd0QwejNTS3I3eUZyRXRWbDFJLWE0cV9Temt3b0VqbDF3WjNrdlRqNU1iSXVnaG8tdXVhdkJJWWZUOWEzRGRDZmZ2cWRxWGZobVJpa0RmbFdGMF9aNndGQWwzMXNsTk8xLXBmY19JekdUcHJZeEU0OGxKTzR2VVhTdDNaQUlSbWEtaGhreDlzTEpDQTM1SVpzLXNuTGNWd29vZ2hiNzBpbA?oc=5",
-      "tag": "📉 דוח / תחזית",
-      "date": "2026-11-04"
      }
     ],
-    "summary": "FIS ירדה 60% מהשיא (08.01.26). באותה תקופה ה-S&P עלה 8% והענף (XLF) עלה 2% - בעיה של החברה. הירידה החדה ביותר: -24% ב-04.11.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+    "summary": "FIS ירדה 64% מהשיא (08.01.26). באותה תקופה ה-S&P עלה 3% והענף (XLF) ירד 1% - בעיה של החברה. הירידה החדה ביותר: -24% ב-04.11.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+   },
+   "status": "held"
+  },
+  {
+   "ticker": "LII",
+   "name": "Lennox International",
+   "sector": "Industrials",
+   "drawdown_pct": -38.1,
+   "ev_ebit": 11.8,
+   "vs_industry": 0.57,
+   "vs_itself": 0.64,
+   "cheap_score": 0.365,
+   "explanation": {
+    "kind": "company",
+    "kind_label": "🏢 בעיה של החברה",
+    "drop_pct": -37.9,
+    "peak_date": "2026-06-30",
+    "spy_pct": -5.6,
+    "sector_etf": "XLI",
+    "sector_pct": -12.1,
+    "worst_days": [
+     {
+      "date": "2026-07-29",
+      "pct": -21.0,
+      "earnings": true
+     },
+     {
+      "date": "2026-10-28",
+      "pct": -10.6,
+      "earnings": true
+     },
+     {
+      "date": "2026-11-16",
+      "pct": -4.7,
+      "earnings": false
+     }
+    ],
+    "headlines": [
+     {
+      "title": "Why Lennox (LII) Stock Is Down Today",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1ptODZhVnE5NTZCLVFoS3dSOEZEUzZ0MzRqa0JHQ3Z5WGlMQVRURzFuWURCUnFOQkVFZ1pTLXdwSlhfLTV1Nzd4ZnZRYkpkX0I2cm96SHN5YXNHdU8wU2gtaDR0YXp6cTRpay1XUk9WbmlpaEJ1WTJIMDdGcERWbWZiNE8xWjR6YkYyenh0LTBPaUE0?oc=5",
+      "tag": null,
+      "date": "2026-07-29"
+     },
+     {
+      "title": "Why Lennox Stock Crashed Today",
+      "publisher": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52VHNWSlhvMFNyQlpvQnFVcEVGY0ZhTHdKc0NkRS1JbDBmS1J0dUxUUzVmNzRqMGNzUDJJdjFDS1RJVWQxYXF4S1BnRm82UWVHa1EwRUFRMmlJRjh0amI2MlpmNGhOTlZZUWhtSURpOHNIN05jQ3lmYjd6OGRPUQ?oc=5",
+      "tag": null,
+      "date": "2026-07-29"
+     },
+     {
+      "title": "Lennox International Q2 Earnings Call Highlights",
+      "publisher": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW1QSFhtSF9MVDE4QnV0X1hhT25FNExFLVVIUkpMdzVLMDVHY2pyRGtjWHNTOXBUdE5ZeFB3WUl0T2pwdGpnOW5nUlB1YXB6cUtGZnpoanNLNEhiQUUxbEhoUUNVV0t6X0RFVi1LUHlkOEZMay1EZlhyM2NsdUJ3TUVSTG9aYXZQOHpCM3JqaHBWUW1pNWdwclNZOVowVy12S1RZRk9EMkRJb0F0Z0E?oc=5",
+      "tag": "📉 דוח / תחזית",
+      "date": "2026-07-29"
+     }
+    ],
+    "summary": "LII ירדה 38% מהשיא (30.06.26). באותה תקופה ה-S&P ירד 6% והענף (XLI) ירד 12% - בעיה של החברה. הירידה החדה ביותר: -21% ב-29.07.26 (יום דוח רבעוני 📊). בכותרות: 📉 דוח / תחזית."
+   },
+   "status": "held"
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "drawdown_pct": -43.9,
+   "ev_ebit": 12.5,
+   "vs_industry": 0.61,
+   "vs_itself": 0.74,
+   "cheap_score": 0.448,
+   "explanation": {
+    "kind": "company",
+    "kind_label": "🏢 בעיה של החברה",
+    "drop_pct": -43.8,
+    "peak_date": "2026-09-17",
+    "spy_pct": -7.5,
+    "sector_etf": "XLK",
+    "sector_pct": -17.9,
+    "worst_days": [
+     {
+      "date": "2026-11-05",
+      "pct": -14.9,
+      "earnings": false
+     },
+     {
+      "date": "2026-11-24",
+      "pct": -11.8,
+      "earnings": true
+     },
+     {
+      "date": "2026-10-14",
+      "pct": -11.3,
+      "earnings": false
+     }
+    ],
+    "headlines": [
+     {
+      "title": "Can Dell Stock Hit $560?",
+      "publisher": "Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbm1zZjg2QTZMX0dUaGkzVEdOek1KaU9uRHhSNkRfWmpySnAydkh0YnFPMndXVS1uR3RDb1FWcjVhQ1pTd2JleVMwVmtOTEltZUhETXNRRDVab2V0RmFEOElja0dIS2NuZjk0N1hUYkx3Y2x2YjJ3TUZyc0xRalZISWNnUW1YcHBtTzlR?oc=5",
+      "tag": null,
+      "date": "2026-11-05"
+     },
+     {
+      "title": "Why It’s Time to Buy the Pullback in Dell Stock",
+      "publisher": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVURGUUxneTA0YVQ4M0h6cERWX0lkRThFamZ3ZjFqRVpwRk41ZjBKbWo4X0NBQ20xY3VTRjRhNE40X2lhWmhBY2dXQ0QwcmxrRjgtTzR2bWVPYVF1LVFRekhfN3BOLTlJN1V2WV9aTkpaYTUxemN3NkYwazF5Z3RyMFRBa19udGdfLVBCQ1JOY29seE9Y?oc=5",
+      "tag": null,
+      "date": "2026-11-05"
+     },
+     {
+      "title": "Why is Dell Technologies stock plunging today?",
+      "publisher": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd0pfa0haOVIySXdKM0djd0JpUm13MVlrTENSYUc2aW5QaWFfdW1TYk5VakkyWXhLWWhQdzByeWRHZXlTcHBNUy1tclNWV09vOVVaY2FlbWxzY1lzc1F2NTJxVGhVcXNYRjFnWUlBV1ZETlFteVdYRzFrZzhMYkR4eWhuamgyOHFVQmNqQkx1UlpORVlnV2Nsa2xJNnVnMlRTR3hYYTN5OUU0c2M?oc=5",
+      "tag": null,
+      "date": "2026-11-05"
+     }
+    ],
+    "summary": "DELL ירדה 44% מהשיא (17.09.26). באותה תקופה ה-S&P ירד 8% והענף (XLK) ירד 18% - בעיה של החברה. הירידה החדה ביותר: -15% ב-05.11.26."
+   },
+   "status": "waiting"
+  },
+  {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "drawdown_pct": -56.3,
+   "ev_ebit": 20.3,
+   "vs_industry": 0.86,
+   "vs_itself": 0.77,
+   "cheap_score": 0.657,
+   "explanation": {
+    "kind": "company",
+    "kind_label": "🏢 בעיה של החברה",
+    "drop_pct": -56.3,
+    "peak_date": "2026-06-30",
+    "spy_pct": -5.6,
+    "sector_etf": "XLK",
+    "sector_pct": -19.0,
+    "worst_days": [
+     {
+      "date": "2026-11-05",
+      "pct": -15.2,
+      "earnings": false
+     },
+     {
+      "date": "2026-07-02",
+      "pct": -13.6,
+      "earnings": false
+     },
+     {
+      "date": "2026-09-14",
+      "pct": -13.3,
+      "earnings": false
+     }
+    ],
+    "headlines": [
+     {
+      "title": "Should You Buy, Sell, or Hold TER Stock After a 53% Rise in One Year?",
+      "publisher": "Zacks Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJWV0o1UXlVcGJONWRvelNCR2J2clhweExjbllObk9RWGRITFVud1YzZDZHdml0bndMZEJ5c1BZeVR6YllMVzEwU29RcGtmTS0xUE1QeENFbF9wVlJfNE94aVJoeTBoLUpudmFQV3k4YWpIOTRjbF85Qi1nb2xVUlRMVXVDOUNtUDdOcmVrNHVJUkU2TE10YkF0NTJFN2hWRlMzMG9xeTU0Zw?oc=5",
+      "tag": null,
+      "date": "2026-11-05"
+     },
+     {
+      "title": "Teradyne Inc. stock underperforms Thursday when compared to competitors",
+      "publisher": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVmdxUUF6eGdza1A2Q1Q2eThUVXgyazVXM3U2aFJOV2NXLWJTZ0RGNjVVVnMwUEJyUzN5QnY3MWZtV3pWRWkxbWx5Smd6cUI2TkwzVERKQk40THJXS2Frb3VYQlZ2QWpPWG5Tc0oyUGlYNWtuU0pZbnh5RmxGZTZTelliVXkwTGgwRVZ6d3BfUnBrX0FBODljYXpfM0tOeUwzWERnVWRsbExMSG1fTnZZSjk5LUhwVi0xcWlwQnpnRFVWSHZzNFFRMGNB?oc=5",
+      "tag": null,
+      "date": "2026-11-05"
+     },
+     {
+      "title": "Teradyne, Inc. (TER) is Attracting Investor Attention: Here is What You Should Know",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0xQTUM0ZW1yMnNVYUw1RlQ5cDloVzdVdlRFeUc0c2MyM2htTkZnVDZXX1pISDFiSUd0NGZYS2toUXJrSk5WY240NFQ5dC1DWUtreU84emdpaXl1R3JhMjJfVmNXMGZwM1VMNS05YWM3d2xHN1VkdThNNHVEWm82Q3ViSHctR2I2eWdLSkYxNmM3aFpsU1lKcmVpOXZDa1RCMzQ4?oc=5",
+      "tag": null,
+      "date": "2026-11-05"
+     }
+    ],
+    "summary": "TER ירדה 56% מהשיא (30.06.26). באותה תקופה ה-S&P ירד 6% והענף (XLK) ירד 19% - בעיה של החברה. הירידה החדה ביותר: -15% ב-05.11.26."
+   },
+   "status": "held"
+  },
+  {
+   "ticker": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "sector": "Energy",
+   "drawdown_pct": -50.4,
+   "ev_ebit": 24.8,
+   "vs_industry": 0.98,
+   "vs_itself": 0.78,
+   "cheap_score": 0.771,
+   "explanation": {
+    "kind": "company",
+    "kind_label": "🏢 בעיה של החברה",
+    "drop_pct": -50.1,
+    "peak_date": "2026-03-09",
+    "spy_pct": 4.5,
+    "sector_etf": "XLE",
+    "sector_pct": 11.9,
+    "worst_days": [
+     {
+      "date": "2026-04-09",
+      "pct": -15.7,
+      "earnings": false
+     },
+     {
+      "date": "2026-11-04",
+      "pct": -13.4,
+      "earnings": true
+     },
+     {
+      "date": "2026-03-30",
+      "pct": -8.7,
+      "earnings": false
+     }
+    ],
+    "headlines": [
+     {
+      "title": "Time to Buy the Dip on Texas Pacific Land Stock?",
+      "publisher": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRXVMdWFWSmdCSUhqV3FhSVh4VFBoY2JrSnRmaVUwbldaSFFqQ20yYmVCVjMybGhWZ2RNdEptcV9hX1QwSmU3RUZOb29hTkQ4S0tsTnJHcWp4bkctc1NCZk5BWEdLLXlGSzN2TzBnR3VrNjVZV2tlR0E2SUs2bG5WV0lLcDFtLUxyMDcyQTI1LVE4MEVY?oc=5",
+      "tag": null,
+      "date": "2026-04-09"
+     },
+     {
+      "title": "A Look At Texas Pacific Land (TPL) Valuation After Recent Share Price Swings",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNG9ELWRRa3RiaktPdklic3MwckhpclpsTVEwYV9HY3ZPc0F4dWN2Mk50UVlNLWtSVThfa1hGMmJsdV90el9RRXEwbEFDdzNLdmV3clZZRHYtdDBWWTZOUW1sMDFuNjFrVmg4dGY4TVN1OG5ZamFLS0ZlVkZPUzc4MVUwQWlJWmoyVC1LZWRyYUw1aVJHUnJF?oc=5",
+      "tag": null,
+      "date": "2026-04-09"
+     },
+     {
+      "title": "Texas Landowner’s Stock Sinks as CEO of Top Shareholder Dies",
+      "publisher": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVljZlZ3cGZabXhUcnNTNUVWOUlpSjFLYkRUaElqbER4SHVQTVNnY0hNOWwzX1VhNjg4b29UTVdlT05RRTVVd3F6RFRVdGVXY3B5eWN2NUxIZ3FJUGtnZFlqS3VKN2ZjOWpTb0NvVkw1Y1d4WnBCdHo4WlB2SEpLODc4Qm5hYWtxN2RCUjB0UTBkUzBsZy1FRkhfUmhjR3QwZWUxR1RVN2g5clg0QUd1ZVAxQ2U1UQ?oc=5",
+      "tag": "👔 הנהלה",
+      "date": "2026-04-09"
+     }
+    ],
+    "summary": "TPL ירדה 50% מהשיא (09.03.26). באותה תקופה ה-S&P עלה 5% והענף (XLE) עלה 12% - בעיה של החברה. הירידה החדה ביותר: -16% ב-09.04.26. בכותרות: 👔 הנהלה."
    },
    "status": "held"
   }
@@ -2132,8 +2322,8 @@
   "fee_per_side_pct": 0.1
  },
  "research_note": "במחקר 2011-2026 (רשימת S&P לפי ההרכב בכל תאריך): +10% לעסקה מעל ממוצע כל המניות באותם ימים, אבל t=0.31 - כלומר לא מובהק, ורוב העודף הגיע מ-2025 ו-2016. לכן זה ניסוי שנמדד מהיום.",
- "candidates_date": "2026-12-03",
- "updated_at": "2026-12-10T10:41:52.981781+00:00",
+ "candidates_date": "2026-12-10",
+ "updated_at": "2026-12-11T11:49:26.861040+00:00",
  "series": [
   {
    "date": "2026-10-14",
@@ -2414,22 +2604,29 @@
    "spy": 93.15,
    "ew": 102.73,
    "n": 20
+  },
+  {
+   "date": "2026-12-10",
+   "port": 101.39,
+   "spy": 90.42,
+   "ew": 99.8,
+   "n": 20
   }
  ],
  "stats": {
-  "port_pct": 4.59,
-  "spy_pct": -6.85,
-  "ew_pct": 2.73,
+  "port_pct": 1.39,
+  "spy_pct": -9.58,
+  "ew_pct": -0.2,
   "since": "2026-10-14",
-  "daily_pct": 1.24,
+  "daily_pct": -3.06,
   "trades": 20,
   "closed": 0,
   "beat_spy": 14,
-  "beat_ew": 10,
+  "beat_ew": 11,
   "by_kind": {
    "company": {
     "n": 20,
-    "avg_vs_ew_pct": -0.73
+    "avg_vs_ew_pct": -0.85
    }
   }
  }
