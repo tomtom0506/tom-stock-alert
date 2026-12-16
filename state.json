@@ -4265,5 +4265,13 @@
   "US_NET_bigmove_2026-12-15": true,
   "US_ABVX_bigmove_2026-12-15": true,
   "US_ORCL_bigmove_2026-12-15": true,
-  "US_FSLY_bigmove_2026-12-15": true
+  "US_FSLY_bigmove_2026-12-15": true,
+  "US_RLAY_bigmove_2026-12-16": true,
+  "US_MANE_bigmove_2026-12-16": true,
+  "US_NET_bigmove_2026-12-16": true,
+  "US_SLS_bigmove_2026-12-16": true,
+  "US_ACI_bigmove_2026-12-16": true,
+  "US_GRAL_bigmove_2026-12-16": true,
+  "US_WRBY_bigmove_2026-12-16": true,
+  "US_VIRT_bigmove_2026-12-16": true
 }
