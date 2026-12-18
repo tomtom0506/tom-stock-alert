@@ -4232,7 +4232,7 @@
   "US_SYM_bigmove_2026-12-11": true,
   "US_VSEC_bigmove_2026-12-11": true,
   "IL_ROBO.TA_bigmove_2026-12-11": true,
-  "XOP_below_160": false,
+  "XOP_below_160": true,
   "US_ALK_bigmove_2026-12-11": true,
   "US_ULCC_bigmove_2026-12-11": true,
   "US_CORT_bigmove_2026-12-11": true,
@@ -4421,5 +4421,7 @@
   "US_BB_bigmove_2026-12-18": true,
   "US_NTSK_bigmove_2026-12-18": true,
   "US_QNT_bigmove_2026-12-18": true,
-  "US_RGTI_bigmove_2026-12-18": true
+  "US_RGTI_bigmove_2026-12-18": true,
+  "US_IQMX_bigmove_2026-12-18": true,
+  "US_PRAX_bigmove_2026-12-18": true
 }
