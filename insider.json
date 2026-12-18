@@ -4948,6 +4948,149 @@
    "ticker": "WAL",
    "filing_date": "2026-12-15",
    "accession": "0001628280-26-079299.txt"
+  },
+  {
+   "owner": "1355799",
+   "owners_all": "1355799",
+   "value": 1142700.0,
+   "title": "",
+   "issuer_cik": "0001841666",
+   "symbol": "APA",
+   "ticker": "APA",
+   "filing_date": "2026-12-16",
+   "accession": "0001355799-26-000010.txt"
+  },
+  {
+   "owner": "2074625",
+   "owners_all": "2074625",
+   "value": 70200.0,
+   "title": "",
+   "issuer_cik": "0001996862",
+   "symbol": "BG",
+   "ticker": "BG",
+   "filing_date": "2026-12-16",
+   "accession": "0001628280-26-079705.txt"
+  },
+  {
+   "owner": "1880965",
+   "owners_all": "1880965",
+   "value": 510875.0,
+   "title": "President and CFO",
+   "issuer_cik": "0000764065",
+   "symbol": "CLF",
+   "ticker": "CLF",
+   "filing_date": "2026-12-16",
+   "accession": "0000764065-26-000127.txt"
+  },
+  {
+   "owner": "2000660",
+   "owners_all": "2000660",
+   "value": 124515.0,
+   "title": "SVP & CFO",
+   "issuer_cik": "0001306830",
+   "symbol": "CE",
+   "ticker": "CE",
+   "filing_date": "2026-12-16",
+   "accession": "0002000660-26-000006.txt"
+  },
+  {
+   "owner": "2139961",
+   "owners_all": "2139961",
+   "value": 49931.64,
+   "title": "",
+   "issuer_cik": "0000811589",
+   "symbol": "FBNC",
+   "ticker": "FBNC",
+   "filing_date": "2026-12-16",
+   "accession": "0000811589-26-000169.txt"
+  },
+  {
+   "owner": "1839672",
+   "owners_all": "1839672",
+   "value": 19770.85,
+   "title": "",
+   "issuer_cik": "0000868671",
+   "symbol": "GBCI",
+   "ticker": "GBCI",
+   "filing_date": "2026-12-16",
+   "accession": "0001839672-26-000004.txt"
+  },
+  {
+   "owner": "1531376",
+   "owners_all": "1531376",
+   "value": 323300.0,
+   "title": "",
+   "issuer_cik": "0001418135",
+   "symbol": "KDP",
+   "ticker": "KDP",
+   "filing_date": "2026-12-16",
+   "accession": "0001531376-26-000015.txt"
+  },
+  {
+   "owner": "1540655",
+   "owners_all": "1540655",
+   "value": 190475.0,
+   "title": "Chairman and CEO",
+   "issuer_cik": "0001520006",
+   "symbol": "MTDR",
+   "ticker": "MTDR",
+   "filing_date": "2026-12-16",
+   "accession": "0001540655-26-000047.txt"
+  },
+  {
+   "owner": "1786877",
+   "owners_all": "1786877",
+   "value": 18245.25,
+   "title": "",
+   "issuer_cik": "0001520006",
+   "symbol": "MTDR",
+   "ticker": "MTDR",
+   "filing_date": "2026-12-16",
+   "accession": "0001786877-26-000009.txt"
+  },
+  {
+   "owner": "1478669",
+   "owners_all": "1478669",
+   "value": 503395.5,
+   "title": "",
+   "issuer_cik": "0000073124",
+   "symbol": "NTRS",
+   "ticker": "NTRS",
+   "filing_date": "2026-12-16",
+   "accession": "0001478669-26-000024.txt"
+  },
+  {
+   "owner": "1056313",
+   "owners_all": "1056313",
+   "value": 300320.0,
+   "title": "",
+   "issuer_cik": "0000764038",
+   "symbol": "SSB",
+   "ticker": "SSB",
+   "filing_date": "2026-12-16",
+   "accession": "0001056313-26-000003.txt"
+  },
+  {
+   "owner": "1609406",
+   "owners_all": "1609406",
+   "value": 702288.0,
+   "title": "",
+   "issuer_cik": "0001539638",
+   "symbol": "TFIN",
+   "ticker": "TFIN",
+   "filing_date": "2026-12-16",
+   "accession": "0001628280-26-079735.txt"
+  },
+  {
+   "owner": "1405703",
+   "owners_all": "1405703",
+   "value": 94750.0,
+   "title": "",
+   "issuer_cik": "0001539638",
+   "symbol": "TFIN",
+   "ticker": "TFIN",
+   "filing_date": "2026-12-16",
+   "accession": "0001628280-26-079736.txt"
   }
  ],
  "processed": [
@@ -5014,7 +5157,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "positions": [
   {
@@ -5606,6 +5750,18 @@
    "dd_from_high_pct": -43.4
   },
   {
+   "ticker": "CE",
+   "filing_date": "2026-12-16",
+   "insiders": 2,
+   "ceo_cfo": true,
+   "value": 174369,
+   "score": 4.52,
+   "strong": true,
+   "tier": "small",
+   "liquid": true,
+   "dd_from_high_pct": -41.0
+  },
+  {
    "ticker": "CRC",
    "filing_date": "2026-11-18",
    "insiders": 2,
@@ -5688,6 +5844,18 @@
    "tier": "mid",
    "liquid": true,
    "dd_from_high_pct": -22.7
+  },
+  {
+   "ticker": "TFIN",
+   "filing_date": "2026-12-16",
+   "insiders": 2,
+   "ceo_cfo": false,
+   "value": 2294338,
+   "score": 2.64,
+   "strong": false,
+   "tier": "small",
+   "liquid": true,
+   "dd_from_high_pct": -38.8
   },
   {
    "ticker": "BA",
@@ -5915,9 +6083,9 @@
   "since": "2026-10-17"
  },
  "sanity": {
-  "strong_last_30d": 12,
+  "strong_last_30d": 13,
   "expected_per_month": 9,
   "warning": false
  },
- "updated_at": "2026-12-17T02:43:10.956704+00:00"
+ "updated_at": "2026-12-18T01:46:13.147828+00:00"
 }
