@@ -693,6 +693,7 @@
   </div>
 
   <div id="labPeaksSection" data-tab="lab" data-subtab="peaks"><div id="peaksBody"></div></div>
+  <div id="labDemoSection" data-tab="lab" data-subtab="demo"><div id="demoBody"></div></div>
   <div id="labLeverageSection" data-tab="lab" data-subtab="leverage"><div id="leverageBody"></div></div>
   <div id="longTermSection" data-tab="lab" data-subtab="longterm">
     <div class="section-title">🏛 טווח ארוך - 10 מניות איכות</div>
@@ -1018,12 +1019,15 @@
 </div>
 
 <script>
-const APP_VERSION = "6.32.0"; // bump this every time index.html is updated, so we can tell what's actually deployed
+const APP_VERSION = "6.33.0"; // bump this every time index.html is updated, so we can tell what's actually deployed
 
 // Detailed per-version logging starts here (v4.0). Everything before that
 // is grouped into summary entries below - add one new entry to the TOP of
 // this array every time APP_VERSION changes.
 const CHANGELOG = [
+  { version: "6.33.0", date: "2026-12-19", items: [
+    "🧪 מעבדה › תיק דמו: תיק נייר של ₪1,000,000 לפי הקובץ שלך, מהסגירה של 18.12.2026, נפרד לגמרי מהתיק האמיתי. מוצג מול ה-S&P 500 (בשקלים) ומול ת\"א 125, עם גרף, טבלת אחזקות, השפעת שער הדולר ויומן עדכונים. 25% בכספית שקלית, שמחירה יתעדכן עם אישור הבורסה.",
+  ]},
   { version: "6.32.0", date: "2026-12-10", items: [
     "💼 'כל התיק': הכנה למחירי קרנות אוטומטיים מה-API הרשמי של הבורסה (TASE Data Hub). קרן שמחוברת מתעדכנת לבד לפי שינוי המחיר מאז צילום המסך, ומסומנת 'בורסה' עם תאריך המחיר ודמי הניהול. עד שהבורסה תאשר את הגישה, הקרנות נשארות לפי צילומי המסך, ומופיעה הודעה שממתינים לאישור.",
   ]},
@@ -3670,6 +3674,48 @@ function reliabilityCard(r) {
     </div>`;
 }
 
+// ---------- v6.33.0: 🧪 demo (paper) portfolio - Tomer 19.12.2026, never mixed with the real one ----------
+function renderDemo(data) {
+  const el = document.getElementById("demoBody");
+  if (!el) return;
+  const d = data.demo_portfolio;
+  const head = `<div class="section-title">🧪 תיק דמו ${TAG_HTML.experiment} <span class="tag info">נייר, לא כסף אמיתי</span></div>`;
+  if (!d || d.value_ils == null) {
+    el.innerHTML = head + `<div class="act-row muted-sm">התיק מחושב בריצה הבאה (כל 15 דקות).</div>`;
+    return;
+  }
+  const ils = v => "₪" + Math.round(v).toLocaleString("he-IL");
+  const col = v => v == null ? "var(--text-faint)" : (v >= 0 ? "var(--up)" : "var(--down)");
+  const box = (label, v, tag) => `<div class="picks-box"><div class="pb-label">${label} ${tag || ""}</div><div class="pb-big mono" style="font-size:22px; color:${col(v)};">${v == null ? "—" : signedPct(v, 2)}</div></div>`;
+  const gapSpx = d.spx_ils_pct == null ? null : d.return_pct - d.spx_ils_pct;
+  const rows = (d.rows || []).map(r => `<div class="picks-row">
+      <div><b>${r.kind === "stock" ? r.symbol.replace(".TA", "") : r.kind === "index" ? r.name : "כספית"}</b> <span class="muted-sm">${r.kind === "index" ? "מדד" : r.name} · ${r.weight_pct}%</span>
+        <div class="muted-sm">${r.kind === "mmf" ? (r.priced ? "מחיר הבורסה" : "מחיר יתעדכן עם אישור הבורסה") : `כניסה <span class="mono">${r.entry}</span> · עכשיו <span class="mono">${r.price}</span>${r.currency === "USD" ? ` · במחיר <span class="mono" style="color:${col(r.price_change_pct)};">${signedPct(r.price_change_pct, 1)}</span>, בשקלים` : ""}`}</div></div>
+      <div style="text-align:left;"><div class="mono" style="font-weight:700; color:${col(r.change_pct)};">${signedPct(r.change_pct, 1)}</div><div class="muted-sm mono">${ils(r.value_ils)}</div></div></div>`).join("");
+  const journal = (d.journal || []).slice().reverse().map(j => `<div style="font-size:13px; line-height:1.6;"><span class="mono muted-sm">${fmtDateIL(j.date)}</span> · ${j.text}</div>`).join("");
+  el.innerHTML = head + `
+    <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px; margin:0 2px 6px;">
+      <div class="mono" style="font-size:26px; font-weight:800;">${ils(d.value_ils)}</div>
+      <div class="muted-sm">פתיחה ${ils(d.base_ils)} · מחירי הסגירה של ${fmtDateIL(d.start_date)}</div></div>
+    ${d.status === "partial" ? `<div class="muted-sm" style="margin:0 2px 8px; color:#e0a92e;">חלק מהמחירים לא התקבלו בבדיקה האחרונה. מוצג החישוב השלם האחרון.</div>` : ""}
+    <div class="picks-boxes" style="grid-template-columns:1fr 1fr 1fr;">${box("תיק דמו", d.return_pct, TAG_HTML.experiment)}${box("S&amp;P 500 בשקלים", d.spx_ils_pct, TAG_HTML.benchmark)}${box("ת&quot;א 125", d.ta125_pct, TAG_HTML.benchmark)}</div>
+    <div style="font-size:13px; color:var(--text-dim); line-height:1.6; margin:2px 2px 8px;">${gapSpx == null ? "" : `התיק ${gapSpx >= 0 ? "מקדים" : "מפגר אחרי"} את ה-S&amp;P 500 ב-<b class="mono" style="color:${col(gapSpx)};">${Math.abs(gapSpx).toFixed(2)}%</b>. `}דולר: <span class="mono">${d.fx_now}</span> ₪ (<span class="mono">${signedPct(d.fx_change_pct, 1)}</span> מהפתיחה). <span class="mono">${Math.round(d.usd_share_pct)}%</span> מהתיק בדולרים, ולכן שינוי בשער משפיע על התוצאה.</div>
+    <div id="demoChart"></div>
+    <div class="act-row" style="padding:4px 14px;">${rows}</div>
+    <details class="held-list"><summary><span>יומן עדכונים (${(d.journal || []).length})</span></summary><div class="act-row" style="display:grid; gap:6px;">${journal}</div></details>
+    <div class="muted-sm" style="line-height:1.6; margin:4px 2px 14px;">תיק נייר לבדיקה, לא כסף אמיתי ולא המלצה. המדדים לפי מחיר בלבד, בלי דיבידנדים. ה-S&amp;P 500 מומר לשקלים בשער היומי, כמו המניות האמריקאיות בתיק. כל שינוי בתיק נרשם ביומן עם תאריך, והיומן לא נמחק.</div>`;
+  const log = d.daily_log || [];
+  if (log.length >= 2) {
+    vizLine(document.getElementById("demoChart"), { label: "תיק דמו מול S&P 500 ות\"א 125", base: 100, height: 150,
+      fmt: v => { const x = Math.round((v - 100) * 10) / 10; return (x > 0 ? "+" : "") + (Number.isInteger(x) ? x : x.toFixed(1)) + "%"; },
+      series: [{ name: "תיק דמו", color: "var(--viz-1)", points: log.map(e => [e.date, 100 + e.return_pct]) },
+               { name: "ת\"א 125", color: "var(--viz-2)", points: log.filter(e => e.ta125_pct != null).map(e => [e.date, 100 + e.ta125_pct]) },
+               { name: "S&P 500 ₪", color: "var(--viz-bench)", points: log.filter(e => e.spx_ils_pct != null).map(e => [e.date, 100 + e.spx_ils_pct]), dash: true }] });
+  } else {
+    document.getElementById("demoChart").innerHTML = `<div class="muted-sm" style="margin:0 2px 8px;">הגרף יופיע אחרי יומיים של מדידה.</div>`;
+  }
+}
+
 // ---------- v6.30.0: 📋 distance from the 52-week high - information only (Tomer, 4.12.2026) ----------
 function renderPeaks(data) {
   const el = document.getElementById("peaksBody");
@@ -4403,6 +4449,7 @@ async function loadPredictions() {
     try { renderMyReview(data.my_portfolio_review); renderMyVsCoreChart(data); } catch (e) { console.error("my review render failed", e); }
     try { renderLeverage(data); } catch (e) { console.error("leverage render failed", e); }
     try { renderPeaks(data); } catch (e) { console.error("peaks render failed", e); }
+    try { renderDemo(data); } catch (e) { console.error("demo render failed", e); }
     window.__dashboardData.monthlyPortfolioSim = data.monthly_portfolio_sim || null;
     renderHomeDashboardTiles();
   } catch (e) {
@@ -5583,6 +5630,7 @@ const SUBTABS = {
     { id: "full", label: "מלא", icon: "📋" },
   ],
   lab: [
+    { id: "demo", label: "תיק דמו", icon: "🧪" },
     { id: "longterm", label: "טווח ארוך", icon: "🏛" },
     { id: "peaks", label: "מרחק מהשיא", icon: "📋" },
     { id: "leverage", label: "חשיפה ממונפת", icon: "🧪" },

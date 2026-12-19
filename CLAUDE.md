@@ -41,6 +41,7 @@ Top10 הופסק ב-20.11.2026 (‎-25.1%‎ מול ‎-6.5%‎ ל-S&P מאז 21
 - `run_predictions()` רץ פעם ביום בלבד (guard: `already_predicted_today`). קוד חדש משפיע רק מהיום הבא.
 - כל רשומת Top10 מסומנת ב-`engine_version`. כך מאבחנים איזו גרסה חישבה את הנתונים.
 - `watchlist.json` = "המניות שלי". `my_portfolio.json` = "התיק שלי" (אחזקות אמיתיות).
+- `demo_portfolio.json` = "תיק דמו" 🧪 (נייר, ₪1,000,000 מ-18.12.2026, 6.33.0). לעולם לא מתערבב עם my_portfolio.json. `journal` רק מתווסף; שינוי בתיק = שורה חדשה ב-journal + עדכון positions, ב-PR.
 - `daily_qa_check.py` רץ כל יום ב-07:00 שעון ישראל ושולח סיכום לטלגרם.
 - קבצי JSON נכתבים דרך `json_safe` (NaN/Infinity → null). NaN בקובץ = האפליקציה לא נטענת בדפדפן.
 - מסך הבית (היום › פעולה) נטען מ-`today.json` בלבד. `predictions.json` נטען רק במעבר למסך אחר. נתון חדש למסך הבית = להוסיף אותו ל-`write_today_json`.

@@ -48,7 +48,7 @@ BASE_DIR = Path(__file__).parent
 # of having to infer it after the fact from which fields happen to be
 # present (see the v5.4.3-era "why is overall_score missing" investigation
 # this was added to prevent having to repeat).
-BACKEND_VERSION = "5.40.0"
+BACKEND_VERSION = "5.41.0"
 
 WATCHLIST_FILE = BASE_DIR / "watchlist.json"
 TA_TICKERS_FILE = BASE_DIR / "ta_tickers.json"
@@ -57,6 +57,7 @@ CURRENT_PRICES_FILE = BASE_DIR / "current_prices.json"
 PREDICTIONS_FILE = BASE_DIR / "predictions.json"
 STARRED_FILE = BASE_DIR / "starred.json"
 MY_PORTFOLIO_FILE = BASE_DIR / "my_portfolio.json"
+DEMO_PORTFOLIO_FILE = BASE_DIR / "demo_portfolio.json"   # v5.41.0: paper portfolio, never mixed with the real one
 # Fixed research universe (item: "מניות חשופות-קריפטו") - regular equities
 # with heavy crypto exposure/correlation, scored by the exact same formula
 # as everything else. Deliberately NOT direct crypto (BTC-USD etc.) - see
@@ -472,7 +473,8 @@ def update_my_portfolio(store):
     try:
         priced = holdings
         try:
-            priced = update_tase_fund_prices(store, holdings)
+            demo_ids = [p.get("tase_id") for p in (load_json(DEMO_PORTFOLIO_FILE, {}) or {}).get("positions", [])]
+            priced = update_tase_fund_prices(store, holdings, extra_ids=demo_ids)
         except Exception as e:
             print(f"TASE fund prices failed: {type(e).__name__}: {e}")
         store["my_allocation"] = build_my_allocation(priced, snapshot.get("rows") or [],
@@ -678,9 +680,10 @@ def apply_tase_prices(holdings, prices, anchors):
     return out, anchors
 
 
-def update_tase_fund_prices(store, holdings, now=None):
+def update_tase_fund_prices(store, holdings, now=None, extra_ids=()):
     """Refreshes at most every TASE_REFRESH_HOURS; always returns holdings to price the allocation with."""
-    ids = sorted({int(h["tase_id"]) for h in holdings if str(h.get("tase_id") or "").isdigit()})
+    ids = sorted({int(h["tase_id"]) for h in holdings if str(h.get("tase_id") or "").isdigit()}
+                 | {int(i) for i in extra_ids if str(i or "").isdigit()})
     tf = store.setdefault("tase_funds", {"status": None, "checked_at": None, "prices": {}, "anchors": {}})
     key = os.environ.get("TASE_API_KEY", "").strip()
     now = now or datetime.now(timezone.utc)
@@ -702,6 +705,103 @@ def update_tase_fund_prices(store, holdings, now=None):
     priced, tf["anchors"] = apply_tase_prices(holdings, prices, tf.get("anchors"))
     return priced
 
+
+
+# ---------- v5.41.0: 🧪 demo (paper) portfolio, Tomer 19.12.2026 ----------
+# demo_portfolio.json: positions bought at the 18.12.2026 closes (verified against Yahoo).
+# Valued in shekels: USD positions x the live USD/ILS rate. Index levels are price only
+# (no dividends). The money-market part is flat until its TASE price is available.
+# Return is measured against the same positions valued at the entry prices and the
+# 18.12 USD/ILS close, so day 0 is exactly 0%. A missing quote -> no new value (never a guess).
+def value_demo(demo, quotes, fx_now, mmf_factor=None):
+    """Pure. quotes: {symbol: price in its own unit (shekels for .TA stocks, points for indices)}."""
+    fx0 = demo["fx_start"]
+    rows, base_total, now_total, usd_now = [], 0.0, 0.0, 0.0
+    for p in demo["positions"]:
+        if p["kind"] == "mmf":
+            base = float(p["value_ils"])
+            now = base * (mmf_factor if mmf_factor else 1.0)
+            chg = (now / base - 1) * 100
+            rows.append({"symbol": p["symbol"], "name": p["name"], "kind": "mmf", "entry": None, "price": None,
+                         "base_ils": round(base, 2), "value_ils": round(now, 2), "change_pct": round(chg, 2),
+                         "priced": bool(mmf_factor)})
+        else:
+            q = quotes.get(p["symbol"])
+            if q is None or fx_now is None:
+                return None
+            usd = p["currency"] == "USD"
+            base = p["units"] * p["entry_price"] * (fx0 if usd else 1.0)
+            now = p["units"] * q * (fx_now if usd else 1.0)
+            if usd:
+                usd_now += now
+            rows.append({"symbol": p["symbol"], "name": p["name"], "kind": p["kind"], "currency": p["currency"],
+                         "entry": p["entry_price"], "price": round(q, 2), "base_ils": round(base, 2),
+                         "value_ils": round(now, 2), "change_pct": round((now / base - 1) * 100, 2),
+                         "price_change_pct": round((q / p["entry_price"] - 1) * 100, 2)})
+        base_total += base
+        now_total += now
+    for r in rows:
+        r["weight_pct"] = round(r["value_ils"] / now_total * 100, 1)
+    spx0 = next((p["entry_price"] for p in demo["positions"] if p["symbol"] == "^GSPC"), None)
+    ta0 = next((p["entry_price"] for p in demo["positions"] if p["symbol"] == "^TA125.TA"), None)
+    spx, ta = quotes.get("^GSPC"), quotes.get("^TA125.TA")
+    return {"base_ils": round(base_total, 2), "value_ils": round(now_total, 2),
+            "return_pct": round((now_total / base_total - 1) * 100, 2),
+            "spx_ils_pct": round((spx * fx_now / (spx0 * fx0) - 1) * 100, 2) if spx and spx0 else None,
+            "spx_usd_pct": round((spx / spx0 - 1) * 100, 2) if spx and spx0 else None,
+            "ta125_pct": round((ta / ta0 - 1) * 100, 2) if ta and ta0 else None,
+            "fx_now": round(fx_now, 4), "fx_start": fx0, "fx_change_pct": round((fx_now / fx0 - 1) * 100, 2),
+            "usd_share_pct": round(usd_now / now_total * 100, 1), "rows": rows}
+
+
+def update_demo_portfolio(store, now=None):
+    demo = load_json(DEMO_PORTFOLIO_FILE, None)
+    if not demo or not demo.get("positions"):
+        return
+    now = now or datetime.now(timezone.utc)
+    try:
+        fx_now, _ = get_price_and_prev_close("ILS=X")
+    except Exception as e:
+        print(f"demo: no USD/ILS: {e}")
+        fx_now = None
+    quotes = {}
+    for p in demo["positions"]:
+        if p["kind"] == "mmf":
+            continue
+        try:
+            q, _ = get_price_and_prev_close(p["symbol"])
+        except Exception as e:
+            print(f"demo: no price for {p['symbol']}: {type(e).__name__}: {e}")
+            q = None
+        if q is not None and p["kind"] == "stock" and is_israeli(p["symbol"]):
+            q = q / 100.0                                   # Yahoo quotes TASE stocks in agorot; indices are points
+        quotes[p["symbol"]] = q
+    # money-market fund: price ratio since the first TASE price (same anchoring as the real funds)
+    d = store.setdefault("demo_portfolio", {})
+    mmf_factor = None
+    mmf = next((p for p in demo["positions"] if p["kind"] == "mmf"), None)
+    tid = str((mmf or {}).get("tase_id") or "")
+    rec = ((store.get("tase_funds") or {}).get("prices") or {}).get(tid) if tid.isdigit() else None
+    if rec:
+        anchor = d.get("mmf_anchor") or {"price": rec["price"], "rates_as_of": rec["rates_as_of"]}
+        d["mmf_anchor"] = anchor
+        mmf_factor = rec["price"] / anchor["price"]
+    v = value_demo(demo, quotes, fx_now, mmf_factor)
+    d.update({"name": demo.get("name"), "start_date": demo.get("start_date"),
+              "journal": demo.get("journal") or [], "checked_at": now.isoformat()})
+    if v is None:
+        d["status"] = "partial"                              # keep the last full valuation on screen
+        print("demo: a quote is missing - valuation kept from the last run")
+        return
+    d.update(v)
+    d["status"], d["updated_at"] = "ok", now.isoformat()
+    log = d.setdefault("daily_log", [])
+    today = now.date().isoformat()
+    entry = {"date": today, "return_pct": v["return_pct"], "spx_ils_pct": v["spx_ils_pct"], "ta125_pct": v["ta125_pct"]}
+    if log and log[-1]["date"] == today:
+        log[-1] = entry
+    else:
+        log.append(entry)
 
 # ---------- v5.34.0: "my portfolio vs the core" (facts only, no advice) ----------
 MY_REVIEW_CONCENTRATION_PCT = 20.0
@@ -7829,6 +7929,10 @@ def main():
             update_my_portfolio(prediction_store)
         except Exception as e:
             print(f"My-portfolio update failed, continuing without it: {type(e).__name__}: {e}")
+        try:
+            update_demo_portfolio(prediction_store)
+        except Exception as e:
+            print(f"Demo portfolio failed, continuing without it: {type(e).__name__}: {e}")
         # v5.17.2: the news retry / "🔄 חפש חדשות שוב" must also work on weekends
         # (the WDC event of Friday 2.10 never got its retry because every run
         # since then took this early-return path). Detection itself is
@@ -7941,6 +8045,10 @@ def main():
         update_my_portfolio(prediction_store)
     except Exception as e:
         print(f"My-portfolio update failed, continuing without it: {type(e).__name__}: {e}")
+    try:
+        update_demo_portfolio(prediction_store)
+    except Exception as e:
+        print(f"Demo portfolio failed, continuing without it: {type(e).__name__}: {e}")
 
     today_entries_for_mp = [e for e in prediction_store["history"] if e["date"] == today_str]
 
