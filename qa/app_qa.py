@@ -201,6 +201,14 @@ with sync_playwright() as pw:
     check(not _ta_dollar, f"lab: .TA prices shown in ₪, not $ {_ta_dollar}")
     _bad = [w for w in ("הזדמנות", "פוטנציאל", "קנה ", "מכור ") if w in _pk]
     check(not _bad, f"lab: distance-from-high has no buy/sell wording {_bad}")
+    # v6.33.0: the demo portfolio is labelled paper money everywhere and never shows up in the real portfolio
+    pg.evaluate("() => { switchTab('lab'); switchSubtab('demo'); }"); pg.wait_for_timeout(400)
+    _dm = pg.inner_text("#labDemoSection")
+    check("תיק דמו" in _dm and "לא כסף אמיתי" in _dm, "lab: demo portfolio shown and labelled as paper money")
+    if (_store.get("demo_portfolio") or {}).get("value_ils") is not None:
+        check("S&P 500 בשקלים" in _dm and "בלי דיבידנדים" in _dm, "lab: demo compared with the S&P 500 in ₪, price-only stated")
+    _mine_txt = pg.evaluate("() => (document.getElementById('myAllocationSection') || {}).innerText || ''")
+    check("דמו" not in _mine_txt, "mine: the demo portfolio never appears in the real portfolio")
     # v6.31.0: the whole portfolio, with its pie and checks, whenever the engine built it
     if (_store.get("my_allocation") or {}).get("total_ils"):
         pg.evaluate("() => switchTab('mine')"); pg.wait_for_timeout(400)

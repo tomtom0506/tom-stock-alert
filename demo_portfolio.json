@@ -1,0 +1,79 @@
+{
+ "_note": "תיק דמו (נייר) של תומר, 19.12.2026. נפרד לגמרי מ-my_portfolio.json. journal רק מתווסף, לא נמחק.",
+ "name": "תיק דמו",
+ "start_date": "2026-12-18",
+ "fx_start": 3.33166,
+ "positions": [
+  {
+   "symbol": "MMF-ILS",
+   "name": "הראל כספית מגמת ריבית (כספית שקלית)",
+   "kind": "mmf",
+   "currency": "ILS",
+   "value_ils": 250000,
+   "tase_id": null
+  },
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "kind": "index",
+   "currency": "USD",
+   "units": 8.2218,
+   "entry_price": 7301.33
+  },
+  {
+   "symbol": "^TA125.TA",
+   "name": "ת\"א 125",
+   "kind": "index",
+   "currency": "ILS",
+   "units": 24.0045,
+   "entry_price": 4165.89
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe",
+   "kind": "stock",
+   "currency": "USD",
+   "units": 177,
+   "entry_price": 205.09
+  },
+  {
+   "symbol": "INTU",
+   "name": "Intuit",
+   "kind": "stock",
+   "currency": "USD",
+   "units": 109,
+   "entry_price": 277.76
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "kind": "stock",
+   "currency": "USD",
+   "units": 153,
+   "entry_price": 157.66
+  },
+  {
+   "symbol": "BKNG",
+   "name": "Booking",
+   "kind": "stock",
+   "currency": "USD",
+   "units": 158,
+   "entry_price": 153.22
+  },
+  {
+   "symbol": "LUMI.TA",
+   "name": "לאומי",
+   "kind": "stock",
+   "currency": "ILS",
+   "units": 960,
+   "entry_price": 72.95
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-12-19",
+   "action": "open",
+   "text": "פתיחת התיק: ₪1,000,000 לפי הקובץ של תומר (paper-portfolio.csv), מחירי סגירה של 18.12.2026. 25% בכספית שקלית."
+  }
+ ]
+}
