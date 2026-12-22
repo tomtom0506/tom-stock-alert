@@ -4468,5 +4468,8 @@
   "US_CBRS_bigmove_2026-12-22": true,
   "US_IREN_bigmove_2026-12-22": true,
   "US_AAOI_bigmove_2026-12-22": true,
-  "US_LITE_bigmove_2026-12-22": true
+  "US_LITE_bigmove_2026-12-22": true,
+  "US_RGTI_bigmove_2026-12-22": true,
+  "US_QBTS_bigmove_2026-12-22": true,
+  "US_CAMT_bigmove_2026-12-22": true
 }
