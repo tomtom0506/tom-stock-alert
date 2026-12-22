@@ -5124,6 +5124,105 @@
    "ticker": "LIF",
    "filing_date": "2026-12-17",
    "accession": "0001581760-26-000219.txt"
+  },
+  {
+   "owner": "1948603",
+   "owners_all": "1948603",
+   "value": 10095.0,
+   "title": "",
+   "issuer_cik": "0001825088",
+   "symbol": "DFH",
+   "ticker": "DFH",
+   "filing_date": "2026-12-18",
+   "accession": "0000897069-26-002064.txt"
+  },
+  {
+   "owner": "2039454",
+   "owners_all": "2039454",
+   "value": 444950.0,
+   "title": "",
+   "issuer_cik": "0001048268",
+   "symbol": "IESC",
+   "ticker": "IESC",
+   "filing_date": "2026-12-18",
+   "accession": "0002039454-26-000009.txt"
+  },
+  {
+   "owner": "1973576",
+   "owners_all": "1973576",
+   "value": 27075.0,
+   "title": "",
+   "issuer_cik": "0001108134",
+   "symbol": "BBT",
+   "ticker": "BBT",
+   "filing_date": "2026-12-21",
+   "accession": "0001628280-26-080546.txt"
+  },
+  {
+   "owner": "1346679",
+   "owners_all": "1346679",
+   "value": 26980.0,
+   "title": "",
+   "issuer_cik": "0001108134",
+   "symbol": "BBT",
+   "ticker": "BBT",
+   "filing_date": "2026-12-21",
+   "accession": "0001628280-26-080674.txt"
+  },
+  {
+   "owner": "2040319",
+   "owners_all": "2040319",
+   "value": 5338542.99,
+   "title": "See Remarks",
+   "issuer_cik": "0000849395",
+   "symbol": "CRH",
+   "ticker": "CRH",
+   "filing_date": "2026-12-21",
+   "accession": "0001193125-26-505334.txt"
+  },
+  {
+   "owner": "2138842",
+   "owners_all": "2138842",
+   "value": 15520.42,
+   "title": "",
+   "issuer_cik": "0000811589",
+   "symbol": "FBNC",
+   "ticker": "FBNC",
+   "filing_date": "2026-12-21",
+   "accession": "0000811589-26-000171.txt"
+  },
+  {
+   "owner": "1181928",
+   "owners_all": "1181928",
+   "value": 1977600.0,
+   "title": "President, CEO and Chair of Bd",
+   "issuer_cik": "0000827054",
+   "symbol": "MCHP",
+   "ticker": "MCHP",
+   "filing_date": "2026-12-21",
+   "accession": "0001181928-26-000044.txt"
+  },
+  {
+   "owner": "1284509",
+   "owners_all": "1284509",
+   "value": 103860.0,
+   "title": "",
+   "issuer_cik": "0001021860",
+   "symbol": "NOV",
+   "ticker": "NOV",
+   "filing_date": "2026-12-21",
+   "accession": "0001193125-26-505192.txt"
+  },
+  {
+   "owner": "1356974",
+   "owners_all": "1356974|1409585|1409751|1430708|1454123",
+   "value": 1692003.88,
+   "title": "",
+   "issuer_cik": "0001261654",
+   "symbol": "UTI",
+   "ticker": "UTI",
+   "filing_date": "2026-12-21",
+   "accession": "0001193125-26-505619.txt"
   }
  ],
  "processed": [
@@ -5192,7 +5291,9 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-21"
  ],
  "positions": [
   {
@@ -5205,8 +5306,8 @@
    "ceo_cfo": true,
    "value": 662600,
    "score": 4.58,
-   "last_price": 26.65,
-   "ret_pct": -16.25
+   "last_price": 28.16,
+   "ret_pct": -11.5
   },
   {
    "ticker": "STC",
@@ -5218,8 +5319,8 @@
    "ceo_cfo": false,
    "value": 283710,
    "score": 3.55,
-   "last_price": 45.17,
-   "ret_pct": 3.89
+   "last_price": 46.74,
+   "ret_pct": 7.5
   },
   {
    "ticker": "ACN",
@@ -5231,8 +5332,8 @@
    "ceo_cfo": true,
    "value": 3200889,
    "score": 4.65,
-   "last_price": 213.98,
-   "ret_pct": -13.45
+   "last_price": 218.71,
+   "ret_pct": -11.53
   },
   {
    "ticker": "TTMI",
@@ -5244,8 +5345,8 @@
    "ceo_cfo": true,
    "value": 1342810,
    "score": 4.61,
-   "last_price": 74.09,
-   "ret_pct": -15.45
+   "last_price": 74.77,
+   "ret_pct": -14.68
   },
   {
    "ticker": "BBT",
@@ -5257,8 +5358,8 @@
    "ceo_cfo": false,
    "value": 166955,
    "score": 4.52,
-   "last_price": 26.74,
-   "ret_pct": -12.79
+   "last_price": 26.87,
+   "ret_pct": -12.36
   },
   {
    "ticker": "ENPH",
@@ -5270,8 +5371,8 @@
    "ceo_cfo": true,
    "value": 298104,
    "score": 4.55,
-   "last_price": 21.55,
-   "ret_pct": -31.7
+   "last_price": 21.87,
+   "ret_pct": -30.68
   },
   {
    "ticker": "UPBD",
@@ -5283,8 +5384,8 @@
    "ceo_cfo": true,
    "value": 1290672,
    "score": 8.61,
-   "last_price": 33.72,
-   "ret_pct": 35.53
+   "last_price": 30.48,
+   "ret_pct": 22.51
   },
   {
    "ticker": "AN",
@@ -5296,8 +5397,8 @@
    "ceo_cfo": true,
    "value": 1431864,
    "score": 5.62,
-   "last_price": 171.3,
-   "ret_pct": -8.94
+   "last_price": 177.05,
+   "ret_pct": -5.88
   },
   {
    "ticker": "PRLB",
@@ -5309,8 +5410,8 @@
    "ceo_cfo": true,
    "value": 101230,
    "score": 4.5,
-   "last_price": 74.69,
-   "ret_pct": 18.5
+   "last_price": 79.12,
+   "ret_pct": 25.53
   },
   {
    "ticker": "BXMT",
@@ -5322,8 +5423,8 @@
    "ceo_cfo": true,
    "value": 1149642,
    "score": 4.61,
-   "last_price": 10.95,
-   "ret_pct": -1.88
+   "last_price": 10.94,
+   "ret_pct": -1.97
   },
   {
    "ticker": "LBRT",
@@ -5335,8 +5436,8 @@
    "ceo_cfo": true,
    "value": 645635,
    "score": 5.58,
-   "last_price": 12.14,
-   "ret_pct": 1.51
+   "last_price": 12.6,
+   "ret_pct": 5.35
   },
   {
    "ticker": "FBRT",
@@ -5348,8 +5449,8 @@
    "ceo_cfo": true,
    "value": 1024108,
    "score": 4.6,
-   "last_price": 6.14,
-   "ret_pct": -0.97
+   "last_price": 6.53,
+   "ret_pct": 5.32
   },
   {
    "ticker": "MTDR",
@@ -5361,8 +5462,8 @@
    "ceo_cfo": true,
    "value": 130900,
    "score": 4.51,
-   "last_price": 42.66,
-   "ret_pct": -15.37
+   "last_price": 43.87,
+   "ret_pct": -12.97
   },
   {
    "ticker": "WCC",
@@ -5374,8 +5475,8 @@
    "ceo_cfo": true,
    "value": 603430,
    "score": 4.58,
-   "last_price": 314.74,
-   "ret_pct": -0.62
+   "last_price": 320.17,
+   "ret_pct": 1.1
   },
   {
    "ticker": "KMT",
@@ -5387,8 +5488,8 @@
    "ceo_cfo": true,
    "value": 212368,
    "score": 4.53,
-   "last_price": 24.34,
-   "ret_pct": 1.29
+   "last_price": 24.84,
+   "ret_pct": 3.37
   },
   {
    "ticker": "FUN",
@@ -5400,8 +5501,8 @@
    "ceo_cfo": false,
    "value": 15066320,
    "score": 3.72,
-   "last_price": 9.14,
-   "ret_pct": -17.66
+   "last_price": 9.57,
+   "ret_pct": -13.78
   },
   {
    "ticker": "MP",
@@ -5413,8 +5514,8 @@
    "ceo_cfo": true,
    "value": 3353606,
    "score": 5.65,
-   "last_price": 33.2,
-   "ret_pct": -14.34
+   "last_price": 35.83,
+   "ret_pct": -7.56
   },
   {
    "ticker": "COHR",
@@ -5426,8 +5527,8 @@
    "ceo_cfo": true,
    "value": 1220285,
    "score": 4.61,
-   "last_price": 287.37,
-   "ret_pct": 31.73
+   "last_price": 284.54,
+   "ret_pct": 30.43
   },
   {
    "ticker": "FLG",
@@ -5439,8 +5540,8 @@
    "ceo_cfo": true,
    "value": 597829,
    "score": 4.58,
-   "last_price": 9.47,
-   "ret_pct": -9.64
+   "last_price": 9.31,
+   "ret_pct": -11.16
   },
   {
    "ticker": "EGBN",
@@ -5452,8 +5553,8 @@
    "ceo_cfo": true,
    "value": 199429,
    "score": 4.53,
-   "last_price": 29.18,
-   "ret_pct": -15.27
+   "last_price": 28.99,
+   "ret_pct": -15.82
   }
  ],
  "closed": [],
@@ -5469,19 +5570,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -34.8
-  },
-  {
-   "ticker": "UPBD",
-   "filing_date": "2026-11-04",
-   "insiders": 6,
-   "ceo_cfo": true,
-   "value": 1290672,
-   "score": 8.61,
-   "strong": true,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": 0.0
+   "dd_from_high_pct": -33.8
   },
   {
    "ticker": "ADIG",
@@ -5493,7 +5582,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -66.9
+   "dd_from_high_pct": -63.4
   },
   {
    "ticker": "SEI",
@@ -5505,7 +5594,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -16.8
+   "dd_from_high_pct": -12.9
   },
   {
    "ticker": "MP",
@@ -5517,7 +5606,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -54.3
+   "dd_from_high_pct": -50.7
   },
   {
    "ticker": "CLF",
@@ -5529,31 +5618,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -27.5
-  },
-  {
-   "ticker": "AN",
-   "filing_date": "2026-11-04",
-   "insiders": 3,
-   "ceo_cfo": true,
-   "value": 1431864,
-   "score": 5.62,
-   "strong": true,
-   "tier": "mid",
-   "liquid": true,
-   "dd_from_high_pct": -25.5
-  },
-  {
-   "ticker": "LBRT",
-   "filing_date": "2026-11-05",
-   "insiders": 3,
-   "ceo_cfo": true,
-   "value": 645635,
-   "score": 5.58,
-   "strong": true,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -63.7
+   "dd_from_high_pct": -17.2
   },
   {
    "ticker": "STWD",
@@ -5565,7 +5630,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -37.8
+   "dd_from_high_pct": -35.8
   },
   {
    "ticker": "DEI",
@@ -5577,7 +5642,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -21.8
+   "dd_from_high_pct": -20.5
   },
   {
    "ticker": "EFC",
@@ -5589,7 +5654,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -14.8
+   "dd_from_high_pct": -12.2
   },
   {
    "ticker": "FIVN",
@@ -5601,19 +5666,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -34.5
-  },
-  {
-   "ticker": "BXMT",
-   "filing_date": "2026-11-05",
-   "insiders": 2,
-   "ceo_cfo": true,
-   "value": 1149642,
-   "score": 4.61,
-   "strong": true,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -42.1
+   "dd_from_high_pct": -30.1
   },
   {
    "ticker": "COHR",
@@ -5625,7 +5678,7 @@
    "strong": true,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -32.7
+   "dd_from_high_pct": -33.3
   },
   {
    "ticker": "RELY",
@@ -5637,19 +5690,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -5.5
-  },
-  {
-   "ticker": "FBRT",
-   "filing_date": "2026-11-05",
-   "insiders": 2,
-   "ceo_cfo": true,
-   "value": 1024108,
-   "score": 4.6,
-   "strong": true,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -37.2
+   "dd_from_high_pct": 0.0
   },
   {
    "ticker": "BFH",
@@ -5661,7 +5702,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -25.5
+   "dd_from_high_pct": -24.6
   },
   {
    "ticker": "FLG",
@@ -5673,7 +5714,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -38.2
+   "dd_from_high_pct": -39.3
   },
   {
    "ticker": "IESC",
@@ -5685,7 +5726,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -53.8
+   "dd_from_high_pct": -53.9
   },
   {
    "ticker": "LIF",
@@ -5697,7 +5738,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -44.4
+   "dd_from_high_pct": -41.0
   },
   {
    "ticker": "WCC",
@@ -5709,7 +5750,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -17.9
+   "dd_from_high_pct": -16.5
   },
   {
    "ticker": "CTVA",
@@ -5721,7 +5762,7 @@
    "strong": true,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -44.9
+   "dd_from_high_pct": -46.0
   },
   {
    "ticker": "LUMN",
@@ -5732,8 +5773,8 @@
    "score": 4.57,
    "strong": true,
    "tier": "small",
-   "liquid": false,
-   "dd_from_high_pct": -56.1
+   "liquid": true,
+   "dd_from_high_pct": -52.0
   },
   {
    "ticker": "UVV",
@@ -5745,7 +5786,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -37.8
+   "dd_from_high_pct": -37.6
   },
   {
    "ticker": "BANC",
@@ -5757,7 +5798,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -33.0
+   "dd_from_high_pct": -32.2
   },
   {
    "ticker": "EGBN",
@@ -5769,7 +5810,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -15.3
+   "dd_from_high_pct": -15.8
   },
   {
    "ticker": "KMT",
@@ -5781,7 +5822,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -42.6
+   "dd_from_high_pct": -41.4
   },
   {
    "ticker": "CE",
@@ -5793,7 +5834,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -36.2
+   "dd_from_high_pct": -36.1
   },
   {
    "ticker": "CRC",
@@ -5805,31 +5846,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -43.0
-  },
-  {
-   "ticker": "MTDR",
-   "filing_date": "2026-11-05",
-   "insiders": 2,
-   "ceo_cfo": true,
-   "value": 130900,
-   "score": 4.51,
-   "strong": true,
-   "tier": "mid",
-   "liquid": true,
-   "dd_from_high_pct": -33.3
-  },
-  {
-   "ticker": "PRLB",
-   "filing_date": "2026-11-04",
-   "insiders": 2,
-   "ceo_cfo": true,
-   "value": 101230,
-   "score": 4.5,
-   "strong": true,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -24.3
+   "dd_from_high_pct": -41.2
   },
   {
    "ticker": "FUN",
@@ -5841,7 +5858,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -63.4
+   "dd_from_high_pct": -61.6
   },
   {
    "ticker": "KGS",
@@ -5853,19 +5870,7 @@
    "strong": true,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -39.9
-  },
-  {
-   "ticker": "LRN",
-   "filing_date": "2026-11-04",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 31483168,
-   "score": 2.75,
-   "strong": false,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -19.9
+   "dd_from_high_pct": -37.5
   },
   {
    "ticker": "AVTR",
@@ -5877,7 +5882,7 @@
    "strong": false,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -21.2
+   "dd_from_high_pct": -18.8
   },
   {
    "ticker": "TFIN",
@@ -5889,7 +5894,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -36.8
+   "dd_from_high_pct": -38.3
   },
   {
    "ticker": "CACC",
@@ -5901,7 +5906,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -31.7
+   "dd_from_high_pct": -30.9
   },
   {
    "ticker": "BG",
@@ -5913,7 +5918,7 @@
    "strong": false,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -32.2
+   "dd_from_high_pct": -32.5
   },
   {
    "ticker": "CAT",
@@ -5925,7 +5930,7 @@
    "strong": false,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -46.3
+   "dd_from_high_pct": -45.2
   },
   {
    "ticker": "CRH",
@@ -5937,31 +5942,7 @@
    "strong": false,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -34.1
-  },
-  {
-   "ticker": "HGV",
-   "filing_date": "2026-11-04",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 603099,
-   "score": 2.58,
-   "strong": false,
-   "tier": "mid",
-   "liquid": true,
-   "dd_from_high_pct": -29.2
-  },
-  {
-   "ticker": "JBLU",
-   "filing_date": "2026-11-04",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 623844,
-   "score": 2.58,
-   "strong": false,
-   "tier": "small",
-   "liquid": false,
-   "dd_from_high_pct": -48.0
+   "dd_from_high_pct": -32.7
   },
   {
    "ticker": "SNEX",
@@ -5973,7 +5954,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -59.8
+   "dd_from_high_pct": -60.3
   },
   {
    "ticker": "WY",
@@ -5985,7 +5966,7 @@
    "strong": false,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -26.8
+   "dd_from_high_pct": -28.4
   },
   {
    "ticker": "NXRT",
@@ -5997,7 +5978,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -46.7
+   "dd_from_high_pct": -45.2
   },
   {
    "ticker": "ADEA",
@@ -6009,7 +5990,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -48.2
+   "dd_from_high_pct": -45.7
   },
   {
    "ticker": "SANM",
@@ -6021,7 +6002,7 @@
    "strong": false,
    "tier": "mid",
    "liquid": true,
-   "dd_from_high_pct": -34.6
+   "dd_from_high_pct": -35.2
   },
   {
    "ticker": "ENOV",
@@ -6033,7 +6014,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -12.1
+   "dd_from_high_pct": -10.3
   },
   {
    "ticker": "ETN",
@@ -6045,7 +6026,7 @@
    "strong": false,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -27.7
+   "dd_from_high_pct": -26.5
   },
   {
    "ticker": "STRA",
@@ -6057,7 +6038,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -40.4
+   "dd_from_high_pct": -39.3
   },
   {
    "ticker": "FIS",
@@ -6069,7 +6050,7 @@
    "strong": false,
    "tier": "large",
    "liquid": true,
-   "dd_from_high_pct": -62.6
+   "dd_from_high_pct": -61.8
   },
   {
    "ticker": "MCY",
@@ -6081,21 +6062,21 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -32.3
+   "dd_from_high_pct": -32.9
   }
  ],
  "portfolio": {
-  "value": 95810.11,
-  "ret_pct": -4.19,
-  "spy_pct": -5.78,
+  "value": 97462.08,
+  "ret_pct": -2.54,
+  "spy_pct": -3.85,
   "open": 20,
   "closed": 0,
   "since": "2026-10-17"
  },
  "sanity": {
-  "strong_last_30d": 13,
+  "strong_last_30d": 10,
   "expected_per_month": 9,
   "warning": false
  },
- "updated_at": "2026-12-19T01:33:08.181613+00:00"
+ "updated_at": "2026-12-22T03:29:40.492544+00:00"
 }
