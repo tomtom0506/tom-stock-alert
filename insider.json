@@ -5990,7 +5990,7 @@
    "strong": false,
    "tier": "small",
    "liquid": true,
-   "dd_from_high_pct": -45.7
+   "dd_from_high_pct": -47.0
   },
   {
    "ticker": "SANM",
@@ -6078,5 +6078,5 @@
   "expected_per_month": 9,
   "warning": false
  },
- "updated_at": "2026-12-22T03:29:40.492544+00:00"
+ "updated_at": "2026-12-23T02:47:10.837629+00:00"
 }
