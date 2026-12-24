@@ -66,11 +66,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 184.03,
-   "last_price": 153.15,
-   "ret_pct": -16.95,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 150.71,
+   "ret_pct": -18.27,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -137,11 +137,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 119.12,
-   "last_price": 139.31,
-   "ret_pct": 16.72,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 139.44,
+   "ret_pct": 16.83,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -208,11 +208,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 301.6,
-   "last_price": 276.47,
-   "ret_pct": -8.52,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 279.0,
+   "ret_pct": -7.68,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -279,11 +279,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 36.85,
-   "last_price": 35.58,
-   "ret_pct": -3.64,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 35.21,
+   "ret_pct": -4.64,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -350,11 +350,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 139.72,
-   "last_price": 142.37,
-   "ret_pct": 1.69,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 141.85,
+   "ret_pct": 1.32,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -421,11 +421,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 258.78,
-   "last_price": 317.98,
-   "ret_pct": 22.63,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 317.3,
+   "ret_pct": 22.37,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -492,11 +492,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 148.43,
-   "last_price": 168.62,
-   "ret_pct": 13.37,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 170.62,
+   "ret_pct": 14.72,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -563,11 +563,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 34.34,
-   "last_price": 24.55,
-   "ret_pct": -28.65,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 24.6,
+   "ret_pct": -28.5,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -634,11 +634,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 44.8,
-   "last_price": 45.56,
-   "ret_pct": 1.49,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 47.51,
+   "ret_pct": 5.84,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -705,11 +705,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 483.46,
-   "last_price": 566.83,
-   "ret_pct": 17.01,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 578.61,
+   "ret_pct": 19.44,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -776,11 +776,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 140.0,
-   "last_price": 120.98,
-   "ret_pct": -13.76,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 117.82,
+   "ret_pct": -16.01,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -847,11 +847,11 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 43.71,
-   "last_price": 37.59,
-   "ret_pct": -14.17,
-   "spy_pct": -5.67,
-   "ew_pct": 1.73,
-   "sessions_left": 204,
+   "last_price": 37.31,
+   "ret_pct": -14.81,
+   "spy_pct": -5.29,
+   "ew_pct": 2.4,
+   "sessions_left": 202,
    "exit_estimate": "2027-10-01"
   },
   {
@@ -918,11 +918,11 @@
    "entry_date": "2026-10-30",
    "exit_planned_after_sessions": 252,
    "entry_price": 348.0,
-   "last_price": 348.0,
-   "ret_pct": -0.2,
-   "spy_pct": -4.61,
-   "ew_pct": -1.44,
-   "sessions_left": 216,
+   "last_price": 352.25,
+   "ret_pct": 1.02,
+   "spy_pct": -4.23,
+   "ew_pct": -0.86,
+   "sessions_left": 214,
    "exit_estimate": "2027-10-19"
   },
   {
@@ -989,11 +989,11 @@
    "entry_date": "2026-10-30",
    "exit_planned_after_sessions": 252,
    "entry_price": 91.7,
-   "last_price": 96.11,
-   "ret_pct": 4.6,
-   "spy_pct": -4.61,
-   "ew_pct": -1.44,
-   "sessions_left": 216,
+   "last_price": 97.35,
+   "ret_pct": 5.95,
+   "spy_pct": -4.23,
+   "ew_pct": -0.86,
+   "sessions_left": 214,
    "exit_estimate": "2027-10-19"
   },
   {
@@ -1060,11 +1060,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 98.51,
-   "last_price": 84.24,
-   "ret_pct": -14.65,
-   "spy_pct": 0.12,
-   "ew_pct": 0.27,
-   "sessions_left": 221,
+   "last_price": 82.54,
+   "ret_pct": -16.38,
+   "spy_pct": 0.52,
+   "ew_pct": 0.96,
+   "sessions_left": 219,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1131,11 +1131,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 179.3,
-   "last_price": 228.43,
-   "ret_pct": 27.15,
-   "spy_pct": 0.12,
-   "ew_pct": 0.27,
-   "sessions_left": 221,
+   "last_price": 225.12,
+   "ret_pct": 25.3,
+   "spy_pct": 0.52,
+   "ew_pct": 0.96,
+   "sessions_left": 219,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1202,11 +1202,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 231.58,
-   "last_price": 244.31,
-   "ret_pct": 5.28,
-   "spy_pct": 0.12,
-   "ew_pct": 0.27,
-   "sessions_left": 221,
+   "last_price": 226.39,
+   "ret_pct": -2.44,
+   "spy_pct": 0.52,
+   "ew_pct": 0.96,
+   "sessions_left": 219,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1272,12 +1272,12 @@
    "selected_on": "2026-11-05",
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
-   "entry_price": 119.57,
-   "last_price": 148.9,
-   "ret_pct": 24.28,
-   "spy_pct": 0.12,
-   "ew_pct": 0.27,
-   "sessions_left": 221,
+   "entry_price": 119.38,
+   "last_price": 148.22,
+   "ret_pct": 23.91,
+   "spy_pct": 0.52,
+   "ew_pct": 0.96,
+   "sessions_left": 219,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1344,11 +1344,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 271.87,
-   "last_price": 276.13,
-   "ret_pct": 1.36,
-   "spy_pct": 0.12,
-   "ew_pct": 0.27,
-   "sessions_left": 221,
+   "last_price": 275.78,
+   "ret_pct": 1.24,
+   "spy_pct": 0.52,
+   "ew_pct": 0.96,
+   "sessions_left": 219,
    "exit_estimate": "2027-10-26"
   },
   {
@@ -1415,11 +1415,11 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 286.85,
-   "last_price": 366.45,
-   "ret_pct": 27.5,
-   "spy_pct": 0.12,
-   "ew_pct": 0.27,
-   "sessions_left": 221,
+   "last_price": 362.62,
+   "ret_pct": 26.16,
+   "spy_pct": 0.52,
+   "ew_pct": 0.96,
+   "sessions_left": 219,
    "exit_estimate": "2027-10-26"
   }
  ],
@@ -1536,111 +1536,111 @@
  },
  "research_note": "במחקר 2011-2026 (רשימת S&P לפי ההרכב בכל תאריך): +10% לעסקה מעל ממוצע כל המניות באותם ימים, אבל t=0.31 - כלומר לא מובהק, ורוב העודף הגיע מ-2025 ו-2016. לכן זה ניסוי שנמדד מהיום.",
  "candidates_date": "2026-12-17",
- "updated_at": "2026-12-23T02:47:06.897629+00:00",
+ "updated_at": "2026-12-24T02:53:21.625795+00:00",
  "series": [
   {
    "date": "2026-10-14",
    "port": 99.59,
    "spy": 98.92,
-   "ew": 99.36,
+   "ew": 99.37,
    "n": 12
   },
   {
    "date": "2026-10-15",
    "port": 102.51,
    "spy": 99.2,
-   "ew": 100.75,
+   "ew": 100.76,
    "n": 12
   },
   {
    "date": "2026-10-16",
    "port": 102.35,
    "spy": 98.1,
-   "ew": 100.31,
+   "ew": 100.33,
    "n": 12
   },
   {
    "date": "2026-10-19",
    "port": 102.01,
    "spy": 98.52,
-   "ew": 99.98,
+   "ew": 100.01,
    "n": 12
   },
   {
    "date": "2026-10-20",
    "port": 104.65,
    "spy": 98.85,
-   "ew": 101.14,
+   "ew": 101.17,
    "n": 12
   },
   {
    "date": "2026-10-21",
    "port": 104.18,
    "spy": 99.37,
-   "ew": 101.48,
+   "ew": 101.53,
    "n": 12
   },
   {
    "date": "2026-10-22",
    "port": 106.51,
    "spy": 98.19,
-   "ew": 102.24,
+   "ew": 102.28,
    "n": 12
   },
   {
    "date": "2026-10-23",
    "port": 105.34,
    "spy": 97.68,
-   "ew": 101.45,
+   "ew": 101.49,
    "n": 12
   },
   {
    "date": "2026-10-26",
    "port": 105.79,
    "spy": 98.38,
-   "ew": 101.83,
+   "ew": 101.87,
    "n": 12
   },
   {
    "date": "2026-10-27",
    "port": 105.38,
    "spy": 98.93,
-   "ew": 101.99,
+   "ew": 102.04,
    "n": 12
   },
   {
    "date": "2026-10-28",
    "port": 106.33,
    "spy": 99.27,
-   "ew": 101.98,
+   "ew": 102.04,
    "n": 12
   },
   {
    "date": "2026-10-29",
    "port": 108.54,
    "spy": 98.89,
-   "ew": 103.22,
+   "ew": 103.29,
    "n": 12
   },
   {
    "date": "2026-10-30",
    "port": 108.47,
    "spy": 97.13,
-   "ew": 102.37,
+   "ew": 102.44,
    "n": 14
   },
   {
    "date": "2026-11-02",
    "port": 110.44,
    "spy": 96.67,
-   "ew": 103.07,
+   "ew": 103.11,
    "n": 14
   },
   {
    "date": "2026-11-03",
    "port": 109.14,
    "spy": 96.96,
-   "ew": 102.88,
+   "ew": 102.93,
    "n": 14
   },
   {
@@ -1654,14 +1654,14 @@
    "date": "2026-11-05",
    "port": 107.69,
    "spy": 94.21,
-   "ew": 101.45,
+   "ew": 101.43,
    "n": 14
   },
   {
    "date": "2026-11-06",
    "port": 105.75,
    "spy": 94.51,
-   "ew": 101.22,
+   "ew": 101.21,
    "n": 20
   },
   {
@@ -1675,220 +1675,234 @@
    "date": "2026-11-10",
    "port": 107.37,
    "spy": 96.39,
-   "ew": 103.62,
+   "ew": 103.63,
    "n": 20
   },
   {
    "date": "2026-11-11",
    "port": 109.54,
    "spy": 97.66,
-   "ew": 104.66,
+   "ew": 104.68,
    "n": 20
   },
   {
    "date": "2026-11-12",
    "port": 108.12,
    "spy": 97.31,
-   "ew": 103.73,
+   "ew": 103.75,
    "n": 20
   },
   {
    "date": "2026-11-13",
    "port": 108.1,
    "spy": 96.96,
-   "ew": 103.89,
+   "ew": 103.91,
    "n": 20
   },
   {
    "date": "2026-11-16",
    "port": 105.46,
    "spy": 95.11,
-   "ew": 102.67,
+   "ew": 102.69,
    "n": 20
   },
   {
    "date": "2026-11-17",
    "port": 103.57,
    "spy": 94.14,
-   "ew": 101.22,
+   "ew": 101.25,
    "n": 20
   },
   {
    "date": "2026-11-18",
    "port": 103.49,
    "spy": 93.85,
-   "ew": 101.13,
+   "ew": 101.16,
    "n": 20
   },
   {
    "date": "2026-11-19",
    "port": 102.29,
    "spy": 92.01,
-   "ew": 99.32,
+   "ew": 99.35,
    "n": 20
   },
   {
    "date": "2026-11-20",
    "port": 97.79,
    "spy": 88.66,
-   "ew": 97.06,
+   "ew": 97.11,
    "n": 20
   },
   {
    "date": "2026-11-23",
    "port": 101.96,
    "spy": 92.84,
-   "ew": 99.98,
+   "ew": 100.01,
    "n": 20
   },
   {
    "date": "2026-11-24",
    "port": 101.41,
    "spy": 92.39,
-   "ew": 100.29,
+   "ew": 100.35,
    "n": 20
   },
   {
    "date": "2026-11-25",
    "port": 102.2,
    "spy": 92.12,
-   "ew": 101.12,
+   "ew": 101.17,
    "n": 20
   },
   {
    "date": "2026-11-27",
    "port": 104.0,
    "spy": 93.61,
-   "ew": 102.5,
+   "ew": 102.55,
    "n": 20
   },
   {
    "date": "2026-11-30",
    "port": 104.23,
    "spy": 94.2,
-   "ew": 102.42,
+   "ew": 102.48,
    "n": 20
   },
   {
    "date": "2026-12-01",
    "port": 105.25,
    "spy": 94.99,
-   "ew": 103.01,
+   "ew": 103.07,
    "n": 20
   },
   {
    "date": "2026-12-02",
    "port": 105.03,
    "spy": 94.97,
-   "ew": 103.41,
+   "ew": 103.49,
    "n": 20
   },
   {
    "date": "2026-12-03",
    "port": 106.18,
    "spy": 95.01,
-   "ew": 103.65,
+   "ew": 103.74,
    "n": 20
   },
   {
    "date": "2026-12-04",
    "port": 105.2,
    "spy": 93.58,
-   "ew": 103.47,
+   "ew": 103.56,
    "n": 20
   },
   {
    "date": "2026-12-07",
    "port": 103.37,
    "spy": 92.69,
-   "ew": 102.38,
+   "ew": 102.47,
    "n": 20
   },
   {
    "date": "2026-12-08",
    "port": 103.31,
    "spy": 93.1,
-   "ew": 102.42,
+   "ew": 102.52,
    "n": 20
   },
   {
    "date": "2026-12-09",
    "port": 104.59,
    "spy": 93.15,
-   "ew": 102.73,
+   "ew": 102.82,
    "n": 20
   },
   {
    "date": "2026-12-10",
    "port": 101.39,
    "spy": 90.42,
-   "ew": 99.8,
+   "ew": 99.89,
    "n": 20
   },
   {
    "date": "2026-12-11",
    "port": 101.75,
    "spy": 90.65,
-   "ew": 99.63,
+   "ew": 99.71,
    "n": 20
   },
   {
    "date": "2026-12-14",
    "port": 101.85,
    "spy": 89.64,
-   "ew": 98.86,
+   "ew": 98.93,
    "n": 20
   },
   {
    "date": "2026-12-15",
    "port": 100.82,
    "spy": 88.5,
-   "ew": 97.55,
+   "ew": 97.62,
    "n": 20
   },
   {
    "date": "2026-12-16",
    "port": 101.74,
    "spy": 89.48,
-   "ew": 98.45,
+   "ew": 98.51,
    "n": 20
   },
   {
    "date": "2026-12-17",
    "port": 105.33,
    "spy": 92.43,
-   "ew": 100.32,
+   "ew": 100.39,
    "n": 20
   },
   {
    "date": "2026-12-18",
    "port": 105.7,
    "spy": 93.8,
-   "ew": 101.41,
+   "ew": 101.47,
    "n": 20
   },
   {
    "date": "2026-12-21",
    "port": 107.01,
    "spy": 94.33,
-   "ew": 101.73,
+   "ew": 101.78,
    "n": 20
+  },
+  {
+   "date": "2026-12-22",
+   "port": 106.0,
+   "spy": 93.97,
+   "ew": 101.71,
+   "n": 20
+  },
+  {
+   "date": "2026-12-23",
+   "port": 106.65,
+   "spy": 94.71,
+   "ew": 102.4,
+   "n": 19
   }
  ],
  "stats": {
-  "port_pct": 7.01,
-  "spy_pct": -5.67,
-  "ew_pct": 1.73,
+  "port_pct": 6.65,
+  "spy_pct": -5.29,
+  "ew_pct": 2.4,
   "since": "2026-10-14",
-  "daily_pct": 1.24,
+  "daily_pct": 0.61,
   "trades": 20,
   "closed": 0,
-  "beat_spy": 14,
+  "beat_spy": 13,
   "beat_ew": 11,
   "by_kind": {
    "company": {
     "n": 20,
-    "avg_vs_ew_pct": 2.15
+    "avg_vs_ew_pct": 1.13
    }
   }
  }
