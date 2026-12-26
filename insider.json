@@ -5848,18 +5848,6 @@
    "dd_from_high_pct": -38.6
   },
   {
-   "ticker": "FUN",
-   "filing_date": "2026-11-10",
-   "insiders": 3,
-   "ceo_cfo": false,
-   "value": 15066320,
-   "score": 3.72,
-   "strong": true,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -61.6
-  },
-  {
    "ticker": "KGS",
    "filing_date": "2026-11-13",
    "insiders": 3,
@@ -5932,18 +5920,6 @@
    "dd_from_high_pct": -44.5
   },
   {
-   "ticker": "CRH",
-   "filing_date": "2026-11-10",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 758960,
-   "score": 2.59,
-   "strong": false,
-   "tier": "large",
-   "liquid": true,
-   "dd_from_high_pct": -31.6
-  },
-  {
    "ticker": "SNEX",
    "filing_date": "2026-11-24",
    "insiders": 2,
@@ -6014,42 +5990,6 @@
    "tier": "large",
    "liquid": true,
    "dd_from_high_pct": -26.9
-  },
-  {
-   "ticker": "STRA",
-   "filing_date": "2026-11-10",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 163118,
-   "score": 2.52,
-   "strong": false,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -40.9
-  },
-  {
-   "ticker": "FIS",
-   "filing_date": "2026-11-10",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 109894,
-   "score": 2.5,
-   "strong": false,
-   "tier": "large",
-   "liquid": true,
-   "dd_from_high_pct": -61.0
-  },
-  {
-   "ticker": "MCY",
-   "filing_date": "2026-11-10",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 112004,
-   "score": 2.5,
-   "strong": false,
-   "tier": "small",
-   "liquid": true,
-   "dd_from_high_pct": -33.6
   }
  ],
  "portfolio": {
@@ -6065,5 +6005,5 @@
   "expected_per_month": 9,
   "warning": false
  },
- "updated_at": "2026-12-25T02:49:52.789460+00:00"
+ "updated_at": "2026-12-26T02:33:12.351563+00:00"
 }
