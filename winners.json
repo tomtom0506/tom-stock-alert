@@ -66,12 +66,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 184.03,
-   "last_price": 149.78,
-   "ret_pct": -18.77,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 149.97,
+   "ret_pct": -18.67,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "LDOS",
@@ -137,12 +137,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 119.12,
-   "last_price": 139.63,
-   "ret_pct": 16.99,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 138.5,
+   "ret_pct": 16.04,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "INTU",
@@ -208,12 +208,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 301.6,
-   "last_price": 284.41,
-   "ret_pct": -5.89,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 279.92,
+   "ret_pct": -7.37,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "LVS",
@@ -279,12 +279,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 36.85,
-   "last_price": 36.61,
-   "ret_pct": -0.85,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 36.73,
+   "ret_pct": -0.52,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "PODD",
@@ -350,12 +350,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 139.72,
-   "last_price": 143.9,
-   "ret_pct": 2.79,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 143.86,
+   "ret_pct": 2.76,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "HII",
@@ -421,12 +421,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 258.78,
-   "last_price": 322.18,
-   "ret_pct": 24.25,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 319.86,
+   "ret_pct": 23.36,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "EFX",
@@ -492,12 +492,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 148.43,
-   "last_price": 173.16,
-   "ret_pct": 16.43,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 174.32,
+   "ret_pct": 17.2,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "FIS",
@@ -563,12 +563,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 34.34,
-   "last_price": 25.01,
-   "ret_pct": -27.31,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 25.16,
+   "ret_pct": -26.87,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "MKC",
@@ -633,13 +633,13 @@
    "selected_on": "2026-10-13",
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
-   "entry_price": 44.8,
-   "last_price": 48.09,
-   "ret_pct": 7.13,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "entry_price": 44.32,
+   "last_price": 48.18,
+   "ret_pct": 8.48,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "NOC",
@@ -705,12 +705,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 483.46,
-   "last_price": 582.24,
-   "ret_pct": 20.19,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 580.26,
+   "ret_pct": 19.78,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "ORCL",
@@ -776,12 +776,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 140.0,
-   "last_price": 120.04,
-   "ret_pct": -14.43,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 117.71,
+   "ret_pct": -16.09,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "APTV",
@@ -847,12 +847,12 @@
    "entry_date": "2026-10-14",
    "exit_planned_after_sessions": 252,
    "entry_price": 43.71,
-   "last_price": 37.58,
-   "ret_pct": -14.2,
-   "spy_pct": -4.55,
-   "ew_pct": 3.28,
-   "sessions_left": 201,
-   "exit_estimate": "2027-10-01"
+   "last_price": 37.73,
+   "ret_pct": -13.85,
+   "spy_pct": -4.76,
+   "ew_pct": 3.24,
+   "sessions_left": 200,
+   "exit_estimate": "2027-10-04"
   },
   {
    "ticker": "LII",
@@ -918,12 +918,12 @@
    "entry_date": "2026-10-30",
    "exit_planned_after_sessions": 252,
    "entry_price": 348.0,
-   "last_price": 356.58,
-   "ret_pct": 2.26,
-   "spy_pct": -3.47,
-   "ew_pct": -0.01,
-   "sessions_left": 213,
-   "exit_estimate": "2027-10-19"
+   "last_price": 356.07,
+   "ret_pct": 2.11,
+   "spy_pct": -3.69,
+   "ew_pct": -0.05,
+   "sessions_left": 212,
+   "exit_estimate": "2027-10-20"
   },
   {
    "ticker": "XYL",
@@ -989,12 +989,12 @@
    "entry_date": "2026-10-30",
    "exit_planned_after_sessions": 252,
    "entry_price": 91.7,
-   "last_price": 98.51,
-   "ret_pct": 7.21,
-   "spy_pct": -3.47,
-   "ew_pct": -0.01,
-   "sessions_left": 213,
-   "exit_estimate": "2027-10-19"
+   "last_price": 98.36,
+   "ret_pct": 7.05,
+   "spy_pct": -3.69,
+   "ew_pct": -0.05,
+   "sessions_left": 212,
+   "exit_estimate": "2027-10-20"
   },
   {
    "ticker": "ALB",
@@ -1060,12 +1060,12 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 98.51,
-   "last_price": 82.71,
-   "ret_pct": -16.2,
-   "spy_pct": 1.32,
-   "ew_pct": 1.82,
-   "sessions_left": 218,
-   "exit_estimate": "2027-10-26"
+   "last_price": 82.61,
+   "ret_pct": -16.3,
+   "spy_pct": 1.09,
+   "ew_pct": 1.79,
+   "sessions_left": 217,
+   "exit_estimate": "2027-10-27"
   },
   {
    "ticker": "GNRC",
@@ -1131,12 +1131,12 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 179.3,
-   "last_price": 239.55,
-   "ret_pct": 33.34,
-   "spy_pct": 1.32,
-   "ew_pct": 1.82,
-   "sessions_left": 218,
-   "exit_estimate": "2027-10-26"
+   "last_price": 242.21,
+   "ret_pct": 34.82,
+   "spy_pct": 1.09,
+   "ew_pct": 1.79,
+   "sessions_left": 217,
+   "exit_estimate": "2027-10-27"
   },
   {
    "ticker": "TER",
@@ -1202,12 +1202,12 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 231.58,
-   "last_price": 220.35,
-   "ret_pct": -5.04,
-   "spy_pct": 1.32,
-   "ew_pct": 1.82,
-   "sessions_left": 218,
-   "exit_estimate": "2027-10-26"
+   "last_price": 228.06,
+   "ret_pct": -1.72,
+   "spy_pct": 1.09,
+   "ew_pct": 1.79,
+   "sessions_left": 217,
+   "exit_estimate": "2027-10-27"
   },
   {
    "ticker": "VST",
@@ -1273,12 +1273,12 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 119.38,
-   "last_price": 148.74,
-   "ret_pct": 24.34,
-   "spy_pct": 1.32,
-   "ew_pct": 1.82,
-   "sessions_left": 218,
-   "exit_estimate": "2027-10-26"
+   "last_price": 147.99,
+   "ret_pct": 23.71,
+   "spy_pct": 1.09,
+   "ew_pct": 1.79,
+   "sessions_left": 217,
+   "exit_estimate": "2027-10-27"
   },
   {
    "ticker": "TPL",
@@ -1344,12 +1344,12 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 271.87,
-   "last_price": 279.17,
-   "ret_pct": 2.48,
-   "spy_pct": 1.32,
-   "ew_pct": 1.82,
-   "sessions_left": 218,
-   "exit_estimate": "2027-10-26"
+   "last_price": 282.13,
+   "ret_pct": 3.57,
+   "spy_pct": 1.09,
+   "ew_pct": 1.79,
+   "sessions_left": 217,
+   "exit_estimate": "2027-10-27"
   },
   {
    "ticker": "WDC",
@@ -1415,12 +1415,12 @@
    "entry_date": "2026-11-06",
    "exit_planned_after_sessions": 252,
    "entry_price": 286.85,
-   "last_price": 359.77,
-   "ret_pct": 25.17,
-   "spy_pct": 1.32,
-   "ew_pct": 1.82,
-   "sessions_left": 218,
-   "exit_estimate": "2027-10-26"
+   "last_price": 358.47,
+   "ret_pct": 24.72,
+   "spy_pct": 1.09,
+   "ew_pct": 1.79,
+   "sessions_left": 217,
+   "exit_estimate": "2027-10-27"
   }
  ],
  "pending": [],
@@ -2276,7 +2276,7 @@
  },
  "research_note": "במחקר 2011-2026 (רשימת S&P לפי ההרכב בכל תאריך): +10% לעסקה מעל ממוצע כל המניות באותם ימים, אבל t=0.31 - כלומר לא מובהק, ורוב העודף הגיע מ-2025 ו-2016. לכן זה ניסוי שנמדד מהיום.",
  "candidates_date": "2026-12-24",
- "updated_at": "2026-12-26T02:33:06.447551+00:00",
+ "updated_at": "2026-12-29T04:22:18.806477+00:00",
  "series": [
   {
    "date": "2026-10-14",
@@ -2634,14 +2634,21 @@
    "spy": 95.45,
    "ew": 103.28,
    "n": 20
+  },
+  {
+   "date": "2026-12-28",
+   "port": 107.98,
+   "spy": 95.24,
+   "ew": 103.24,
+   "n": 20
   }
  ],
  "stats": {
-  "port_pct": 7.85,
-  "spy_pct": -4.55,
-  "ew_pct": 3.28,
+  "port_pct": 7.98,
+  "spy_pct": -4.76,
+  "ew_pct": 3.24,
   "since": "2026-10-14",
-  "daily_pct": 1.16,
+  "daily_pct": 0.12,
   "trades": 20,
   "closed": 0,
   "beat_spy": 13,
@@ -2649,7 +2656,7 @@
   "by_kind": {
    "company": {
     "n": 20,
-    "avg_vs_ew_pct": 1.48
+    "avg_vs_ew_pct": 1.63
    }
   }
  }
