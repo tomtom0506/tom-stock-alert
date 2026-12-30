@@ -613,5 +613,19 @@
     "date": "2026-12-24",
     "ticker": "AVRX",
     "reason": "תנועה יומית קיצונית (202%) ב-2026-07-14 - כנראה split/פעולה קונצרנית, לא תנועת מסחר אמיתית"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "MAAS",
+    "kind": "big_move",
+    "pct": -43.44,
+    "reason": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MAAS",
+    "kind": "big_move",
+    "pct": -40.63,
+    "reason": null
   }
 ]
