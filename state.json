@@ -4517,5 +4517,8 @@
   "US_AVPT_bigmove_2026-12-31": true,
   "US_BB_bigmove_2026-12-31": true,
   "US_RBRK_bigmove_2026-12-31": true,
-  "US_PLBL_bigmove_2026-12-31": true
+  "US_PLBL_bigmove_2026-12-31": true,
+  "US_TGB_bigmove_2026-12-31": true,
+  "US_FCX_bigmove_2026-12-31": true,
+  "US_HBM_bigmove_2026-12-31": true
 }
