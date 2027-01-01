@@ -838,5 +838,17 @@
     "hold_queue_count": 47,
     "verdict_buy_count": 10,
     "verdict_avoid_count": 0
+  },
+  {
+    "date": "2027-01-01",
+    "market_regime_bullish": false,
+    "sp500_pct_change": -0.9,
+    "ta125_pct_change": 0.22,
+    "strong_daily_accuracy": 40.0,
+    "data_suspect_count": 2,
+    "sell_queue_count": 34,
+    "hold_queue_count": 41,
+    "verdict_buy_count": 8,
+    "verdict_avoid_count": 0
   }
 ]
