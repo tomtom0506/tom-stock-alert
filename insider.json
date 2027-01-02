@@ -5894,18 +5894,6 @@
    "tier": "mid",
    "liquid": true,
    "dd_from_high_pct": -41.2
-  },
-  {
-   "ticker": "ETN",
-   "filing_date": "2026-11-17",
-   "insiders": 2,
-   "ceo_cfo": false,
-   "value": 170894,
-   "score": 2.52,
-   "strong": false,
-   "tier": "large",
-   "liquid": true,
-   "dd_from_high_pct": -29.2
   }
  ],
  "portfolio": {
@@ -5917,9 +5905,9 @@
   "since": "2026-10-17"
  },
  "sanity": {
-  "strong_last_30d": 7,
+  "strong_last_30d": 6,
   "expected_per_month": 9,
   "warning": false
  },
- "updated_at": "2027-01-01T03:09:50.047811+00:00"
+ "updated_at": "2027-01-02T02:52:05.926774+00:00"
 }
